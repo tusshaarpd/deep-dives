@@ -1,0 +1,8 @@
+comparison,multiple_where_equal
+Go alone (base) = sell,0.8108
+Go alone (current course) = sell on current course,0.968
+Focus = go alone (base),0.2816
+End multiple FY31 at which go alone (base) equals selling at the base multiple,0.5112
+End multiple FY31 at which focus equals selling at the base multiple,0.5953
+Go alone (base) = close,0.1603
+Focus = sell,-0.6308

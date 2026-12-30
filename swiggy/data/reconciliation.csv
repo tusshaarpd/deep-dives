@@ -1,0 +1,317 @@
+test,period,calculated,reported,difference,diff_pct,status
+segment adj EBITDA sum = group,Q1FY24,-486.896,-486.9,0.004,0.00082,ok
+segment adj revenue sum = group,Q1FY24,2693.84068,2693.8,0.04068,0.00151,ok
+B2C GOV sum,Q1FY24,8277.18593,8277.18619,-0.00027,0.0,ok
+B2C adj EBITDA sum,Q1FY24,-404.317,-404.317,0.0,0.0,ok
+food_delivery contribution margin,Q1FY24,524.4331,524.4331,0.0,0.0,ok
+food_delivery EBITDA margin,Q1FY24,-72.49012,-72.49012,0.0,0.0,ok
+quick_commerce contribution margin,Q1FY24,-749.86434,-749.88,0.01566,0.00209,ok
+quick_commerce EBITDA margin,Q1FY24,-1792.16946,-1792.16946,0.0,0.0,ok
+out_of_home contribution margin,Q1FY24,277.73136,277.73,0.00136,0.00049,ok
+out_of_home EBITDA margin,Q1FY24,-849.55142,-849.55142,0.0,0.0,ok
+segment adj EBITDA sum = group,Q2FY24,-488.70283,-488.7296,0.02677,0.00548,ok
+segment adj revenue sum = group,Q2FY24,3060.51645,3060.52093,-0.00448,0.00015,ok
+B2C GOV sum,Q2FY24,8702.72993,8702.70026,0.02967,0.00034,ok
+B2C adj EBITDA sum,Q2FY24,-446.14783,-446.14783,0.0,0.0,ok
+food_delivery contribution margin,Q2FY24,506.7061,506.7061,0.0,0.0,ok
+food_delivery EBITDA margin,Q2FY24,-84.66903,-84.66903,0.0,0.0,ok
+quick_commerce contribution margin,Q2FY24,-648.67923,-648.68,0.00077,0.00012,ok
+quick_commerce EBITDA margin,Q2FY24,-1809.83426,-1809.83426,0.0,0.0,ok
+out_of_home contribution margin,Q2FY24,216.98525,216.99,-0.00475,0.00219,ok
+out_of_home EBITDA margin,Q2FY24,-884.4616,-884.4616,0.0,0.0,ok
+segment adj EBITDA sum = group,Q3FY24,-499.101,-499.1175,0.0165,0.00331,ok
+segment adj revenue sum = group,Q3FY24,3297.605,3297.62664,-0.02164,0.00066,ok
+B2C GOV sum,Q3FY24,8804.1328,8804.16216,-0.02936,0.00033,ok
+B2C adj EBITDA sum,Q3FY24,-372.001,-372.001,0.0,0.0,ok
+food_delivery contribution margin,Q3FY24,588.51594,588.51594,0.0,0.0,ok
+food_delivery EBITDA margin,Q3FY24,25.93112,25.93112,0.0,0.0,ok
+quick_commerce contribution margin,Q3FY24,-683.36614,-683.36,-0.00614,0.0009,ok
+quick_commerce EBITDA margin,Q3FY24,-1645.26393,-1645.26393,-0.0,0.0,ok
+out_of_home contribution margin,Q3FY24,71.98189,71.98,0.00189,0.00263,ok
+out_of_home EBITDA margin,Q3FY24,-949.77894,-949.77894,0.0,0.0,ok
+segment adj EBITDA sum = group,Q4FY24,-360.80891,-360.82524,0.01633,0.00453,ok
+segment adj revenue sum = group,Q4FY24,3268.329,3268.318,0.011,0.00034,ok
+B2C GOV sum,Q4FY24,9185.02521,9185.02521,0.0,0.0,ok
+B2C adj EBITDA sum,Q4FY24,-307.40891,-307.40891,0.0,0.0,ok
+food_delivery contribution margin,Q4FY24,665.00592,665.00592,0.0,0.0,ok
+food_delivery EBITDA margin,Q4FY24,52.78209,52.78209,0.0,0.0,ok
+quick_commerce contribution margin,Q4FY24,-376.12155,-376.1,-0.02155,0.00573,ok
+quick_commerce EBITDA margin,Q4FY24,-1319.51136,-1319.51136,0.0,0.0,ok
+out_of_home contribution margin,Q4FY24,373.04553,373.04,0.00553,0.00148,ok
+out_of_home EBITDA margin,Q4FY24,-548.86527,-548.86527,0.0,0.0,ok
+segment adj EBITDA sum = group,Q1FY25,-347.8,-347.8,0.0,0.0,ok
+segment adj revenue sum = group,Q1FY25,3477.272,3477.28667,-0.01467,0.00042,ok
+B2C GOV sum,Q1FY25,10189.586,10189.58557,0.00043,0.0,ok
+B2C adj EBITDA sum,Q1FY25,-273.229,-273.229,0.0,0.0,ok
+food_delivery contribution margin,Q1FY25,640.03816,640.03816,0.0,0.0,ok
+food_delivery EBITDA margin,Q1FY25,84.95899,84.95899,0.0,0.0,ok
+quick_commerce contribution margin,Q1FY25,-317.65238,-317.66,0.00762,0.0024,ok
+quick_commerce EBITDA margin,Q1FY25,-1167.0687,-1167.0687,0.0,0.0,ok
+out_of_home contribution margin,Q1FY25,349.31641,349.32,-0.00359,0.00103,ok
+out_of_home EBITDA margin,Q1FY25,-200.19933,-200.19933,0.0,0.0,ok
+segment adj EBITDA sum = group,Q2FY25,-341.241,-341.24,-0.001,0.00029,ok
+segment adj revenue sum = group,Q2FY25,3872.71,3872.702,0.008,0.00021,ok
+B2C GOV sum,Q2FY25,11306.276,11306.27543,0.00057,1e-05,ok
+B2C adj EBITDA sum,Q2FY25,-255.807,-255.807,0.0,0.0,ok
+food_delivery contribution margin,Q2FY25,664.51106,664.51106,0.0,0.0,ok
+food_delivery EBITDA margin,Q2FY25,156.15676,156.15676,0.0,0.0,ok
+quick_commerce contribution margin,Q2FY25,-194.23192,-194.23,-0.00192,0.00099,ok
+quick_commerce EBITDA margin,Q2FY25,-1061.05027,-1061.05027,0.0,0.0,ok
+out_of_home contribution margin,Q2FY25,377.42045,377.42,0.00045,0.00012,ok
+out_of_home EBITDA margin,Q2FY25,-126.26442,-126.26442,0.0,0.0,ok
+segment adj EBITDA sum = group,Q3FY25,-490.46293,-490.463,7e-05,1e-05,ok
+segment adj revenue sum = group,Q3FY25,4264.49177,4264.49364,-0.00187,4e-05,ok
+B2C GOV sum,Q3FY25,12164.86413,12164.86413,0.0,0.0,ok
+B2C adj EBITDA sum,Q3FY25,-402.09024,-402.09024,0.0,0.0,ok
+food_delivery contribution margin,Q3FY25,739.71316,739.71316,0.0,0.0,ok
+food_delivery EBITDA margin,Q3FY25,247.19465,247.19465,0.0,0.0,ok
+quick_commerce contribution margin,Q3FY25,-457.49452,-457.5,0.00548,0.0012,ok
+quick_commerce EBITDA margin,Q3FY25,-1478.74761,-1478.74761,0.0,0.0,ok
+out_of_home contribution margin,Q3FY25,395.60932,395.61,-0.00068,0.00017,ok
+out_of_home EBITDA margin,Q3FY25,-99.55876,-99.55876,0.0,0.0,ok
+segment adj EBITDA sum = group,Q4FY25,-731.94954,-731.95,0.00046,6e-05,ok
+segment adj revenue sum = group,Q4FY25,4718.03551,4718.03551,-0.0,0.0,ok
+B2C GOV sum,Q4FY25,12888.27651,12888.27651,0.0,0.0,ok
+B2C adj EBITDA sum,Q4FY25,-625.04261,-625.04261,0.0,0.0,ok
+food_delivery contribution margin,Q4FY25,776.77286,776.77286,0.0,0.0,ok
+food_delivery EBITDA margin,Q4FY25,288.82333,288.82333,-0.0,0.0,ok
+quick_commerce contribution margin,Q4FY25,-556.28897,-556.28896,-1e-05,0.0,ok
+quick_commerce EBITDA margin,Q4FY25,-1797.95513,-1797.95513,0.0,0.0,ok
+out_of_home contribution margin,Q4FY25,436.63124,436.63124,-0.0,0.0,ok
+out_of_home EBITDA margin,Q4FY25,26.8949,26.8949,0.0,0.0,ok
+segment adj EBITDA sum = group,Q1FY26,-812.74501,-812.75,0.00499,0.00061,ok
+segment adj revenue sum = group,Q1FY26,5308.09605,5308.09605,0.0,0.0,ok
+B2C GOV sum,Q1FY26,14797.31791,14797.31791,0.0,0.0,ok
+B2C adj EBITDA sum,Q1FY26,-699.36819,-699.36819,-0.0,0.0,ok
+food_delivery contribution margin,Q1FY26,733.72711,733.73,-0.00289,0.00039,ok
+food_delivery EBITDA margin,Q1FY26,237.17496,237.17496,0.0,0.0,ok
+quick_commerce contribution margin,Q1FY26,-459.71982,-459.71982,0.0,0.0,ok
+quick_commerce EBITDA margin,Q1FY26,-1584.54346,-1584.54346,0.0,0.0,ok
+out_of_home contribution margin,Q1FY26,438.71424,438.71424,0.0,0.0,ok
+out_of_home EBITDA margin,Q1FY26,46.45588,46.45588,0.0,0.0,ok
+segment adj EBITDA sum = group,Q2FY26,-695.07056,-695.07418,0.00362,0.00052,ok
+segment adj revenue sum = group,Q2FY26,5911.02468,5911.02468,0.0,0.0,ok
+B2C GOV sum,Q2FY26,16683.02845,16683.02845,0.0,0.0,ok
+B2C adj EBITDA sum,Q2FY26,-603.19496,-603.19496,-0.0,0.0,ok
+food_delivery contribution margin,Q2FY26,732.6248,732.65,-0.0252,0.00344,ok
+food_delivery EBITDA margin,Q2FY26,281.44381,281.44381,-0.0,0.0,ok
+quick_commerce contribution margin,Q2FY26,-257.81385,-257.81385,0.0,0.0,ok
+quick_commerce EBITDA margin,Q2FY26,-1209.21135,-1209.21135,0.0,0.0,ok
+out_of_home contribution margin,Q2FY26,434.44367,434.44367,0.0,0.0,ok
+out_of_home EBITDA margin,Q2FY26,49.39898,49.39898,0.0,0.0,ok
+segment adj EBITDA sum = group,Q3FY26,-711.53182,-711.53182,0.0,0.0,ok
+segment adj revenue sum = group,Q3FY26,6431.30895,6431.30895,-0.0,0.0,ok
+B2C GOV sum,Q3FY26,18122.38777,18122.38777,0.0,0.0,ok
+B2C adj EBITDA sum,Q3FY26,-628.57882,-628.57882,0.0,0.0,ok
+food_delivery contribution margin,Q3FY26,764.12754,764.12754,0.0,0.0,ok
+food_delivery EBITDA margin,Q3FY26,303.40543,303.40543,0.0,0.0,ok
+quick_commerce contribution margin,Q3FY26,-249.28167,-249.28167,0.0,0.0,ok
+quick_commerce EBITDA margin,Q3FY26,-1144.49508,-1144.49508,0.0,0.0,ok
+out_of_home contribution margin,Q3FY26,457.39337,457.39337,0.0,0.0,ok
+out_of_home EBITDA margin,Q3FY26,65.89802,65.89802,0.0,0.0,ok
+segment adj EBITDA sum = group,Q4FY26,-651.8486,-651.8486,0.0,0.0,ok
+segment adj revenue sum = group,Q4FY26,6664.81872,6664.81872,-0.0,0.0,ok
+B2C GOV sum,Q4FY26,18131.15266,18131.15266,0.0,0.0,ok
+B2C adj EBITDA sum,Q4FY26,-551.4376,-551.4376,0.0,0.0,ok
+food_delivery contribution margin,Q4FY26,779.90881,779.90881,-0.0,0.0,ok
+food_delivery EBITDA margin,Q4FY26,329.35822,329.35822,0.0,0.0,ok
+quick_commerce contribution margin,Q4FY26,-184.17268,-184.17268,-0.0,0.0,ok
+quick_commerce EBITDA margin,Q4FY26,-1089.00043,-1089.00043,-0.0,0.0,ok
+out_of_home contribution margin,Q4FY26,478.89514,478.89514,0.0,0.0,ok
+out_of_home EBITDA margin,Q4FY26,82.20636,82.20636,0.0,0.0,ok
+segment adj EBITDA sum = group,Q1FY27,-650.57139,-650.57139,0.0,0.0,ok
+segment adj revenue sum = group,Q1FY27,7112.07323,7112.07323,-0.0,0.0,ok
+B2C GOV sum,Q1FY27,18925.55625,18925.55625,0.0,0.0,ok
+B2C adj EBITDA sum,Q1FY27,-471.8406,-471.8406,0.0,0.0,ok
+food_delivery contribution margin,Q1FY27,757.73332,757.73332,0.0,0.0,ok
+food_delivery EBITDA margin,Q1FY27,307.66135,307.66135,0.0,0.0,ok
+quick_commerce contribution margin,Q1FY27,-19.36287,-19.36287,0.0,0.0,ok
+quick_commerce EBITDA margin,Q1FY27,-983.7161,-983.7161,0.0,0.0,ok
+out_of_home contribution margin,Q1FY27,445.92023,445.92023,0.0,0.0,ok
+out_of_home EBITDA margin,Q1FY27,91.39569,91.39569,0.0,0.0,ok
+segment adj EBITDA sum = group,Q2FY27,-759.50643,-759.50643,0.0,0.0,ok
+segment adj revenue sum = group,Q2FY27,7908.68212,7908.68212,0.0,0.0,ok
+B2C GOV sum,Q2FY27,20792.6068,20792.6068,0.0,0.0,ok
+B2C adj EBITDA sum,Q2FY27,-546.19986,-546.19986,0.0,0.0,ok
+food_delivery contribution margin,Q2FY27,766.75413,766.75413,0.0,0.0,ok
+food_delivery EBITDA margin,Q2FY27,339.47614,339.47614,0.0,0.0,ok
+quick_commerce contribution margin,Q2FY27,-101.25395,-101.25395,0.0,0.0,ok
+quick_commerce EBITDA margin,Q2FY27,-970.10546,-970.10546,0.0,0.0,ok
+out_of_home contribution margin,Q2FY27,419.08957,419.08957,0.0,0.0,ok
+out_of_home EBITDA margin,Q2FY27,52.20667,52.20667,0.0,0.0,ok
+segment adj EBITDA sum = group,FY22,-3233.762,-3233.762,0.0,0.0,ok
+segment adj revenue sum = group,FY22,6860.444,6860.444,0.0,0.0,ok
+B2C GOV sum,FY22,20122.259,20122.259,0.0,0.0,ok
+B2C adj EBITDA sum,FY22,-2299.295,-2299.295,-0.0,0.0,ok
+food_delivery contribution margin,FY22,159.10102,158.97,0.13102,0.08242,ok
+food_delivery EBITDA margin,FY22,-762.77411,-762.77411,0.0,0.0,ok
+quick_commerce contribution margin,FY22,-3224.95654,-3226.0,1.04346,0.03235,DIFF
+quick_commerce EBITDA margin,FY22,-5374.45701,-5374.45701,0.0,0.0,ok
+segment adj EBITDA sum = group,FY23,-3910.337,-3910.337,0.0,0.0,ok
+segment adj revenue sum = group,FY23,9479.689,9479.689,-0.0,0.0,ok
+B2C GOV sum,FY23,27740.518,27740.518,0.0,0.0,ok
+B2C adj EBITDA sum,FY23,-3198.958,-3198.958,0.0,0.0,ok
+food_delivery contribution margin,FY23,294.18495,293.96,0.22495,0.07653,ok
+food_delivery EBITDA margin,FY23,-481.01006,-481.01006,0.0,0.0,ok
+quick_commerce contribution margin,FY23,-2354.26651,-2355.0,0.73349,0.03115,ok
+quick_commerce EBITDA margin,FY23,-3959.77662,-3959.77662,0.0,0.0,ok
+out_of_home contribution margin,FY23,117.63907,119.711,-2.07193,1.73077,DIFF
+out_of_home EBITDA margin,FY23,-1241.59899,-1241.59899,0.0,0.0,ok
+segment adj EBITDA sum = group,FY24,-1835.56683,-1835.567,0.00017,1e-05,ok
+segment adj revenue sum = group,FY24,12320.31469,12320.314,0.00069,1e-05,ok
+B2C GOV sum,FY24,34969.07468,34969.07468,0.0,0.0,ok
+B2C adj EBITDA sum,FY24,-1529.87002,-1529.87002,0.0,0.0,ok
+food_delivery contribution margin,FY24,571.66112,571.62606,0.03506,0.00613,ok
+food_delivery EBITDA margin,FY24,-19.08774,-19.08774,0.0,0.0,ok
+quick_commerce contribution margin,FY24,-601.09809,-601.0,-0.09809,0.01632,ok
+quick_commerce EBITDA margin,FY24,-1622.46165,-1622.46165,-0.0,0.0,ok
+out_of_home contribution margin,FY24,242.77769,244.57531,-1.79762,0.735,DIFF
+out_of_home EBITDA margin,FY24,-795.19322,-795.19322,0.0,0.0,ok
+segment adj EBITDA sum = group,FY25,-1911.45347,-1911.453,-0.00047,2e-05,ok
+segment adj revenue sum = group,FY25,16332.50929,16332.51783,-0.00854,5e-05,ok
+B2C GOV sum,FY25,46549.00264,46549.00164,0.001,0.0,ok
+B2C adj EBITDA sum,FY25,-1556.16885,-1556.16885,0.0,0.0,ok
+food_delivery contribution margin,FY25,706.80731,706.80731,0.0,0.0,ok
+food_delivery EBITDA margin,FY25,196.70039,196.70039,0.0,0.0,ok
+quick_commerce contribution margin,FY25,-402.33202,-402.33202,0.0,0.0,ok
+quick_commerce EBITDA margin,FY25,-1426.23324,-1426.23324,-0.0,0.0,ok
+out_of_home contribution margin,FY25,393.01308,393.01308,0.0,0.0,ok
+out_of_home EBITDA margin,FY25,-91.61421,-91.61421,0.0,0.0,ok
+segment adj EBITDA sum = group,FY26,-2871.19599,-2871.2046,0.00861,0.0003,ok
+segment adj revenue sum = group,FY26,24315.2484,24315.2484,0.0,0.0,ok
+B2C GOV sum,FY26,67733.88678,67733.88678,0.0,0.0,ok
+B2C adj EBITDA sum,FY26,-2482.57957,-2482.57957,0.0,0.0,ok
+food_delivery contribution margin,FY26,753.35032,753.35032,-0.0,0.0,ok
+food_delivery EBITDA margin,FY26,289.25687,289.25687,0.0,0.0,ok
+quick_commerce contribution margin,FY26,-275.13775,-275.13775,0.0,0.0,ok
+quick_commerce EBITDA margin,FY26,-1232.42073,-1232.42073,0.0,0.0,ok
+out_of_home contribution margin,FY26,453.38222,453.38222,0.0,0.0,ok
+out_of_home EBITDA margin,FY26,61.87466,61.87466,0.0,0.0,ok
+4 quarters = year: food_delivery adjusted_ebitda,FY24,-47.17983,-47.18,0.00017,0.00036,ok
+4 quarters = year: food_delivery adjusted_revenue,FY24,6081.54705,6081.55099,-0.00394,6e-05,ok
+4 quarters = year: food_delivery contribution,FY24,1412.91637,1413.0,-0.08363,0.00592,ok
+4 quarters = year: food_delivery gov,FY24,24717.44087,24717.44085,2e-05,0.0,ok
+4 quarters = year: out_of_home adjusted_ebitda,FY24,-173.60091,-173.59602,-0.00489,0.00282,ok
+4 quarters = year: out_of_home adjusted_revenue,FY24,157.1862,157.18644,-0.00024,0.00015,ok
+4 quarters = year: out_of_home contribution,FY24,53.392,53.0,0.392,0.73962,ok
+4 quarters = year: out_of_home gov,FY24,2183.066,2183.06715,-0.00115,5e-05,ok
+4 quarters = year: platform_innovations adjusted_ebitda,FY24,-118.972,-118.97693,0.00493,0.00415,ok
+4 quarters = year: platform_innovations adjusted_revenue,FY24,214.27,214.272,-0.002,0.00093,ok
+4 quarters = year: quick_commerce adjusted_ebitda,FY24,-1309.094,-1309.094,0.0,0.0,ok
+4 quarters = year: quick_commerce adjusted_revenue,FY24,1087.69888,1087.70026,-0.00138,0.00013,ok
+4 quarters = year: quick_commerce contribution,FY24,-484.89,-485.0,0.11,0.02268,ok
+4 quarters = year: quick_commerce gov,FY24,8068.567,8068.56668,0.00032,0.0,ok
+4 quarters = year: quick_commerce nov,FY24,7185.39299,7185.39299,0.0,0.0,ok
+4 quarters = year: supply_chain adjusted_ebitda,FY24,-186.662,-186.71988,0.05788,0.031,ok
+4 quarters = year: supply_chain revenue,FY24,4779.589,4779.605,-0.016,0.00033,ok
+4 quarters = year: group adj EBITDA,FY24,-1835.57234,-1835.567,-0.00534,0.00029,ok
+4 quarters = year: food_delivery adjusted_ebitda,FY25,566.15401,566.15401,-0.0,0.0,ok
+4 quarters = year: food_delivery adjusted_revenue,FY25,7264.75305,7264.75305,0.0,0.0,ok
+4 quarters = year: food_delivery contribution,FY25,2034.37214,2034.37214,0.0,0.0,ok
+4 quarters = year: food_delivery gov,FY25,28782.5564,28782.5564,0.0,0.0,ok
+4 quarters = year: out_of_home adjusted_ebitda,FY25,-28.25315,-28.25315,0.0,0.0,ok
+4 quarters = year: out_of_home adjusted_revenue,FY25,246.31284,246.31284,0.0,0.0,ok
+4 quarters = year: out_of_home contribution,FY25,121.20236,121.20236,-0.0,0.0,ok
+4 quarters = year: out_of_home gov,FY25,3083.92691,3083.92691,0.0,0.0,ok
+4 quarters = year: platform_innovations adjusted_ebitda,FY25,-75.01125,-75.01125,0.0,0.0,ok
+4 quarters = year: platform_innovations adjusted_revenue,FY25,151.74471,151.74471,0.0,0.0,ok
+4 quarters = year: quick_commerce adjusted_ebitda,FY25,-2094.06971,-2094.06971,0.0,0.0,ok
+4 quarters = year: quick_commerce adjusted_revenue,FY25,2252.19805,2252.19805,0.0,0.0,ok
+4 quarters = year: quick_commerce contribution,FY25,-590.72477,-590.72477,0.0,0.0,ok
+4 quarters = year: quick_commerce gov,FY25,14682.51933,14682.51933,0.0,0.0,ok
+4 quarters = year: quick_commerce nov,FY25,11896.56171,11896.56171,0.0,0.0,ok
+4 quarters = year: supply_chain adjusted_ebitda,FY25,-280.27337,-280.27337,0.0,0.0,ok
+4 quarters = year: supply_chain revenue,FY25,6417.50063,6417.50063,0.0,0.0,ok
+4 quarters = year: group adj EBITDA,FY25,-1911.453,-1911.453,0.0,0.0,ok
+4 quarters = year: food_delivery adjusted_ebitda,FY26,1000.6278,1000.6278,-0.0,0.0,ok
+4 quarters = year: food_delivery adjusted_revenue,FY26,8867.43776,8867.43776,0.0,0.0,ok
+4 quarters = year: food_delivery contribution,FY26,2606.0687,2606.0687,0.0,0.0,ok
+4 quarters = year: food_delivery gov,FY26,34593.05219,34593.05219,0.0,0.0,ok
+4 quarters = year: out_of_home adjusted_ebitda,FY26,28.7378,28.7378,0.0,0.0,ok
+4 quarters = year: out_of_home adjusted_revenue,FY26,412.18614,412.18614,0.0,0.0,ok
+4 quarters = year: out_of_home contribution,FY26,210.57417,210.57417,0.0,0.0,ok
+4 quarters = year: out_of_home gov,FY26,4644.51757,4644.51757,0.0,0.0,ok
+4 quarters = year: platform_innovations adjusted_ebitda,FY26,-196.88222,-196.88222,0.0,0.0,ok
+4 quarters = year: platform_innovations adjusted_revenue,FY26,61.04477,61.04477,0.0,0.0,ok
+4 quarters = year: quick_commerce adjusted_ebitda,FY26,-3511.94517,-3511.94517,-0.0,0.0,ok
+4 quarters = year: quick_commerce adjusted_revenue,FY26,4039.49388,4039.49388,0.0,0.0,ok
+4 quarters = year: quick_commerce contribution,FY26,-784.04126,-784.04126,0.0,0.0,ok
+4 quarters = year: quick_commerce gov,FY26,28496.31702,28496.31702,0.0,0.0,ok
+4 quarters = year: quick_commerce nov,FY26,20210.23757,20210.23757,0.0,0.0,ok
+4 quarters = year: supply_chain adjusted_ebitda,FY26,-191.73419,-191.73419,0.0,0.0,ok
+4 quarters = year: supply_chain revenue,FY26,10935.08585,10935.08585,0.0,0.0,ok
+4 quarters = year: group adj EBITDA,FY26,-2871.2046,-2871.2046,-0.0,0.0,ok
+PAT to adj EBITDA walk adds up,FY24,-1835.6,-1835.6,0.0,0.0,ok
+appendix adj EBITDA = segment sheet,FY24,-1835.6,-1835.567,-0.033,0.0018,ok
+appendix adj revenue = segment sheet,FY24,12320.314,12320.314,0.0,0.0,ok
+cash burn walk adds up,FY24,-1637.0,-1637.0,0.0,0.0,ok
+closing cash walk adds up,FY24,5370.0,5370.0,0.0,0.0,ok
+PAT to adj EBITDA walk adds up,FY25,-1911.457,-1911.457,0.0,0.0,ok
+appendix adj EBITDA = segment sheet,FY25,-1911.457,-1911.453,-0.004,0.00021,ok
+appendix adj revenue = segment sheet,FY25,16332.458,16332.51783,-0.05983,0.00037,ok
+cash burn walk adds up,FY25,-2433.081,-2433.081,0.0,0.0,ok
+closing cash walk adds up,FY25,6694.703,6694.703,0.0,0.0,ok
+PAT to adj EBITDA walk adds up,FY26,-2872.089,-2871.089,-1.0,0.03483,ok
+appendix adj EBITDA = segment sheet,FY26,-2871.089,-2871.2046,0.1156,0.00403,ok
+appendix adj revenue = segment sheet,FY26,24315.013,24315.2484,-0.2354,0.00097,ok
+cash burn walk adds up,FY26,-3302.0,-3302.0,0.0,0.0,ok
+closing cash walk adds up,FY26,15052.703,15052.703,0.0,0.0,ok
+PAT to adj EBITDA walk adds up,Q1FY25,-347.8,-347.8,-0.0,0.0,ok
+appendix adj EBITDA = segment sheet,Q1FY25,-347.8,-347.8,0.0,0.0,ok
+appendix adj revenue = segment sheet,Q1FY25,3477.287,3477.28667,0.00033,1e-05,ok
+cash burn walk adds up,Q1FY25,-312.0,-312.0,0.0,0.0,ok
+closing cash walk adds up,Q1FY25,4830.0,4830.0,0.0,0.0,ok
+PAT to adj EBITDA walk adds up,Q2FY25,-341.2,-341.2,0.0,0.0,ok
+appendix adj EBITDA = segment sheet,Q2FY25,-341.2,-341.24,0.04,0.01172,ok
+appendix adj revenue = segment sheet,Q2FY25,3871.702,3872.702,-1.0,0.02582,DIFF
+cash burn walk adds up,Q2FY25,-329.0,-329.0,0.0,0.0,ok
+closing cash walk adds up,Q2FY25,4531.0,4531.0,0.0,0.0,ok
+PAT to adj EBITDA walk adds up,Q3FY25,-490.363,-490.363,-0.0,0.0,ok
+appendix adj EBITDA = segment sheet,Q3FY25,-490.363,-490.463,0.1,0.02039,ok
+appendix adj revenue = segment sheet,Q3FY25,4264.494,4264.49364,0.00036,1e-05,ok
+cash burn walk adds up,Q3FY25,-786.0,-786.0,0.0,0.0,ok
+closing cash walk adds up,Q3FY25,8183.0,8183.0,0.0,0.0,ok
+PAT to adj EBITDA walk adds up,Q4FY25,-731.974,-731.974,0.0,0.0,ok
+appendix adj EBITDA = segment sheet,Q4FY25,-731.974,-731.95,-0.024,0.00328,ok
+appendix adj revenue = segment sheet,Q4FY25,4717.975,4718.03551,-0.06051,0.00128,ok
+cash burn walk adds up,Q4FY25,-1006.081,-1006.081,0.0,0.0,ok
+closing cash walk adds up,Q4FY25,6694.703,6694.703,0.0,0.0,ok
+PAT to adj EBITDA walk adds up,Q1FY26,-813.089,-813.089,-0.0,0.0,ok
+appendix adj EBITDA = segment sheet,Q1FY26,-813.089,-812.75,-0.339,0.04171,ok
+appendix adj revenue = segment sheet,Q1FY26,5308.103,5308.09605,0.00695,0.00013,ok
+cash burn walk adds up,Q1FY26,-1053.0,-1053.0,0.0,0.0,ok
+closing cash walk adds up,Q1FY26,5353.703,5354.0,-0.297,0.00555,ok
+PAT to adj EBITDA walk adds up,Q2FY26,-695.0,-695.0,-0.0,0.0,ok
+appendix adj EBITDA = segment sheet,Q2FY26,-695.0,-695.07418,0.07418,0.01067,ok
+appendix adj revenue = segment sheet,Q2FY26,5910.6,5911.02468,-0.42468,0.00718,ok
+cash burn walk adds up,Q2FY26,-740.0,-740.0,0.0,0.0,ok
+closing cash walk adds up,Q2FY26,4605.0,4605.0,0.0,0.0,ok
+PAT to adj EBITDA walk adds up,Q3FY26,-712.0,-712.0,0.0,0.0,ok
+appendix adj EBITDA = segment sheet,Q3FY26,-712.0,-711.53182,-0.46818,0.0658,ok
+appendix adj revenue = segment sheet,Q3FY26,6431.31,6431.30895,0.00105,2e-05,ok
+cash burn walk adds up,Q3FY26,-903.0,-903.0,0.0,0.0,ok
+closing cash walk adds up,Q3FY26,13512.0,13512.0,0.0,0.0,ok
+PAT to adj EBITDA walk adds up,Q4FY26,-652.0,-652.0,0.0,0.0,ok
+appendix adj EBITDA = segment sheet,Q4FY26,-652.0,-651.8486,-0.1514,0.02323,ok
+appendix adj revenue = segment sheet,Q4FY26,6665.0,6664.81872,0.18128,0.00272,ok
+cash burn walk adds up,Q4FY26,-606.0,-606.0,0.0,0.0,ok
+closing cash walk adds up,Q4FY26,15053.0,15053.0,0.0,0.0,ok
+PAT to adj EBITDA walk adds up,Q1FY27,-651.0,-651.0,0.0,0.0,ok
+appendix adj EBITDA = segment sheet,Q1FY27,-651.0,-650.57139,-0.42861,0.06588,ok
+appendix adj revenue = segment sheet,Q1FY27,7112.0,7112.07323,-0.07323,0.00103,ok
+cash burn walk adds up,Q1FY27,-695.0,-695.0,0.0,0.0,ok
+closing cash walk adds up,Q1FY27,14366.703,14366.703,0.0,0.0,ok
+PAT to adj EBITDA walk adds up,Q2FY27,-760.0,-760.0,-0.0,0.0,ok
+appendix adj EBITDA = segment sheet,Q2FY27,-760.0,-759.50643,-0.49357,0.06499,ok
+appendix adj revenue = segment sheet,Q2FY27,7909.0,7908.68212,0.31788,0.00402,ok
+cash burn walk adds up,Q2FY27,-708.0,-708.0,0.0,0.0,ok
+closing cash walk adds up,Q2FY27,13661.703,13661.703,0.0,0.0,ok
+letters: 4 quarters = year advertising_promotion,FY26,4207.0,4207.0,0.0,0.0,ok
+letters: 4 quarters = year delivery_related,FY26,5849.0,5849.0,0.0,0.0,ok
+letters: 4 quarters = year employee_expense,FY26,2716.0,2716.0,0.0,0.0,ok
+orders: food + instamart + out-of-home = B2C,FY24,760.18,760.18,0.0,0.0,ok
+orders: food + instamart + out-of-home = B2C,FY25,923.9,923.91,-0.01,0.00108,ok
+orders: food + instamart + out-of-home = B2C,FY26,1141.61342,1141.61342,-0.0,0.0,ok
+hand-read segment results = workbook segment result,Q1FY27,-477.0,-477.0,-0.0,0.0,ok
+hand-read segment results = workbook segment result,Q2FY27,-576.0,-576.0,0.0,0.0,ok
+letter Instamart orders = annual,FY26,412.2,412.20801,-0.00801,0.00194,ok

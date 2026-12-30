@@ -1,0 +1,8 @@
+case,annualised_nov,net_basket,contribution_per_order,contribution_pct_nov,orders_mn,contribution,overhead,result,room_for_overhead_pct
+"Blinkit at break-even, Q3 FY26",53200.0,547.5408,30.3,5.5338,242.9043,736.0,732.0,4.0,0.5464
+"Instamart at Blinkit's point, today's basket and overhead",53200.0,506.0844,30.3,5.9871,262.802,796.2901,801.943,-5.6529,-0.7049
+"Swiggy's plan, today's basket and overhead",60000,506.0844,30,5.9279,296.3932,889.1797,801.943,87.2367,10.8782
+Swiggy's plan at a 550 basket,60000,550,30,5.4545,272.7273,818.1818,801.943,16.2388,2.0249
+Swiggy's plan with supply chain loss (31) counted as Blinkit does,60000,506.0844,30,5.9279,296.3932,889.1797,832.943,56.2367,6.7516
+Swiggy's plan plus Rs 4.5 from owned inventory,60000,506.0844,34.5,6.817,296.3932,1022.5566,801.943,220.6137,27.5099
+"Swiggy's plan plus owned inventory, supply chain counted",60000,506.0844,34.5,6.817,296.3932,1022.5566,832.943,189.6137,22.7643

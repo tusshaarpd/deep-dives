@@ -1,0 +1,62 @@
+period,segment,metric,value,unit,source,note
+Q2FY24,quick_commerce,aov_gov,463,INR per order,Q2FY25 letter p7,GOV basis
+Q3FY24,quick_commerce,aov_gov,469,INR per order,Q2FY25 letter p7,GOV basis
+Q4FY24,quick_commerce,aov_gov,465,INR per order,Q2FY25 letter p7,GOV basis
+Q1FY25,quick_commerce,aov_gov,487,INR per order,Q2FY25 letter p7,GOV basis
+Q2FY25,quick_commerce,aov_gov,499,INR per order,Q2FY25 letter p7,GOV basis
+Q4FY25,quick_commerce,orders,88.6,million,Q4FY26 letter p7,
+Q1FY26,quick_commerce,orders,92.4,million,Q4FY26 letter p7,
+Q2FY26,quick_commerce,orders,100.8,million,Q2FY27 letter p7,
+Q3FY26,quick_commerce,orders,106.4,million,Q2FY27 letter p7,
+Q4FY26,quick_commerce,orders,112.6,million,Q2FY27 letter p7,
+Q1FY27,quick_commerce,orders,114.5,million,Q2FY27 letter p7,
+Q2FY27,quick_commerce,orders,130.3,million,Q2FY27 letter p7,
+Q4FY25,platform,b2c_orders,246,million,Q4FY26 letter p5,rounded
+Q1FY26,platform,b2c_orders,264,million,Q4FY26 letter p5,rounded
+Q2FY26,platform,b2c_orders,282,million,Q2FY27 letter p5,rounded
+Q3FY26,platform,b2c_orders,294,million,Q2FY27 letter p5,rounded
+Q4FY26,platform,b2c_orders,301,million,Q2FY27 letter p5,rounded
+Q1FY27,platform,b2c_orders,308,million,Q2FY27 letter p5,rounded
+Q2FY27,platform,b2c_orders,334,million,Q2FY27 letter p5,rounded
+Q4FY25,group,advertising_promotion,978,INR crore,Q4FY26 letter Annexure A,group total; not split by segment
+Q1FY26,group,advertising_promotion,1036,INR crore,Q1FY27 letter Annexure A,group total; not split by segment
+Q2FY26,group,advertising_promotion,1039,INR crore,Q2FY27 letter Annexure A,group total; not split by segment
+Q3FY26,group,advertising_promotion,1108,INR crore,Q4FY26 letter Annexure A,group total; not split by segment
+Q4FY26,group,advertising_promotion,1024,INR crore,Q4FY26 letter Annexure A,group total; not split by segment
+Q1FY27,group,advertising_promotion,1160,INR crore,Q1FY27 letter Annexure A,group total; not split by segment
+Q2FY27,group,advertising_promotion,1298,INR crore,Q2FY27 letter Annexure A,group total; not split by segment
+FY25,group,advertising_promotion,2712,INR crore,Q4FY26 letter Annexure A,group total; not split by segment
+FY26,group,advertising_promotion,4207,INR crore,Q4FY26 letter Annexure A,group total; not split by segment
+Q4FY25,group,delivery_related,1161,INR crore,Q4FY26 letter Annexure A,
+Q1FY26,group,delivery_related,1313,INR crore,Q1FY27 letter Annexure A,
+Q2FY26,group,delivery_related,1426,INR crore,Q2FY27 letter Annexure A,
+Q3FY26,group,delivery_related,1533,INR crore,Q4FY26 letter Annexure A,
+Q4FY26,group,delivery_related,1577,INR crore,Q4FY26 letter Annexure A,
+Q1FY27,group,delivery_related,1750,INR crore,Q1FY27 letter Annexure A,
+Q2FY27,group,delivery_related,1895,INR crore,Q2FY27 letter Annexure A,
+FY25,group,delivery_related,4429,INR crore,Q4FY26 letter Annexure A,
+FY26,group,delivery_related,5849,INR crore,Q4FY26 letter Annexure A,
+Q4FY25,group,employee_expense,696,INR crore,Q4FY26 letter Annexure A,includes share-based pay
+Q1FY26,group,employee_expense,686,INR crore,Q1FY27 letter Annexure A,includes share-based pay
+Q2FY26,group,employee_expense,690,INR crore,Q2FY27 letter Annexure A,includes share-based pay
+Q3FY26,group,employee_expense,673,INR crore,Q4FY26 letter Annexure A,includes share-based pay
+Q4FY26,group,employee_expense,667,INR crore,Q4FY26 letter Annexure A,includes share-based pay
+Q1FY27,group,employee_expense,662,INR crore,Q1FY27 letter Annexure A,includes share-based pay
+Q2FY27,group,employee_expense,676,INR crore,Q2FY27 letter Annexure A,includes share-based pay
+FY25,group,employee_expense,2549,INR crore,Q4FY26 letter Annexure A,includes share-based pay
+FY26,group,employee_expense,2716,INR crore,Q4FY26 letter Annexure A,includes share-based pay
+Q1FY27,food_delivery,segment_result_pre_lease_rent,299,INR crore,Q2FY27 results note 4,scanned table read by hand
+Q1FY27,out_of_home,segment_result_pre_lease_rent,14,INR crore,Q2FY27 results note 4,scanned table read by hand
+Q1FY27,quick_commerce,segment_result_pre_lease_rent,-651,INR crore,Q2FY27 results note 4,scanned table read by hand
+Q1FY27,supply_chain,segment_result_pre_lease_rent,-8,INR crore,Q2FY27 results note 4,scanned table read by hand
+Q1FY27,platform_innovations,segment_result_pre_lease_rent,-131,INR crore,Q2FY27 results note 4,scanned table read by hand
+Q2FY27,food_delivery,segment_result_pre_lease_rent,349,INR crore,Q2FY27 results note 4,scanned table read by hand
+Q2FY27,out_of_home,segment_result_pre_lease_rent,8,INR crore,Q2FY27 results note 4,scanned table read by hand
+Q2FY27,quick_commerce,segment_result_pre_lease_rent,-764,INR crore,Q2FY27 results note 4,scanned table read by hand
+Q2FY27,supply_chain,segment_result_pre_lease_rent,-7,INR crore,Q2FY27 results note 4,scanned table read by hand
+Q2FY27,platform_innovations,segment_result_pre_lease_rent,-162,INR crore,Q2FY27 results note 4,scanned table read by hand
+Q4FY24,quick_commerce,cities,27,count,Q2FY25 letter p11,March 2024
+Q2FY25,quick_commerce,cities,54,count,Q2FY25 letter p11,
+Q4FY26,quick_commerce,cities,129,count,Q4FY26 letter p4,
+Q1FY27,quick_commerce,cities,131,count,Q1FY27 letter p4,
+Q2FY27,quick_commerce,cities,133,count,Q2FY27 letter p4,

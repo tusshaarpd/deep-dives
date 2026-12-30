@@ -1,0 +1,6 @@
+scenario,ebitda_Q4FY28,group_breakeven,instamart_breakeven,pat_FY29,pat_FY30,cash_low,cash_low_quarter,burn_FY28,runway_years_from_Q4FY28,gov_growth_FY28,gov_growth_FY29,lowest_gov_growth_to_FY31,target_ebitda,target_pat,target_growth,target_cash
+base,-143.7063,Q2FY29,not by Q4FY31,-353.3568,1049.0052,10559.4793,Q2FY29,1508.1942,7.1414,23.6572,20.7506,17.0785,no,no,yes,yes
+upside,304.8516,Q3FY28,Q1FY30,2182.4132,4810.8767,11953.7769,Q2FY28,174.9694,70.2148,31.3233,27.0798,20.6676,yes,yes,yes,yes
+downside,-679.4743,not by Q4FY31,not by Q4FY31,-3558.734,-3384.2061,427.1817,Q4FY31,3236.06,2.7044,17.0819,14.0924,11.5398,no,no,no,thin
+current,-547.9519,Q2FY31,not by Q4FY31,-2623.1164,-1877.8772,4183.6284,Q4FY31,3065.286,2.9057,28.0996,23.5285,17.5582,no,no,yes,yes
+focus,49.7176,Q4FY28,not by Q4FY31,500.2636,1874.2751,11731.3648,Q3FY28,620.5856,18.9888,15.8969,15.8356,15.7682,yes,yes,no,yes

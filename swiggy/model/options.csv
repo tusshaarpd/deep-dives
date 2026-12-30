@@ -1,0 +1,12 @@
+id,label,low,base,high,basis,evidence
+disc,Discount rate % a year,17,15,13,Judgement,FY26 annual report uses 18.9% and 20.4% for its small units; a larger listed group would be lower
+mult,Deal or end value as a multiple of annualised NOV,0.2,0.45,0.9,Peer deals,Dingdong-Meituan about 0.20x; DoorDash-Instacart about 0.40x; Zepto 2026 talks about 0.7-1.2x; Zomato-Blinkit 2022 about 0.92x of GOV
+deal_cost,Deal costs % of price,8,5,3,Judgement,Advisers; tax and price adjustments not known
+strand,Group cost left behind a quarter after exit (fades to zero over 8 quarters),140,80,40,Judgement,About 10% of Instamart costs below contribution
+synergy,Cost saving from a merger % of Instamart costs below contribution,10,20,30,Judgement,No Indian precedent disclosed; DoorDash-Instacart targets US$500m
+integration,Merger integration cost INR crore,500,300,200,Judgement,About half a year of base synergy
+stake,Swiggy share after a merger %,50,50,50,Assumption,Equal partners; Swiggy no longer consolidates
+exit_cost,One-off cost to close INR crore,2200,1500,900,Derived / judgement,Lease liabilities 2514 at Sep 2026; Instamart pays 71% of lease rent; half settled is about 900; plus about 600 for staff and suppliers
+sign,Quarter agreement is signed,Q1FY28,Q1FY28,Q1FY28,Assumption,After Q4 FY27 results
+close,Quarter the deal completes,Q4FY28,Q4FY28,Q4FY28,Assumption,Competition review clock is 150 days plus preparation and conditions; Dingdong-Meituan still pending after nine months
+shut,Last quarter of trading if closed,Q1FY28,Q1FY28,Q1FY28,Assumption,Wind-down over one quarter

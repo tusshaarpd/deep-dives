@@ -1,0 +1,6 @@
+case,orders_per_store_growth_cut_points,instamart_overhead_Q4FY28,annualised_nov_Q4FY28,nov_vs_base_pct,group_ebitda_Q4FY28,group_breakeven,pat_FY29,gov_growth_FY29,go_alone_value_low,go_alone_value_base,go_alone_value_high,sell_value_same_plan,sell_minus_go_alone
+Base plan (reference),0.0,893.0031,37750.7542,0.0,-143.7063,Q2FY29,-353.3568,20.7506,-3411.4827,5572.0012,23607.5056,7716.0947,2144.0935
+"Overhead flat, no orders lost",0.0,801.943,37750.7542,0.0,-52.6462,Q1FY29,192.1956,20.7506,-1780.6453,7281.5431,25401.747,8008.4916,726.9485
+"Overhead flat, orders per store 0.5 points a quarter slower",0.5,801.943,36848.4773,-2.3901,-67.9605,Q1FY29,77.1739,19.6234,-2592.6144,5712.2096,22350.5364,7694.9023,1982.6926
+"Overhead flat, 1 point slower",1.0,801.943,35963.5352,-4.7343,-82.9806,Q1FY29,-34.1723,18.5324,-3352.6644,4251.3931,19519.0146,7387.1703,3135.7772
+"Overhead flat, 2 points slower",2.0,801.943,34244.6547,-9.2875,-112.1551,Q2FY29,-246.2527,16.457,-4730.1299,1626.4637,14455.231,6788.9455,5162.4818

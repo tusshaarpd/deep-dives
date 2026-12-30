@@ -1,0 +1,1218 @@
+period,segment,metric,value,unit,value_inr_cr,source_sheet,source_cell,source_label
+Q1FY24,platform,b2c_gov,82.77186194926,INR bn,8277.186194926,Quarterly numbers,C8,B2C GOV
+Q2FY24,platform,b2c_gov,87.02700263092949,INR bn,8702.70026309295,Quarterly numbers,D8,B2C GOV
+Q3FY24,platform,b2c_gov,88.04162156981343,INR bn,8804.162156981343,Quarterly numbers,E8,B2C GOV
+Q4FY24,platform,b2c_gov,91.8502521,INR bn,9185.02521,Quarterly numbers,F8,B2C GOV
+Q1FY25,platform,b2c_gov,101.8958557,INR bn,10189.58557,Quarterly numbers,G8,B2C GOV
+Q2FY25,platform,b2c_gov,113.0627543,INR bn,11306.27543,Quarterly numbers,H8,B2C GOV
+Q3FY25,platform,b2c_gov,121.64864130000001,INR bn,12164.864130000002,Quarterly numbers,I8,B2C GOV
+Q4FY25,platform,b2c_gov,128.8827651,INR bn,12888.27651,Quarterly numbers,J8,B2C GOV
+Q1FY26,platform,b2c_gov,147.97317906,INR bn,14797.317906,Quarterly numbers,K8,B2C GOV
+Q2FY26,platform,b2c_gov,166.83028447669997,INR bn,16683.028447669996,Quarterly numbers,L8,B2C GOV
+Q3FY26,platform,b2c_gov,181.2238777,INR bn,18122.38777,Quarterly numbers,M8,B2C GOV
+Q4FY26,platform,b2c_gov,181.31152656199998,INR bn,18131.1526562,Quarterly numbers,N8,B2C GOV
+Q1FY27,platform,b2c_gov,189.25556246999997,INR bn,18925.556246999997,Quarterly numbers,O8,B2C GOV
+Q2FY27,platform,b2c_gov,207.926068,INR bn,20792.606799999998,Quarterly numbers,P8,B2C GOV
+Q1FY24,platform,b2c_gov_yoy,0.3325368978887888,ratio,,Quarterly numbers,C9,YoY
+Q2FY24,platform,b2c_gov_yoy,0.2527458669468323,ratio,,Quarterly numbers,D9,YoY
+Q3FY24,platform,b2c_gov_yoy,0.21414948450365356,ratio,,Quarterly numbers,E9,YoY
+Q4FY24,platform,b2c_gov_yoy,0.25297045398739537,ratio,,Quarterly numbers,F9,YoY
+Q1FY25,platform,b2c_gov_yoy,0.2310446243490718,ratio,,Quarterly numbers,G9,YoY
+Q2FY25,platform,b2c_gov_yoy,0.29916865894468225,ratio,,Quarterly numbers,H9,YoY
+Q3FY25,platform,b2c_gov_yoy,0.3817174096860265,ratio,,Quarterly numbers,I9,YoY
+Q4FY25,platform,b2c_gov_yoy,0.40318357493109147,ratio,,Quarterly numbers,J9,YoY
+Q1FY26,platform,b2c_gov_yoy,0.4522001708848695,ratio,,Quarterly numbers,K9,YoY
+Q2FY26,platform,b2c_gov_yoy,0.4755547528413606,ratio,,Quarterly numbers,L9,YoY
+Q3FY26,platform,b2c_gov_yoy,0.4897320328722816,ratio,,Quarterly numbers,M9,YoY
+Q4FY26,platform,b2c_gov_yoy,0.40679420108127395,ratio,,Quarterly numbers,N9,YoY
+Q1FY27,platform,b2c_gov_yoy,0.2789855815239384,ratio,,Quarterly numbers,O9,YoY
+Q2FY27,platform,b2c_gov_yoy,0.246332874467043,ratio,,Quarterly numbers,P9,YoY
+Q1FY24,platform,b2c_gov_qoq,0.12912806522331044,ratio,,Quarterly numbers,C10,QoQ
+Q2FY24,platform,b2c_gov_qoq,0.05140805802191495,ratio,,Quarterly numbers,D10,QoQ
+Q3FY24,platform,b2c_gov_qoq,0.011658668093934121,ratio,,Quarterly numbers,E10,QoQ
+Q4FY24,platform,b2c_gov_qoq,0.04325943187185044,ratio,,Quarterly numbers,F10,QoQ
+Q1FY25,platform,b2c_gov_qoq,0.10936936339666281,ratio,,Quarterly numbers,G10,QoQ
+Q2FY25,platform,b2c_gov_qoq,0.10959129322077032,ratio,,Quarterly numbers,H10,QoQ
+Q3FY25,platform,b2c_gov_qoq,0.07593912825808458,ratio,,Quarterly numbers,I10,QoQ
+Q4FY25,platform,b2c_gov_qoq,0.05946736209046333,ratio,,Quarterly numbers,J10,QoQ
+Q1FY26,platform,b2c_gov_qoq,0.14812231833471112,ratio,,Quarterly numbers,K10,QoQ
+Q2FY26,platform,b2c_gov_qoq,0.12743596871061214,ratio,,Quarterly numbers,L10,QoQ
+Q3FY26,platform,b2c_gov_qoq,0.08627686075372165,ratio,,Quarterly numbers,M10,QoQ
+Q4FY26,platform,b2c_gov_qoq,0.00048364963332847566,ratio,,Quarterly numbers,N10,QoQ
+Q1FY27,platform,b2c_gov_qoq,0.04381429056736508,ratio,,Quarterly numbers,O10,QoQ
+Q2FY27,platform,b2c_gov_qoq,0.09865234757873798,ratio,,Quarterly numbers,P10,QoQ
+Q1FY24,platform,b2c_adjusted_ebitda,-4.04317,INR bn,-404.317,Quarterly numbers,C11,B2C Adjusted EBITDA
+Q2FY24,platform,b2c_adjusted_ebitda,-4.4614782847,INR bn,-446.14782847000004,Quarterly numbers,D11,B2C Adjusted EBITDA
+Q3FY24,platform,b2c_adjusted_ebitda,-3.7200100000000003,INR bn,-372.00100000000003,Quarterly numbers,E11,B2C Adjusted EBITDA
+Q4FY24,platform,b2c_adjusted_ebitda,-3.0740890940999996,INR bn,-307.40890941,Quarterly numbers,F11,B2C Adjusted EBITDA
+Q1FY25,platform,b2c_adjusted_ebitda,-2.73229,INR bn,-273.229,Quarterly numbers,G11,B2C Adjusted EBITDA
+Q2FY25,platform,b2c_adjusted_ebitda,-2.5580700000000003,INR bn,-255.80700000000002,Quarterly numbers,H11,B2C Adjusted EBITDA
+Q3FY25,platform,b2c_adjusted_ebitda,-4.0209024,INR bn,-402.09024,Quarterly numbers,I11,B2C Adjusted EBITDA
+Q4FY25,platform,b2c_adjusted_ebitda,-6.25042607068,INR bn,-625.0426070679999,Quarterly numbers,J11,B2C Adjusted EBITDA
+Q1FY26,platform,b2c_adjusted_ebitda,-6.993681938,INR bn,-699.3681938,Quarterly numbers,K11,B2C Adjusted EBITDA
+Q2FY26,platform,b2c_adjusted_ebitda,-6.031949600000001,INR bn,-603.19496,Quarterly numbers,L11,B2C Adjusted EBITDA
+Q3FY26,platform,b2c_adjusted_ebitda,-6.285788199999999,INR bn,-628.57882,Quarterly numbers,M11,B2C Adjusted EBITDA
+Q4FY26,platform,b2c_adjusted_ebitda,-5.514376,INR bn,-551.4376000000001,Quarterly numbers,N11,B2C Adjusted EBITDA
+Q1FY27,platform,b2c_adjusted_ebitda,-4.718406030000001,INR bn,-471.84060300000004,Quarterly numbers,O11,B2C Adjusted EBITDA
+Q2FY27,platform,b2c_adjusted_ebitda,-5.461998640999999,INR bn,-546.1998640999999,Quarterly numbers,P11,B2C Adjusted EBITDA
+Q1FY24,platform,b2c_adjusted_ebitda_pct_gov,-0.04884715535913043,ratio,,Quarterly numbers,C12,B2C Adjusted EBITDA (as a % of GOV)
+Q2FY24,platform,b2c_adjusted_ebitda_pct_gov,-0.05126544807731188,ratio,,Quarterly numbers,D12,B2C Adjusted EBITDA (as a % of GOV)
+Q3FY24,platform,b2c_adjusted_ebitda_pct_gov,-0.042252856474822915,ratio,,Quarterly numbers,E12,B2C Adjusted EBITDA (as a % of GOV)
+Q4FY24,platform,b2c_adjusted_ebitda_pct_gov,-0.03346848836901559,ratio,,Quarterly numbers,F12,B2C Adjusted EBITDA (as a % of GOV)
+Q1FY25,platform,b2c_adjusted_ebitda_pct_gov,-0.02681453510773157,ratio,,Quarterly numbers,G12,B2C Adjusted EBITDA (as a % of GOV)
+Q2FY25,platform,b2c_adjusted_ebitda_pct_gov,-0.022625222743224826,ratio,,Quarterly numbers,H12,B2C Adjusted EBITDA (as a % of GOV)
+Q3FY25,platform,b2c_adjusted_ebitda_pct_gov,-0.033053409861635664,ratio,,Quarterly numbers,I12,B2C Adjusted EBITDA (as a % of GOV)
+Q4FY25,platform,b2c_adjusted_ebitda_pct_gov,-0.04849698922761551,ratio,,Quarterly numbers,J12,B2C Adjusted EBITDA (as a % of GOV)
+Q1FY26,platform,b2c_adjusted_ebitda_pct_gov,-0.04726317284272313,ratio,,Quarterly numbers,K12,B2C Adjusted EBITDA (as a % of GOV)
+Q2FY26,platform,b2c_adjusted_ebitda_pct_gov,-0.03615620280766494,ratio,,Quarterly numbers,L12,B2C Adjusted EBITDA (as a % of GOV)
+Q3FY26,platform,b2c_adjusted_ebitda_pct_gov,-0.03468520969629378,ratio,,Quarterly numbers,M12,B2C Adjusted EBITDA (as a % of GOV)
+Q4FY26,platform,b2c_adjusted_ebitda_pct_gov,-0.030413819267658883,ratio,,Quarterly numbers,N12,B2C Adjusted EBITDA (as a % of GOV)
+Q1FY27,platform,b2c_adjusted_ebitda_pct_gov,-0.02493139947074445,ratio,,Quarterly numbers,O12,B2C Adjusted EBITDA (as a % of GOV)
+Q2FY27,platform,b2c_adjusted_ebitda_pct_gov,-0.026268945945729132,ratio,,Quarterly numbers,P12,B2C Adjusted EBITDA (as a % of GOV)
+Q1FY24,platform,consolidated_adjusted_revenue,26.938,INR bn,2693.7999999999997,Quarterly numbers,C13,Consolidated Adjusted Revenue
+Q2FY24,platform,consolidated_adjusted_revenue,30.60520925,INR bn,3060.5209250000003,Quarterly numbers,D13,Consolidated Adjusted Revenue
+Q3FY24,platform,consolidated_adjusted_revenue,32.9762664,INR bn,3297.62664,Quarterly numbers,E13,Consolidated Adjusted Revenue
+Q4FY24,platform,consolidated_adjusted_revenue,32.68318,INR bn,3268.318,Quarterly numbers,F13,Consolidated Adjusted Revenue
+Q1FY25,platform,consolidated_adjusted_revenue,34.7728667,INR bn,3477.28667,Quarterly numbers,G13,Consolidated Adjusted Revenue
+Q2FY25,platform,consolidated_adjusted_revenue,38.72702,INR bn,3872.702,Quarterly numbers,H13,Consolidated Adjusted Revenue
+Q3FY25,platform,consolidated_adjusted_revenue,42.64493644,INR bn,4264.493644,Quarterly numbers,I13,Consolidated Adjusted Revenue
+Q4FY25,platform,consolidated_adjusted_revenue,47.180355148000004,INR bn,4718.035514800001,Quarterly numbers,J13,Consolidated Adjusted Revenue
+Q1FY26,platform,consolidated_adjusted_revenue,53.080960497999996,INR bn,5308.0960497999995,Quarterly numbers,K13,Consolidated Adjusted Revenue
+Q2FY26,platform,consolidated_adjusted_revenue,59.110246769999996,INR bn,5911.024676999999,Quarterly numbers,L13,Consolidated Adjusted Revenue
+Q3FY26,platform,consolidated_adjusted_revenue,64.3130895,INR bn,6431.308950000001,Quarterly numbers,M13,Consolidated Adjusted Revenue
+Q4FY26,platform,consolidated_adjusted_revenue,66.64818720000001,INR bn,6664.818720000001,Quarterly numbers,N13,Consolidated Adjusted Revenue
+Q1FY27,platform,consolidated_adjusted_revenue,71.12073233000001,INR bn,7112.073233000001,Quarterly numbers,O13,Consolidated Adjusted Revenue
+Q2FY27,platform,consolidated_adjusted_revenue,79.08682122849999,INR bn,7908.682122849998,Quarterly numbers,P13,Consolidated Adjusted Revenue
+Q1FY24,platform,consolidated_adjusted_ebitda,-4.869,INR bn,-486.9,Quarterly numbers,C14,Consolidated Adjusted EBITDA
+Q2FY24,platform,consolidated_adjusted_ebitda,-4.887296031,INR bn,-488.7296031,Quarterly numbers,D14,Consolidated Adjusted EBITDA
+Q3FY24,platform,consolidated_adjusted_ebitda,-4.991175,INR bn,-499.1175,Quarterly numbers,E14,Consolidated Adjusted EBITDA
+Q4FY24,platform,consolidated_adjusted_ebitda,-3.6082524,INR bn,-360.82524,Quarterly numbers,F14,Consolidated Adjusted EBITDA
+Q1FY25,platform,consolidated_adjusted_ebitda,-3.478,INR bn,-347.8,Quarterly numbers,G14,Consolidated Adjusted EBITDA
+Q2FY25,platform,consolidated_adjusted_ebitda,-3.4124,INR bn,-341.24,Quarterly numbers,H14,Consolidated Adjusted EBITDA
+Q3FY25,platform,consolidated_adjusted_ebitda,-4.90463,INR bn,-490.463,Quarterly numbers,I14,Consolidated Adjusted EBITDA
+Q4FY25,platform,consolidated_adjusted_ebitda,-7.3195,INR bn,-731.9499999999999,Quarterly numbers,J14,Consolidated Adjusted EBITDA
+Q1FY26,platform,consolidated_adjusted_ebitda,-8.1275,INR bn,-812.75,Quarterly numbers,K14,Consolidated Adjusted EBITDA
+Q2FY26,platform,consolidated_adjusted_ebitda,-6.950741815,INR bn,-695.0741815,Quarterly numbers,L14,Consolidated Adjusted EBITDA
+Q3FY26,platform,consolidated_adjusted_ebitda,-7.115318199999999,INR bn,-711.5318199999999,Quarterly numbers,M14,Consolidated Adjusted EBITDA
+Q4FY26,platform,consolidated_adjusted_ebitda,-6.518486,INR bn,-651.8486,Quarterly numbers,N14,Consolidated Adjusted EBITDA
+Q1FY27,platform,consolidated_adjusted_ebitda,-6.505713930000001,INR bn,-650.5713930000001,Quarterly numbers,O14,Consolidated Adjusted EBITDA
+Q2FY27,platform,consolidated_adjusted_ebitda,-7.595064278399999,INR bn,-759.5064278399999,Quarterly numbers,P14,Consolidated Adjusted EBITDA
+Q1FY24,platform,average_monthly_transacting_users,13.88,million,,Quarterly numbers,C15,Average Monthly Transacting Users (million)
+Q2FY24,platform,average_monthly_transacting_users,14.36,million,,Quarterly numbers,D15,Average Monthly Transacting Users (million)
+Q3FY24,platform,average_monthly_transacting_users,14.17,million,,Quarterly numbers,E15,Average Monthly Transacting Users (million)
+Q4FY24,platform,average_monthly_transacting_users,14.74,million,,Quarterly numbers,F15,Average Monthly Transacting Users (million)
+Q1FY25,platform,average_monthly_transacting_users,15.99,million,,Quarterly numbers,G15,Average Monthly Transacting Users (million)
+Q2FY25,platform,average_monthly_transacting_users,17.11,million,,Quarterly numbers,H15,Average Monthly Transacting Users (million)
+Q3FY25,platform,average_monthly_transacting_users,17.75,million,,Quarterly numbers,I15,Average Monthly Transacting Users (million)
+Q4FY25,platform,average_monthly_transacting_users,19.83,million,,Quarterly numbers,J15,Average Monthly Transacting Users (million)
+Q1FY26,platform,average_monthly_transacting_users,21.62,million,,Quarterly numbers,K15,Average Monthly Transacting Users (million)
+Q2FY26,platform,average_monthly_transacting_users,22.93,million,,Quarterly numbers,L15,Average Monthly Transacting Users (million)
+Q3FY26,platform,average_monthly_transacting_users,24.29,million,,Quarterly numbers,M15,Average Monthly Transacting Users (million)
+Q4FY26,platform,average_monthly_transacting_users,25.22,million,,Quarterly numbers,N15,Average Monthly Transacting Users (million)
+Q1FY27,platform,average_monthly_transacting_users,26.18,million,,Quarterly numbers,O15,Average Monthly Transacting Users (million)
+Q2FY27,platform,average_monthly_transacting_users,27.75,million,,Quarterly numbers,P15,Average Monthly Transacting Users (million)
+Q1FY24,platform,average_monthly_transacting_delivery_partners,350280,count,,Quarterly numbers,C16,Average Monthly Transacting Delivery Partners (#)
+Q2FY24,platform,average_monthly_transacting_delivery_partners,404226,count,,Quarterly numbers,D16,Average Monthly Transacting Delivery Partners (#)
+Q3FY24,platform,average_monthly_transacting_delivery_partners,407580,count,,Quarterly numbers,E16,Average Monthly Transacting Delivery Partners (#)
+Q4FY24,platform,average_monthly_transacting_delivery_partners,408271,count,,Quarterly numbers,F16,Average Monthly Transacting Delivery Partners (#)
+Q1FY25,platform,average_monthly_transacting_delivery_partners,457249,count,,Quarterly numbers,G16,Average Monthly Transacting Delivery Partners (#)
+Q2FY25,platform,average_monthly_transacting_delivery_partners,521830.67,count,,Quarterly numbers,H16,Average Monthly Transacting Delivery Partners (#)
+Q3FY25,platform,average_monthly_transacting_delivery_partners,543561.67,count,,Quarterly numbers,I16,Average Monthly Transacting Delivery Partners (#)
+Q4FY25,platform,average_monthly_transacting_delivery_partners,538640.33,count,,Quarterly numbers,J16,Average Monthly Transacting Delivery Partners (#)
+Q1FY26,platform,average_monthly_transacting_delivery_partners,606079,count,,Quarterly numbers,K16,Average Monthly Transacting Delivery Partners (#)
+Q2FY26,platform,average_monthly_transacting_delivery_partners,690753,count,,Quarterly numbers,L16,Average Monthly Transacting Delivery Partners (#)
+Q3FY26,platform,average_monthly_transacting_delivery_partners,686502,count,,Quarterly numbers,M16,Average Monthly Transacting Delivery Partners (#)
+Q4FY26,platform,average_monthly_transacting_delivery_partners,612254,count,,Quarterly numbers,N16,Average Monthly Transacting Delivery Partners (#)
+Q1FY27,platform,average_monthly_transacting_delivery_partners,647925,count,,Quarterly numbers,O16,Average Monthly Transacting Delivery Partners (#)
+Q2FY27,platform,average_monthly_transacting_delivery_partners,756407,count,,Quarterly numbers,P16,Average Monthly Transacting Delivery Partners (#)
+Q1FY24,platform,platform_frequency,4.42,orders per user per month,,Quarterly numbers,C17,Platform Frequency (#)
+Q2FY24,platform,platform_frequency,4.5,orders per user per month,,Quarterly numbers,D17,Platform Frequency (#)
+Q3FY24,platform,platform_frequency,4.49,orders per user per month,,Quarterly numbers,E17,Platform Frequency (#)
+Q4FY24,platform,platform_frequency,4.51,orders per user per month,,Quarterly numbers,F17,Platform Frequency (#)
+Q1FY25,platform,platform_frequency,4.5,orders per user per month,,Quarterly numbers,G17,Platform Frequency (#)
+Q2FY25,platform,platform_frequency,4.53,orders per user per month,,Quarterly numbers,H17,Platform Frequency (#)
+Q3FY25,platform,platform_frequency,4.46,orders per user per month,,Quarterly numbers,I17,Platform Frequency (#)
+Q4FY25,platform,platform_frequency,4.22,orders per user per month,,Quarterly numbers,J17,Platform Frequency (#)
+Q1FY26,platform,platform_frequency,4.13,orders per user per month,,Quarterly numbers,K17,Platform Frequency (#)
+Q2FY26,platform,platform_frequency,4.1,orders per user per month,,Quarterly numbers,L17,Platform Frequency (#)
+Q3FY26,platform,platform_frequency,4.04,orders per user per month,,Quarterly numbers,M17,Platform Frequency (#)
+Q4FY26,platform,platform_frequency,4.01,orders per user per month,,Quarterly numbers,N17,Platform Frequency (#)
+Q1FY27,platform,platform_frequency,3.92,orders per user per month,,Quarterly numbers,O17,Platform Frequency (#)
+Q2FY27,platform,platform_frequency,4.01,orders per user per month,,Quarterly numbers,P17,Platform Frequency (#)
+Q1FY24,food_delivery,gov,59.587429276,INR bn,5958.7429276,Quarterly numbers,C23,GOV
+Q2FY24,food_delivery,gov,62.74764929,INR bn,6274.764929,Quarterly numbers,D23,GOV
+Q3FY24,food_delivery,gov,62.38063801147241,INR bn,6238.063801147241,Quarterly numbers,E23,GOV
+Q4FY24,food_delivery,gov,62.4586921,INR bn,6245.86921,Quarterly numbers,F23,GOV
+Q1FY25,food_delivery,gov,68.08344,INR bn,6808.343999999999,Quarterly numbers,G23,GOV
+Q2FY25,food_delivery,gov,71.90851,INR bn,7190.851000000001,Quarterly numbers,H23,GOV
+Q3FY25,food_delivery,gov,74.364474,INR bn,7436.4474,Quarterly numbers,I23,GOV
+Q4FY25,food_delivery,gov,73.46914,INR bn,7346.914,Quarterly numbers,J23,GOV
+Q1FY26,food_delivery,gov,80.86081432,INR bn,8086.081432,Quarterly numbers,K23,GOV
+Q2FY26,food_delivery,gov,85.4239437,INR bn,8542.39437,Quarterly numbers,L23,GOV
+Q3FY26,food_delivery,gov,89.5945722,INR bn,8959.45722,Quarterly numbers,M23,GOV
+Q4FY26,food_delivery,gov,90.051191692,INR bn,9005.119169200001,Quarterly numbers,N23,GOV
+Q1FY27,food_delivery,gov,94.89888867,INR bn,9489.888867,Quarterly numbers,O23,GOV
+Q2FY27,food_delivery,gov,100.544892629,INR bn,10054.4892629,Quarterly numbers,P23,GOV
+Q1FY24,food_delivery,gov_yoy,0.16561161014116066,ratio,,Quarterly numbers,C24,YoY
+Q2FY24,food_delivery,gov_yoy,0.17073892514117484,ratio,,Quarterly numbers,D24,YoY
+Q3FY24,food_delivery,gov_yoy,0.12864540798128354,ratio,,Quarterly numbers,E24,YoY
+Q4FY24,food_delivery,gov_yoy,0.13188005480835296,ratio,,Quarterly numbers,F24,YoY
+Q1FY25,food_delivery,gov_yoy,0.1425805883426814,ratio,,Quarterly numbers,G24,YoY
+Q2FY25,food_delivery,gov_yoy,0.14599528131582074,ratio,,Quarterly numbers,H24,YoY
+Q3FY25,food_delivery,gov_yoy,0.19210826260423364,ratio,,Quarterly numbers,I24,YoY
+Q4FY25,food_delivery,gov_yoy,0.1762836769359759,ratio,,Quarterly numbers,J24,YoY
+Q1FY26,food_delivery,gov_yoy,0.18767227860401903,ratio,,Quarterly numbers,K24,YoY
+Q2FY26,food_delivery,gov_yoy,0.18795318801627214,ratio,,Quarterly numbers,L24,YoY
+Q3FY26,food_delivery,gov_yoy,0.2048034145982125,ratio,,Quarterly numbers,M24,YoY
+Q4FY26,food_delivery,gov_yoy,0.2257009091436215,ratio,,Quarterly numbers,N24,YoY
+Q1FY27,food_delivery,gov_yoy,0.173607877536893,ratio,,Quarterly numbers,O24,YoY
+Q2FY27,food_delivery,gov_yoy,0.17701066321760095,ratio,,Quarterly numbers,P24,YoY
+Q1FY24,food_delivery,gov_qoq,0.07984686273646346,ratio,,Quarterly numbers,C25,QoQ
+Q2FY24,food_delivery,gov_qoq,0.05303501178683745,ratio,,Quarterly numbers,D25,QoQ
+Q3FY24,food_delivery,gov_qoq,-0.005849004427741611,ratio,,Quarterly numbers,E25,QoQ
+Q4FY24,food_delivery,gov_qoq,0.001251255053102085,ratio,,Quarterly numbers,F25,QoQ
+Q1FY25,food_delivery,gov_qoq,0.09005548644845862,ratio,,Quarterly numbers,G25,QoQ
+Q2FY25,food_delivery,gov_qoq,0.05618209068166968,ratio,,Quarterly numbers,H25,QoQ
+Q3FY25,food_delivery,gov_qoq,0.034154010422410286,ratio,,Quarterly numbers,I25,QoQ
+Q4FY25,food_delivery,gov_qoq,-0.012039808148175735,ratio,,Quarterly numbers,J25,QoQ
+Q1FY26,food_delivery,gov_qoq,0.10060923974338087,ratio,,Quarterly numbers,K25,QoQ
+Q2FY26,food_delivery,gov_qoq,0.05643189990570452,ratio,,Quarterly numbers,L25,QoQ
+Q3FY26,food_delivery,gov_qoq,0.04882271081567979,ratio,,Quarterly numbers,M25,QoQ
+Q4FY26,food_delivery,gov_qoq,0.005096508424424329,ratio,,Quarterly numbers,N25,QoQ
+Q1FY27,food_delivery,gov_qoq,0.053832679911449244,ratio,,Quarterly numbers,O25,QoQ
+Q2FY27,food_delivery,gov_qoq,0.059494942861062716,ratio,,Quarterly numbers,P25,QoQ
+Q1FY24,food_delivery,adjusted_revenue,14.5453,INR bn,1454.53,Quarterly numbers,C26,Adjusted Revenue
+Q2FY24,food_delivery,adjusted_revenue,15.35067049,INR bn,1535.067049,Quarterly numbers,D26,Adjusted Revenue
+Q3FY24,food_delivery,adjusted_revenue,15.3279,INR bn,1532.79,Quarterly numbers,E26,Adjusted Revenue
+Q4FY24,food_delivery,adjusted_revenue,15.5916,INR bn,1559.1599999999999,Quarterly numbers,F26,Adjusted Revenue
+Q1FY25,food_delivery,adjusted_revenue,17.2963,INR bn,1729.6299999999999,Quarterly numbers,G26,Adjusted Revenue
+Q2FY25,food_delivery,adjusted_revenue,18.0803,INR bn,1808.0300000000002,Quarterly numbers,H26,Adjusted Revenue
+Q3FY25,food_delivery,adjusted_revenue,18.603881,INR bn,1860.3881000000001,Quarterly numbers,I26,Adjusted Revenue
+Q4FY25,food_delivery,adjusted_revenue,18.6670495,INR bn,1866.70495,Quarterly numbers,J26,Adjusted Revenue
+Q1FY26,food_delivery,adjusted_revenue,20.80028485,INR bn,2080.0284850000003,Quarterly numbers,K26,Adjusted Revenue
+Q2FY26,food_delivery,adjusted_revenue,22.057201,INR bn,2205.7201,Quarterly numbers,L26,Adjusted Revenue
+Q3FY26,food_delivery,adjusted_revenue,22.7744485,INR bn,2277.44485,Quarterly numbers,M26,Adjusted Revenue
+Q4FY26,food_delivery,adjusted_revenue,23.0424432,INR bn,2304.2443200000002,Quarterly numbers,N26,Adjusted Revenue
+Q1FY27,food_delivery,adjusted_revenue,24.70442512,INR bn,2470.442512,Quarterly numbers,O26,Adjusted Revenue
+Q2FY27,food_delivery,adjusted_revenue,26.193585463,INR bn,2619.3585463,Quarterly numbers,P26,Adjusted Revenue
+Q1FY24,food_delivery,contribution,3.124962,INR bn,312.4962,Quarterly numbers,C27,Contribution
+Q2FY24,food_delivery,contribution,3.179461655,INR bn,317.9461655,Quarterly numbers,D27,Contribution
+Q3FY24,food_delivery,contribution,3.6712,INR bn,367.12,Quarterly numbers,E27,Contribution
+Q4FY24,food_delivery,contribution,4.15354,INR bn,415.3539999999999,Quarterly numbers,F27,Contribution
+Q1FY25,food_delivery,contribution,4.3576,INR bn,435.76,Quarterly numbers,G27,Contribution
+Q2FY25,food_delivery,contribution,4.7784,INR bn,477.84000000000003,Quarterly numbers,H27,Contribution
+Q3FY25,food_delivery,contribution,5.500838,INR bn,550.0838,Quarterly numbers,I27,Contribution
+Q4FY25,food_delivery,contribution,5.7068834,INR bn,570.6883399999999,Quarterly numbers,J27,Contribution
+Q1FY26,food_delivery,contribution,5.93297714,INR bn,593.297714,Quarterly numbers,K27,Contribution
+Q2FY26,food_delivery,contribution,6.25837,INR bn,625.837,Quarterly numbers,L27,Contribution
+Q3FY26,food_delivery,contribution,6.846168,INR bn,684.6168,Quarterly numbers,M27,Contribution
+Q4FY26,food_delivery,contribution,7.023171818,INR bn,702.3171818,Quarterly numbers,N27,Contribution
+Q1FY27,food_delivery,contribution,7.190805,INR bn,719.0805,Quarterly numbers,O27,Contribution
+Q2FY27,food_delivery,contribution,7.709321144,INR bn,770.9321143999999,Quarterly numbers,P27,Contribution
+Q1FY24,food_delivery,contribution_margin_pct_gov,0.05244330956997065,ratio,,Quarterly numbers,C28,Contribution Margin (as a % of GOV)
+Q2FY24,food_delivery,contribution_margin_pct_gov,0.05067060983122289,ratio,,Quarterly numbers,D28,Contribution Margin (as a % of GOV)
+Q3FY24,food_delivery,contribution_margin_pct_gov,0.05885159429316561,ratio,,Quarterly numbers,E28,Contribution Margin (as a % of GOV)
+Q4FY24,food_delivery,contribution_margin_pct_gov,0.06650059199686635,ratio,,Quarterly numbers,F28,Contribution Margin (as a % of GOV)
+Q1FY25,food_delivery,contribution_margin_pct_gov,0.06400381649340868,ratio,,Quarterly numbers,G28,Contribution Margin (as a % of GOV)
+Q2FY25,food_delivery,contribution_margin_pct_gov,0.06645110571752912,ratio,,Quarterly numbers,H28,Contribution Margin (as a % of GOV)
+Q3FY25,food_delivery,contribution_margin_pct_gov,0.07397131592701106,ratio,,Quarterly numbers,I28,Contribution Margin (as a % of GOV)
+Q4FY25,food_delivery,contribution_margin_pct_gov,0.07767728600062557,ratio,,Quarterly numbers,J28,Contribution Margin (as a % of GOV)
+Q1FY26,food_delivery,contribution_margin_pct_gov,0.073373,ratio,,Quarterly numbers,K28,Contribution Margin (as a % of GOV)
+Q2FY26,food_delivery,contribution_margin_pct_gov,0.073265,ratio,,Quarterly numbers,L28,Contribution Margin (as a % of GOV)
+Q3FY26,food_delivery,contribution_margin_pct_gov,0.07641275394135985,ratio,,Quarterly numbers,M28,Contribution Margin (as a % of GOV)
+Q4FY26,food_delivery,contribution_margin_pct_gov,0.07799088147574094,ratio,,Quarterly numbers,N28,Contribution Margin (as a % of GOV)
+Q1FY27,food_delivery,contribution_margin_pct_gov,0.07577333202504825,ratio,,Quarterly numbers,O28,Contribution Margin (as a % of GOV)
+Q2FY27,food_delivery,contribution_margin_pct_gov,0.07667541276757416,ratio,,Quarterly numbers,P28,Contribution Margin (as a % of GOV)
+Q1FY24,food_delivery,adjusted_ebitda,-0.43195,INR bn,-43.195,Quarterly numbers,C29,Adjusted EBITDA
+Q2FY24,food_delivery,adjusted_ebitda,-0.5312782847,INR bn,-53.127828470000004,Quarterly numbers,D29,Adjusted EBITDA
+Q3FY24,food_delivery,adjusted_ebitda,0.16176,INR bn,16.176,Quarterly numbers,E29,Adjusted EBITDA
+Q4FY24,food_delivery,adjusted_ebitda,0.32967,INR bn,32.967,Quarterly numbers,F29,Adjusted EBITDA
+Q1FY25,food_delivery,adjusted_ebitda,0.57843,INR bn,57.843,Quarterly numbers,G29,Adjusted EBITDA
+Q2FY25,food_delivery,adjusted_ebitda,1.1229,INR bn,112.29,Quarterly numbers,H29,Adjusted EBITDA
+Q3FY25,food_delivery,adjusted_ebitda,1.83825,INR bn,183.825,Quarterly numbers,I29,Adjusted EBITDA
+Q4FY25,food_delivery,adjusted_ebitda,2.121960147,INR bn,212.19601469999998,Quarterly numbers,J29,Adjusted EBITDA
+Q1FY26,food_delivery,adjusted_ebitda,1.917816,INR bn,191.7816,Quarterly numbers,K29,Adjusted EBITDA
+Q2FY26,food_delivery,adjusted_ebitda,2.404204,INR bn,240.4204,Quarterly numbers,L29,Adjusted EBITDA
+Q3FY26,food_delivery,adjusted_ebitda,2.718348,INR bn,271.83480000000003,Quarterly numbers,M29,Adjusted EBITDA
+Q4FY26,food_delivery,adjusted_ebitda,2.96591,INR bn,296.591,Quarterly numbers,N29,Adjusted EBITDA
+Q1FY27,food_delivery,adjusted_ebitda,2.919672,INR bn,291.9672,Quarterly numbers,O29,Adjusted EBITDA
+Q2FY27,food_delivery,adjusted_ebitda,3.413259191,INR bn,341.32591909999996,Quarterly numbers,P29,Adjusted EBITDA
+Q1FY24,food_delivery,adjusted_ebitda_pct_gov,-0.00724901216998761,ratio,,Quarterly numbers,C30,Adjusted EBITDA (as a % of GOV)
+Q2FY24,food_delivery,adjusted_ebitda_pct_gov,-0.008466903393378102,ratio,,Quarterly numbers,D30,Adjusted EBITDA (as a % of GOV)
+Q3FY24,food_delivery,adjusted_ebitda_pct_gov,0.00259311230465855,ratio,,Quarterly numbers,E30,Adjusted EBITDA (as a % of GOV)
+Q4FY24,food_delivery,adjusted_ebitda_pct_gov,0.005278208507347211,ratio,,Quarterly numbers,F30,Adjusted EBITDA (as a % of GOV)
+Q1FY25,food_delivery,adjusted_ebitda_pct_gov,0.008495898562117308,ratio,,Quarterly numbers,G30,Adjusted EBITDA (as a % of GOV)
+Q2FY25,food_delivery,adjusted_ebitda_pct_gov,0.015615676086182287,ratio,,Quarterly numbers,H30,Adjusted EBITDA (as a % of GOV)
+Q3FY25,food_delivery,adjusted_ebitda_pct_gov,0.02471946483478119,ratio,,Quarterly numbers,I30,Adjusted EBITDA (as a % of GOV)
+Q4FY25,food_delivery,adjusted_ebitda_pct_gov,0.028882332731810935,ratio,,Quarterly numbers,J30,Adjusted EBITDA (as a % of GOV)
+Q1FY26,food_delivery,adjusted_ebitda_pct_gov,0.02371749550295649,ratio,,Quarterly numbers,K30,Adjusted EBITDA (as a % of GOV)
+Q2FY26,food_delivery,adjusted_ebitda_pct_gov,0.028144380789106558,ratio,,Quarterly numbers,L30,Adjusted EBITDA (as a % of GOV)
+Q3FY26,food_delivery,adjusted_ebitda_pct_gov,0.030340543330369295,ratio,,Quarterly numbers,M30,Adjusted EBITDA (as a % of GOV)
+Q4FY26,food_delivery,adjusted_ebitda_pct_gov,0.03293582177284486,ratio,,Quarterly numbers,N30,Adjusted EBITDA (as a % of GOV)
+Q1FY27,food_delivery,adjusted_ebitda_pct_gov,0.030766134787445446,ratio,,Quarterly numbers,O30,Adjusted EBITDA (as a % of GOV)
+Q2FY27,food_delivery,adjusted_ebitda_pct_gov,0.03394761386433187,ratio,,Quarterly numbers,P30,Adjusted EBITDA (as a % of GOV)
+Q1FY24,food_delivery,average_monthly_transacting_users,12.56,million,,Quarterly numbers,C31,Average Monthly Transacting Users (million)
+Q2FY24,food_delivery,average_monthly_transacting_users,12.94,million,,Quarterly numbers,D31,Average Monthly Transacting Users (million)
+Q3FY24,food_delivery,average_monthly_transacting_users,12.5,million,,Quarterly numbers,E31,Average Monthly Transacting Users (million)
+Q4FY24,food_delivery,average_monthly_transacting_users,12.93,million,,Quarterly numbers,F31,Average Monthly Transacting Users (million)
+Q1FY25,food_delivery,average_monthly_transacting_users,14.03,million,,Quarterly numbers,G31,Average Monthly Transacting Users (million)
+Q2FY25,food_delivery,average_monthly_transacting_users,14.68,million,,Quarterly numbers,H31,Average Monthly Transacting Users (million)
+Q3FY25,food_delivery,average_monthly_transacting_users,14.85,million,,Quarterly numbers,I31,Average Monthly Transacting Users (million)
+Q4FY25,food_delivery,average_monthly_transacting_users,15.08,million,,Quarterly numbers,J31,Average Monthly Transacting Users (million)
+Q1FY26,food_delivery,average_monthly_transacting_users,16.28,million,,Quarterly numbers,K31,Average Monthly Transacting Users (million)
+Q2FY26,food_delivery,average_monthly_transacting_users,17.21,million,,Quarterly numbers,L31,Average Monthly Transacting Users (million)
+Q3FY26,food_delivery,average_monthly_transacting_users,18.11,million,,Quarterly numbers,M31,Average Monthly Transacting Users (million)
+Q4FY26,food_delivery,average_monthly_transacting_users,18.31,million,,Quarterly numbers,N31,Average Monthly Transacting Users (million)
+Q1FY27,food_delivery,average_monthly_transacting_users,19.18,million,,Quarterly numbers,O31,Average Monthly Transacting Users (million)
+Q2FY27,food_delivery,average_monthly_transacting_users,19.82,million,,Quarterly numbers,P31,Average Monthly Transacting Users (million)
+Q1FY24,food_delivery,average_monthly_transacting_restaurant_partners,183138,count,,Quarterly numbers,C32,Average Monthly Transacting Restaurant Partners (#)
+Q2FY24,food_delivery,average_monthly_transacting_restaurant_partners,189782,count,,Quarterly numbers,D32,Average Monthly Transacting Restaurant Partners (#)
+Q3FY24,food_delivery,average_monthly_transacting_restaurant_partners,197562,count,,Quarterly numbers,E32,Average Monthly Transacting Restaurant Partners (#)
+Q4FY24,food_delivery,average_monthly_transacting_restaurant_partners,215514,count,,Quarterly numbers,F32,Average Monthly Transacting Restaurant Partners (#)
+Q1FY25,food_delivery,average_monthly_transacting_restaurant_partners,223671,count,,Quarterly numbers,G32,Average Monthly Transacting Restaurant Partners (#)
+Q2FY25,food_delivery,average_monthly_transacting_restaurant_partners,233609,count,,Quarterly numbers,H32,Average Monthly Transacting Restaurant Partners (#)
+Q3FY25,food_delivery,average_monthly_transacting_restaurant_partners,243366,count,,Quarterly numbers,I32,Average Monthly Transacting Restaurant Partners (#)
+Q4FY25,food_delivery,average_monthly_transacting_restaurant_partners,251687,count,,Quarterly numbers,J32,Average Monthly Transacting Restaurant Partners (#)
+Q1FY26,food_delivery,average_monthly_transacting_restaurant_partners,255350,count,,Quarterly numbers,K32,Average Monthly Transacting Restaurant Partners (#)
+Q2FY26,food_delivery,average_monthly_transacting_restaurant_partners,263665,count,,Quarterly numbers,L32,Average Monthly Transacting Restaurant Partners (#)
+Q3FY26,food_delivery,average_monthly_transacting_restaurant_partners,270163,count,,Quarterly numbers,M32,Average Monthly Transacting Restaurant Partners (#)
+Q4FY26,food_delivery,average_monthly_transacting_restaurant_partners,275368,count,,Quarterly numbers,N32,Average Monthly Transacting Restaurant Partners (#)
+Q1FY27,food_delivery,average_monthly_transacting_restaurant_partners,265753,count,,Quarterly numbers,O32,Average Monthly Transacting Restaurant Partners (#)
+Q2FY27,food_delivery,average_monthly_transacting_restaurant_partners,265917,count,,Quarterly numbers,P32,Average Monthly Transacting Restaurant Partners (#)
+Q1FY24,quick_commerce,gov,17.41515,INR bn,1741.515,Quarterly numbers,C37,GOV
+Q2FY24,quick_commerce,gov,19.2653,INR bn,1926.53,Quarterly numbers,D37,GOV
+Q3FY24,quick_commerce,gov,20.77071,INR bn,2077.071,Quarterly numbers,E37,GOV
+Q4FY24,quick_commerce,gov,23.23451,INR bn,2323.451,Quarterly numbers,F37,GOV
+Q1FY25,quick_commerce,gov,27.24047,INR bn,2724.047,Quarterly numbers,G37,GOV
+Q2FY25,quick_commerce,gov,33.81885,INR bn,3381.8849999999998,Quarterly numbers,H37,GOV
+Q3FY25,quick_commerce,gov,39.0693203,INR bn,3906.93203,Quarterly numbers,I37,GOV
+Q4FY25,quick_commerce,gov,46.696553,INR bn,4669.6553,Quarterly numbers,J37,GOV
+Q1FY26,quick_commerce,gov,56.549835,INR bn,5654.9835,Quarterly numbers,K37,GOV
+Q2FY26,quick_commerce,gov,70.222629,INR bn,7022.2629,Quarterly numbers,L37,GOV
+Q3FY26,quick_commerce,gov,79.3788,INR bn,7937.88,Quarterly numbers,M37,GOV
+Q4FY26,quick_commerce,gov,78.8119062,INR bn,7881.190619999999,Quarterly numbers,N37,GOV
+Q1FY27,quick_commerce,gov,79.0658,INR bn,7906.58,Quarterly numbers,O37,GOV
+Q2FY27,quick_commerce,gov,92.2992,INR bn,9229.92,Quarterly numbers,P37,GOV
+Q1FY24,quick_commerce,gov_yoy,0.5838726464948847,ratio,,Quarterly numbers,C38,YoY
+Q2FY24,quick_commerce,gov_yoy,0.5878673755024835,ratio,,Quarterly numbers,D38,YoY
+Q3FY24,quick_commerce,gov_yoy,0.55606900331546,ratio,,Quarterly numbers,E38,YoY
+Q4FY24,quick_commerce,gov_yoy,0.5797876528876249,ratio,,Quarterly numbers,F38,YoY
+Q1FY25,quick_commerce,gov_yoy,0.564182335495244,ratio,,Quarterly numbers,G38,YoY
+Q2FY25,quick_commerce,gov_yoy,0.7554281532080995,ratio,,Quarterly numbers,H38,YoY
+Q3FY25,quick_commerce,gov_yoy,0.8809814541727268,ratio,,Quarterly numbers,I38,YoY
+Q4FY25,quick_commerce,gov_yoy,1.0097928899727173,ratio,,Quarterly numbers,J38,YoY
+Q1FY26,quick_commerce,gov_yoy,1.075949313649875,ratio,,Quarterly numbers,K38,YoY
+Q2FY26,quick_commerce,gov_yoy,1.0764345623816305,ratio,,Quarterly numbers,L38,YoY
+Q3FY26,quick_commerce,gov_yoy,1.0317425384029524,ratio,,Quarterly numbers,M38,YoY
+Q4FY26,quick_commerce,gov_yoy,0.6877456929208456,ratio,,Quarterly numbers,N38,YoY
+Q1FY27,quick_commerce,gov_yoy,0.398161462363241,ratio,,Quarterly numbers,O38,YoY
+Q2FY27,quick_commerce,gov_yoy,0.3143797279364178,ratio,,Quarterly numbers,P38,YoY
+Q1FY24,quick_commerce,gov_qoq,0.18411100312362616,ratio,,Quarterly numbers,C39,QoQ
+Q2FY24,quick_commerce,gov_qoq,0.1062379594778109,ratio,,Quarterly numbers,D39,QoQ
+Q3FY24,quick_commerce,gov_qoq,0.07814101000243978,ratio,,Quarterly numbers,E39,QoQ
+Q4FY24,quick_commerce,gov_qoq,0.11861895910154252,ratio,,Quarterly numbers,F39,QoQ
+Q1FY25,quick_commerce,gov_qoq,0.1724142234977195,ratio,,Quarterly numbers,G39,QoQ
+Q2FY25,quick_commerce,gov_qoq,0.2414928964147829,ratio,,Quarterly numbers,H39,QoQ
+Q3FY25,quick_commerce,gov_qoq,0.15525277470996213,ratio,,Quarterly numbers,I39,QoQ
+Q4FY25,quick_commerce,gov_qoq,0.195223071234234,ratio,,Quarterly numbers,J39,QoQ
+Q1FY26,quick_commerce,gov_qoq,0.21100662397929026,ratio,,Quarterly numbers,K39,QoQ
+Q2FY26,quick_commerce,gov_qoq,0.24178309273581422,ratio,,Quarterly numbers,L39,QoQ
+Q3FY26,quick_commerce,gov_qoq,0.1303877557759907,ratio,,Quarterly numbers,M39,QoQ
+Q4FY26,quick_commerce,gov_qoq,-0.007141627235483616,ratio,,Quarterly numbers,N39,QoQ
+Q1FY27,quick_commerce,gov_qoq,0.0032215157866590793,ratio,,Quarterly numbers,O39,QoQ
+Q2FY27,quick_commerce,gov_qoq,0.1673719863708456,ratio,,Quarterly numbers,P39,QoQ
+Q1FY24,quick_commerce,nov,15.7558593,INR bn,1575.58593,Quarterly numbers,C40,NOV (*)
+Q2FY24,quick_commerce,nov,17.2978774,INR bn,1729.78774,Quarterly numbers,D40,NOV (*)
+Q3FY24,quick_commerce,nov,18.2684255,INR bn,1826.8425499999998,Quarterly numbers,E40,NOV (*)
+Q4FY24,quick_commerce,nov,20.5317677,INR bn,2053.17677,Quarterly numbers,F40,NOV (*)
+Q1FY25,quick_commerce,nov,23.8704317,INR bn,2387.04317,Quarterly numbers,G40,NOV (*)
+Q2FY25,quick_commerce,nov,28.6585598,INR bn,2865.85598,Quarterly numbers,H40,NOV (*)
+Q3FY25,quick_commerce,nov,31.0255593,INR bn,3102.55593,Quarterly numbers,I40,NOV (*)
+Q4FY25,quick_commerce,nov,35.4110663,INR bn,3541.10663,Quarterly numbers,J40,NOV (*)
+Q1FY26,quick_commerce,nov,41.87053566,INR bn,4187.0535660000005,Quarterly numbers,K40,NOV (*)
+Q2FY26,quick_commerce,nov,48.91878,INR bn,4891.878,Quarterly numbers,L40,NOV (*)
+Q3FY26,quick_commerce,nov,54.56304,INR bn,5456.304,Quarterly numbers,M40,NOV (*)
+Q4FY26,quick_commerce,nov,56.75002,INR bn,5675.0019999999995,Quarterly numbers,N40,NOV (*)
+Q1FY27,quick_commerce,nov,58.172641,INR bn,5817.2641,Quarterly numbers,O40,NOV (*)
+Q2FY27,quick_commerce,nov,65.94280143,INR bn,6594.280143,Quarterly numbers,P40,NOV (*)
+Q1FY24,quick_commerce,adjusted_revenue,2.123046816,INR bn,212.3046816,Quarterly numbers,C41,Adjusted Revenue
+Q2FY24,quick_commerce,adjusted_revenue,2.399852,INR bn,239.98520000000002,Quarterly numbers,D41,Adjusted Revenue
+Q3FY24,quick_commerce,adjusted_revenue,2.92699,INR bn,292.699,Quarterly numbers,E41,Adjusted Revenue
+Q4FY24,quick_commerce,adjusted_revenue,3.4271,INR bn,342.71,Quarterly numbers,F41,Adjusted Revenue
+Q1FY25,quick_commerce,adjusted_revenue,4.03385,INR bn,403.385,Quarterly numbers,G41,Adjusted Revenue
+Q2FY25,quick_commerce,adjusted_revenue,5.12734,INR bn,512.734,Quarterly numbers,H41,Adjusted Revenue
+Q3FY25,quick_commerce,adjusted_revenue,6.02787,INR bn,602.787,Quarterly numbers,I41,Adjusted Revenue
+Q4FY25,quick_commerce,adjusted_revenue,7.3329205,INR bn,733.29205,Quarterly numbers,J41,Adjusted Revenue
+Q1FY26,quick_commerce,adjusted_revenue,8.586813,INR bn,858.6813,Quarterly numbers,K41,Adjusted Revenue
+Q2FY26,quick_commerce,adjusted_revenue,10.3842898,INR bn,1038.42898,Quarterly numbers,L41,Adjusted Revenue
+Q3FY26,quick_commerce,adjusted_revenue,10.521691,INR bn,1052.1691,Quarterly numbers,M41,Adjusted Revenue
+Q4FY26,quick_commerce,adjusted_revenue,10.902145,INR bn,1090.2145,Quarterly numbers,N41,Adjusted Revenue
+Q1FY27,quick_commerce,adjusted_revenue,12.31556921,INR bn,1231.5569209999999,Quarterly numbers,O41,Adjusted Revenue
+Q2FY27,quick_commerce,adjusted_revenue,13.0651773,INR bn,1306.51773,Quarterly numbers,P41,Adjusted Revenue
+Q1FY24,quick_commerce,contribution,-1.3059,INR bn,-130.59,Quarterly numbers,C42,Contribution
+Q2FY24,quick_commerce,contribution,-1.2497,INR bn,-124.97,Quarterly numbers,D42,Contribution
+Q3FY24,quick_commerce,contribution,-1.4194,INR bn,-141.94,Quarterly numbers,E42,Contribution
+Q4FY24,quick_commerce,contribution,-0.8739,INR bn,-87.39,Quarterly numbers,F42,Contribution
+Q1FY25,quick_commerce,contribution,-0.8653,INR bn,-86.53,Quarterly numbers,G42,Contribution
+Q2FY25,quick_commerce,contribution,-0.65687,INR bn,-65.687,Quarterly numbers,H42,Contribution
+Q3FY25,quick_commerce,contribution,-1.7874,INR bn,-178.74,Quarterly numbers,I42,Contribution
+Q4FY25,quick_commerce,contribution,-2.597677718,INR bn,-259.7677718,Quarterly numbers,J42,Contribution
+Q1FY26,quick_commerce,contribution,-2.599708,INR bn,-259.9708,Quarterly numbers,K42,Contribution
+Q2FY26,quick_commerce,contribution,-1.8104366,INR bn,-181.04366000000002,Quarterly numbers,L42,Contribution
+Q3FY26,quick_commerce,contribution,-1.978768,INR bn,-197.8768,Quarterly numbers,M42,Contribution
+Q4FY26,quick_commerce,contribution,-1.4515,INR bn,-145.15,Quarterly numbers,N42,Contribution
+Q1FY27,quick_commerce,contribution,-0.1530941,INR bn,-15.309410000000002,Quarterly numbers,O42,Contribution
+Q2FY27,quick_commerce,contribution,-0.9345658899999999,INR bn,-93.456589,Quarterly numbers,P42,Contribution
+Q1FY24,quick_commerce,contribution_margin_pct_gov,-0.074988,ratio,,Quarterly numbers,C43,Contribution Margin (as a % of GOV)
+Q2FY24,quick_commerce,contribution_margin_pct_gov,-0.064868,ratio,,Quarterly numbers,D43,Contribution Margin (as a % of GOV)
+Q3FY24,quick_commerce,contribution_margin_pct_gov,-0.068336,ratio,,Quarterly numbers,E43,Contribution Margin (as a % of GOV)
+Q4FY24,quick_commerce,contribution_margin_pct_gov,-0.03761,ratio,,Quarterly numbers,F43,Contribution Margin (as a % of GOV)
+Q1FY25,quick_commerce,contribution_margin_pct_gov,-0.031766,ratio,,Quarterly numbers,G43,Contribution Margin (as a % of GOV)
+Q2FY25,quick_commerce,contribution_margin_pct_gov,-0.019423,ratio,,Quarterly numbers,H43,Contribution Margin (as a % of GOV)
+Q3FY25,quick_commerce,contribution_margin_pct_gov,-0.04575,ratio,,Quarterly numbers,I43,Contribution Margin (as a % of GOV)
+Q4FY25,quick_commerce,contribution_margin_pct_gov,-0.055628896,ratio,,Quarterly numbers,J43,Contribution Margin (as a % of GOV)
+Q1FY26,quick_commerce,contribution_margin_pct_gov,-0.04597198205794942,ratio,,Quarterly numbers,K43,Contribution Margin (as a % of GOV)
+Q2FY26,quick_commerce,contribution_margin_pct_gov,-0.025781384516378618,ratio,,Quarterly numbers,L43,Contribution Margin (as a % of GOV)
+Q3FY26,quick_commerce,contribution_margin_pct_gov,-0.024928167218451276,ratio,,Quarterly numbers,M43,Contribution Margin (as a % of GOV)
+Q4FY26,quick_commerce,contribution_margin_pct_gov,-0.018417268024409236,ratio,,Quarterly numbers,N43,Contribution Margin (as a % of GOV)
+Q1FY27,quick_commerce,contribution_margin_pct_gov,-0.0019362872442952581,ratio,,Quarterly numbers,O43,Contribution Margin (as a % of GOV)
+Q2FY27,quick_commerce,contribution_margin_pct_gov,-0.010125395344705045,ratio,,Quarterly numbers,P43,Contribution Margin (as a % of GOV)
+Q1FY24,quick_commerce,adjusted_ebitda,-3.12109,INR bn,-312.10900000000004,Quarterly numbers,C44,Adjusted EBITDA
+Q2FY24,quick_commerce,adjusted_ebitda,-3.4867,INR bn,-348.67,Quarterly numbers,D44,Adjusted EBITDA
+Q3FY24,quick_commerce,adjusted_ebitda,-3.41733,INR bn,-341.733,Quarterly numbers,E44,Adjusted EBITDA
+Q4FY24,quick_commerce,adjusted_ebitda,-3.06582,INR bn,-306.582,Quarterly numbers,F44,Adjusted EBITDA
+Q1FY25,quick_commerce,adjusted_ebitda,-3.17915,INR bn,-317.91499999999996,Quarterly numbers,G44,Adjusted EBITDA
+Q2FY25,quick_commerce,adjusted_ebitda,-3.58835,INR bn,-358.83500000000004,Quarterly numbers,H44,Adjusted EBITDA
+Q3FY25,quick_commerce,adjusted_ebitda,-5.7773664,INR bn,-577.73664,Quarterly numbers,I44,Adjusted EBITDA
+Q4FY25,quick_commerce,adjusted_ebitda,-8.3958307,INR bn,-839.5830699999999,Quarterly numbers,J44,Adjusted EBITDA
+Q1FY26,quick_commerce,adjusted_ebitda,-8.9605671,INR bn,-896.0567100000001,Quarterly numbers,K44,Adjusted EBITDA
+Q2FY26,quick_commerce,adjusted_ebitda,-8.4914,INR bn,-849.1400000000001,Quarterly numbers,L44,Adjusted EBITDA
+Q3FY26,quick_commerce,adjusted_ebitda,-9.0848646,INR bn,-908.48646,Quarterly numbers,M44,Adjusted EBITDA
+Q4FY26,quick_commerce,adjusted_ebitda,-8.58262,INR bn,-858.2620000000001,Quarterly numbers,N44,Adjusted EBITDA
+Q1FY27,quick_commerce,adjusted_ebitda,-7.77783003,INR bn,-777.783003,Quarterly numbers,O44,Adjusted EBITDA
+Q2FY27,quick_commerce,adjusted_ebitda,-8.9539958,INR bn,-895.3995799999999,Quarterly numbers,P44,Adjusted EBITDA
+Q1FY24,quick_commerce,adjusted_ebitda_pct_gov,-0.17921694616468994,ratio,,Quarterly numbers,C45,Adjusted EBITDA (as a % of GOV)
+Q2FY24,quick_commerce,adjusted_ebitda_pct_gov,-0.18098342615998714,ratio,,Quarterly numbers,D45,Adjusted EBITDA (as a % of GOV)
+Q3FY24,quick_commerce,adjusted_ebitda_pct_gov,-0.16452639317577492,ratio,,Quarterly numbers,E45,Adjusted EBITDA (as a % of GOV)
+Q4FY24,quick_commerce,adjusted_ebitda_pct_gov,-0.13195113647759302,ratio,,Quarterly numbers,F45,Adjusted EBITDA (as a % of GOV)
+Q1FY25,quick_commerce,adjusted_ebitda_pct_gov,-0.11670687032932986,ratio,,Quarterly numbers,G45,Adjusted EBITDA (as a % of GOV)
+Q2FY25,quick_commerce,adjusted_ebitda_pct_gov,-0.10610502722594058,ratio,,Quarterly numbers,H45,Adjusted EBITDA (as a % of GOV)
+Q3FY25,quick_commerce,adjusted_ebitda_pct_gov,-0.14787476095405735,ratio,,Quarterly numbers,I45,Adjusted EBITDA (as a % of GOV)
+Q4FY25,quick_commerce,adjusted_ebitda_pct_gov,-0.17979551295788362,ratio,,Quarterly numbers,J45,Adjusted EBITDA (as a % of GOV)
+Q1FY26,quick_commerce,adjusted_ebitda_pct_gov,-0.15845434562275912,ratio,,Quarterly numbers,K45,Adjusted EBITDA (as a % of GOV)
+Q2FY26,quick_commerce,adjusted_ebitda_pct_gov,-0.12092113498057729,ratio,,Quarterly numbers,L45,Adjusted EBITDA (as a % of GOV)
+Q3FY26,quick_commerce,adjusted_ebitda_pct_gov,-0.11444950792906922,ratio,,Quarterly numbers,M45,Adjusted EBITDA (as a % of GOV)
+Q4FY26,quick_commerce,adjusted_ebitda_pct_gov,-0.10890004332873249,ratio,,Quarterly numbers,N45,Adjusted EBITDA (as a % of GOV)
+Q1FY27,quick_commerce,adjusted_ebitda_pct_gov,-0.09837160984901183,ratio,,Quarterly numbers,O45,Adjusted EBITDA (as a % of GOV)
+Q2FY27,quick_commerce,adjusted_ebitda_pct_gov,-0.09701054613691126,ratio,,Quarterly numbers,P45,Adjusted EBITDA (as a % of GOV)
+Q1FY24,quick_commerce,average_monthly_transacting_users,3.89,million,,Quarterly numbers,C46,Average Monthly Transacting Users (million)
+Q2FY24,quick_commerce,average_monthly_transacting_users,4.07,million,,Quarterly numbers,D46,Average Monthly Transacting Users (million)
+Q3FY24,quick_commerce,average_monthly_transacting_users,4.29,million,,Quarterly numbers,E46,Average Monthly Transacting Users (million)
+Q4FY24,quick_commerce,average_monthly_transacting_users,4.69,million,,Quarterly numbers,F46,Average Monthly Transacting Users (million)
+Q1FY25,quick_commerce,average_monthly_transacting_users,5.24,million,,Quarterly numbers,G46,Average Monthly Transacting Users (million)
+Q2FY25,quick_commerce,average_monthly_transacting_users,6.17,million,,Quarterly numbers,H46,Average Monthly Transacting Users (million)
+Q3FY25,quick_commerce,average_monthly_transacting_users,7.03,million,,Quarterly numbers,I46,Average Monthly Transacting Users (million)
+Q4FY25,quick_commerce,average_monthly_transacting_users,9.84,million,,Quarterly numbers,J46,Average Monthly Transacting Users (million)
+Q1FY26,quick_commerce,average_monthly_transacting_users,11.06,million,,Quarterly numbers,K46,Average Monthly Transacting Users (million)
+Q2FY26,quick_commerce,average_monthly_transacting_users,11.97,million,,Quarterly numbers,L46,Average Monthly Transacting Users (million)
+Q3FY26,quick_commerce,average_monthly_transacting_users,12.78,million,,Quarterly numbers,M46,Average Monthly Transacting Users (million)
+Q4FY26,quick_commerce,average_monthly_transacting_users,13.3,million,,Quarterly numbers,N46,Average Monthly Transacting Users (million)
+Q1FY27,quick_commerce,average_monthly_transacting_users,13.52,million,,Quarterly numbers,O46,Average Monthly Transacting Users (million)
+Q2FY27,quick_commerce,average_monthly_transacting_users,14.77,million,,Quarterly numbers,P46,Average Monthly Transacting Users (million)
+Q1FY24,quick_commerce,active_dark_stores,421,count,,Quarterly numbers,C47,Active Dark Stores (exit)
+Q2FY24,quick_commerce,active_dark_stores,442,count,,Quarterly numbers,D47,Active Dark Stores (exit)
+Q3FY24,quick_commerce,active_dark_stores,487,count,,Quarterly numbers,E47,Active Dark Stores (exit)
+Q4FY24,quick_commerce,active_dark_stores,523,count,,Quarterly numbers,F47,Active Dark Stores (exit)
+Q1FY25,quick_commerce,active_dark_stores,557,count,,Quarterly numbers,G47,Active Dark Stores (exit)
+Q2FY25,quick_commerce,active_dark_stores,609,count,,Quarterly numbers,H47,Active Dark Stores (exit)
+Q3FY25,quick_commerce,active_dark_stores,705,count,,Quarterly numbers,I47,Active Dark Stores (exit)
+Q4FY25,quick_commerce,active_dark_stores,1021,count,,Quarterly numbers,J47,Active Dark Stores (exit)
+Q1FY26,quick_commerce,active_dark_stores,1062,count,,Quarterly numbers,K47,Active Dark Stores (exit)
+Q2FY26,quick_commerce,active_dark_stores,1102,count,,Quarterly numbers,L47,Active Dark Stores (exit)
+Q3FY26,quick_commerce,active_dark_stores,1136,count,,Quarterly numbers,M47,Active Dark Stores (exit)
+Q4FY26,quick_commerce,active_dark_stores,1143,count,,Quarterly numbers,N47,Active Dark Stores (exit)
+Q1FY27,quick_commerce,active_dark_stores,1171,count,,Quarterly numbers,O47,Active Dark Stores (exit)
+Q2FY27,quick_commerce,active_dark_stores,1240,count,,Quarterly numbers,P47,Active Dark Stores (exit)
+Q1FY24,quick_commerce,orders_dark_store_day,1031.81853775678,orders per store per day,,Quarterly numbers,C48,Orders/dark store/day (#)
+Q2FY24,quick_commerce,orders_dark_store_day,1062.206572769953,orders per store per day,,Quarterly numbers,D48,Orders/dark store/day (#)
+Q3FY24,quick_commerce,orders_dark_store_day,1040.70804770401,orders per store per day,,Quarterly numbers,E48,Orders/dark store/day (#)
+Q4FY24,quick_commerce,orders_dark_store_day,1096.2690004606172,orders per store per day,,Quarterly numbers,F48,Orders/dark store/day (#)
+Q1FY25,quick_commerce,orders_dark_store_day,1143.9212556530993,orders per store per day,,Quarterly numbers,G48,Orders/dark store/day (#)
+Q2FY25,quick_commerce,orders_dark_store_day,1259.7547380156077,orders per store per day,,Quarterly numbers,H48,Orders/dark store/day (#)
+Q3FY25,quick_commerce,orders_dark_store_day,1235.9910883067782,orders per store per day,,Quarterly numbers,I48,Orders/dark store/day (#)
+Q4FY25,quick_commerce,orders_dark_store_day,1189.9771597474137,orders per store per day,,Quarterly numbers,J48,Orders/dark store/day (#)
+Q1FY26,quick_commerce,orders_dark_store_day,985.191970854949,orders per store per day,,Quarterly numbers,K48,Orders/dark store/day (#)
+Q2FY26,quick_commerce,orders_dark_store_day,1024.8273555637782,orders per store per day,,Quarterly numbers,L48,Orders/dark store/day (#)
+Q3FY26,quick_commerce,orders_dark_store_day,1034.3587150968344,orders per store per day,,Quarterly numbers,M48,Orders/dark store/day (#)
+Q4FY26,quick_commerce,orders_dark_store_day,1092.5764192139738,orders per store per day,,Quarterly numbers,N48,Orders/dark store/day (#)
+Q1FY27,quick_commerce,orders_dark_store_day,1089.1965177679463,orders per store per day,,Quarterly numbers,O48,Orders/dark store/day (#)
+Q2FY27,quick_commerce,orders_dark_store_day,1192.449860928122,orders per store per day,,Quarterly numbers,P48,Orders/dark store/day (#)
+Q1FY24,quick_commerce,active_dark_store_area,1.19,million sq ft,,Quarterly numbers,C49,Active Dark store area (mn Sq ft)
+Q2FY24,quick_commerce,active_dark_store_area,1.266674,million sq ft,,Quarterly numbers,D49,Active Dark store area (mn Sq ft)
+Q3FY24,quick_commerce,active_dark_store_area,1.40342,million sq ft,,Quarterly numbers,E49,Active Dark store area (mn Sq ft)
+Q4FY24,quick_commerce,active_dark_store_area,1.518823,million sq ft,,Quarterly numbers,F49,Active Dark store area (mn Sq ft)
+Q1FY25,quick_commerce,active_dark_store_area,1.660753,million sq ft,,Quarterly numbers,G49,Active Dark store area (mn Sq ft)
+Q2FY25,quick_commerce,active_dark_store_area,1.948147,million sq ft,,Quarterly numbers,H49,Active Dark store area (mn Sq ft)
+Q3FY25,quick_commerce,active_dark_store_area,2.45016,million sq ft,,Quarterly numbers,I49,Active Dark store area (mn Sq ft)
+Q4FY25,quick_commerce,active_dark_store_area,3.970287,million sq ft,,Quarterly numbers,J49,Active Dark store area (mn Sq ft)
+Q1FY26,quick_commerce,active_dark_store_area,4.296244,million sq ft,,Quarterly numbers,K49,Active Dark store area (mn Sq ft)
+Q2FY26,quick_commerce,active_dark_store_area,4.593542,million sq ft,,Quarterly numbers,L49,Active Dark store area (mn Sq ft)
+Q3FY26,quick_commerce,active_dark_store_area,4.790229,million sq ft,,Quarterly numbers,M49,Active Dark store area (mn Sq ft)
+Q4FY26,quick_commerce,active_dark_store_area,4.808339,million sq ft,,Quarterly numbers,N49,Active Dark store area (mn Sq ft)
+Q1FY27,quick_commerce,active_dark_store_area,4.924415,million sq ft,,Quarterly numbers,O49,Active Dark store area (mn Sq ft)
+Q2FY27,quick_commerce,active_dark_store_area,5.205797,million sq ft,,Quarterly numbers,P49,Active Dark store area (mn Sq ft)
+Q1FY24,out_of_home,gov,5.76928,INR bn,576.928,Quarterly numbers,C56,GOV
+Q2FY24,out_of_home,gov,5.01435,INR bn,501.43500000000006,Quarterly numbers,D56,GOV
+Q3FY24,out_of_home,gov,4.88998,INR bn,488.99800000000005,Quarterly numbers,E56,GOV
+Q4FY24,out_of_home,gov,6.15705,INR bn,615.705,Quarterly numbers,F56,GOV
+Q1FY25,out_of_home,gov,6.57195,INR bn,657.195,Quarterly numbers,G56,GOV
+Q2FY25,out_of_home,gov,7.3354,INR bn,733.54,Quarterly numbers,H56,GOV
+Q3FY25,out_of_home,gov,8.214847,INR bn,821.4847000000001,Quarterly numbers,I56,GOV
+Q4FY25,out_of_home,gov,8.7170721,INR bn,871.7072099999999,Quarterly numbers,J56,GOV
+Q1FY26,out_of_home,gov,10.56252974,INR bn,1056.252974,Quarterly numbers,K56,GOV
+Q2FY26,out_of_home,gov,11.1837117767,INR bn,1118.37117767,Quarterly numbers,L56,GOV
+Q3FY26,out_of_home,gov,12.2505055,INR bn,1225.05055,Quarterly numbers,M56,GOV
+Q4FY26,out_of_home,gov,12.44842867,INR bn,1244.842867,Quarterly numbers,N56,GOV
+Q1FY27,out_of_home,gov,15.2908738,INR bn,1529.08738,Quarterly numbers,O56,GOV
+Q2FY27,out_of_home,gov,15.081975371,INR bn,1508.1975371,Quarterly numbers,P56,GOV
+Q2FY24,out_of_home,gov_yoy,0.34096909207885107,ratio,,Quarterly numbers,D57,YoY
+Q3FY24,out_of_home,gov_yoy,0.25562733098522306,ratio,,Quarterly numbers,E57,YoY
+Q4FY24,out_of_home,gov_yoy,0.801915164656974,ratio,,Quarterly numbers,F57,YoY
+Q1FY25,out_of_home,gov_yoy,0.1391282794386821,ratio,,Quarterly numbers,G57,YoY
+Q2FY25,out_of_home,gov_yoy,0.46288153000887444,ratio,,Quarterly numbers,H57,YoY
+Q3FY25,out_of_home,gov_yoy,0.6799346827594386,ratio,,Quarterly numbers,I57,YoY
+Q4FY25,out_of_home,gov_yoy,0.41578712207956725,ratio,,Quarterly numbers,J57,YoY
+Q1FY26,out_of_home,gov_yoy,0.6072139532406668,ratio,,Quarterly numbers,K57,YoY
+Q2FY26,out_of_home,gov_yoy,0.5246219397306213,ratio,,Quarterly numbers,L57,YoY
+Q3FY26,out_of_home,gov_yoy,0.49126398823982953,ratio,,Quarterly numbers,M57,YoY
+Q4FY26,out_of_home,gov_yoy,0.4280515897075121,ratio,,Quarterly numbers,N57,YoY
+Q1FY27,out_of_home,gov_yoy,0.4476526150827196,ratio,,Quarterly numbers,O57,YoY
+Q2FY27,out_of_home,gov_yoy,0.34856617124393297,ratio,,Quarterly numbers,P57,YoY
+Q1FY24,out_of_home,gov_qoq,0.6884308428796562,ratio,,Quarterly numbers,C58,QoQ
+Q2FY24,out_of_home,gov_qoq,-0.1308534167175106,ratio,,Quarterly numbers,D58,QoQ
+Q3FY24,out_of_home,gov_qoq,-0.024802815918314458,ratio,,Quarterly numbers,E58,QoQ
+Q4FY24,out_of_home,gov_qoq,0.25911557920482275,ratio,,Quarterly numbers,F58,QoQ
+Q1FY25,out_of_home,gov_qoq,0.0673861670767657,ratio,,Quarterly numbers,G58,QoQ
+Q2FY25,out_of_home,gov_qoq,0.11616795623825493,ratio,,Quarterly numbers,H58,QoQ
+Q3FY25,out_of_home,gov_qoq,0.1198908035008317,ratio,,Quarterly numbers,I58,QoQ
+Q4FY25,out_of_home,gov_qoq,0.061136269488646366,ratio,,Quarterly numbers,J58,QoQ
+Q1FY26,out_of_home,gov_qoq,0.21170613467795008,ratio,,Quarterly numbers,K58,QoQ
+Q2FY26,out_of_home,gov_qoq,0.05880996806547212,ratio,,Quarterly numbers,L58,QoQ
+Q3FY26,out_of_home,gov_qoq,0.09538816312510345,ratio,,Quarterly numbers,M58,QoQ
+Q4FY26,out_of_home,gov_qoq,0.01615632677361778,ratio,,Quarterly numbers,N58,QoQ
+Q1FY27,out_of_home,gov_qoq,0.2283376645640529,ratio,,Quarterly numbers,O58,QoQ
+Q2FY27,out_of_home,gov_qoq,-0.013661641037152505,ratio,,Quarterly numbers,P58,QoQ
+Q1FY24,out_of_home,adjusted_revenue,0.31125,INR bn,31.125000000000004,Quarterly numbers,C59,Adjusted Revenue
+Q2FY24,out_of_home,adjusted_revenue,0.354942,INR bn,35.4942,Quarterly numbers,D59,Adjusted Revenue
+Q3FY24,out_of_home,adjusted_revenue,0.36216,INR bn,36.216,Quarterly numbers,E59,Adjusted Revenue
+Q4FY24,out_of_home,adjusted_revenue,0.54351,INR bn,54.351000000000006,Quarterly numbers,F59,Adjusted Revenue
+Q1FY25,out_of_home,adjusted_revenue,0.467,INR bn,46.7,Quarterly numbers,G59,Adjusted Revenue
+Q2FY25,out_of_home,adjusted_revenue,0.59997,INR bn,59.997,Quarterly numbers,H59,Adjusted Revenue
+Q3FY25,out_of_home,adjusted_revenue,0.683075,INR bn,68.3075,Quarterly numbers,I59,Adjusted Revenue
+Q4FY25,out_of_home,adjusted_revenue,0.713083448,INR bn,71.3083448,Quarterly numbers,J59,Adjusted Revenue
+Q1FY26,out_of_home,adjusted_revenue,0.83295701,INR bn,83.295701,Quarterly numbers,K59,Adjusted Revenue
+Q2FY26,out_of_home,adjusted_revenue,0.94691197,INR bn,94.691197,Quarterly numbers,L59,Adjusted Revenue
+Q3FY26,out_of_home,adjusted_revenue,1.11177,INR bn,111.17699999999999,Quarterly numbers,M59,Adjusted Revenue
+Q4FY26,out_of_home,adjusted_revenue,1.2302224,INR bn,123.02224,Quarterly numbers,N59,Adjusted Revenue
+Q1FY27,out_of_home,adjusted_revenue,1.458285,INR bn,145.82850000000002,Quarterly numbers,O59,Adjusted Revenue
+Q2FY27,out_of_home,adjusted_revenue,1.546534761,INR bn,154.6534761,Quarterly numbers,P59,Adjusted Revenue
+Q1FY24,out_of_home,contribution,0.160231,INR bn,16.0231,Quarterly numbers,C60,Contribution
+Q2FY24,out_of_home,contribution,0.108804,INR bn,10.8804,Quarterly numbers,D60,Contribution
+Q3FY24,out_of_home,contribution,0.035199,INR bn,3.5199000000000003,Quarterly numbers,E60,Contribution
+Q4FY24,out_of_home,contribution,0.229686,INR bn,22.9686,Quarterly numbers,F60,Contribution
+Q1FY25,out_of_home,contribution,0.229569,INR bn,22.9569,Quarterly numbers,G60,Contribution
+Q2FY25,out_of_home,contribution,0.276853,INR bn,27.6853,Quarterly numbers,H60,Contribution
+Q3FY25,out_of_home,contribution,0.324987,INR bn,32.4987,Quarterly numbers,I60,Contribution
+Q4FY25,out_of_home,contribution,0.380614601,INR bn,38.0614601,Quarterly numbers,J60,Contribution
+Q1FY26,out_of_home,contribution,0.46339322,INR bn,46.339322,Quarterly numbers,K60,Contribution
+Q2FY26,out_of_home,contribution,0.485869282,INR bn,48.5869282,Quarterly numbers,L60,Contribution
+Q3FY26,out_of_home,contribution,0.56033,INR bn,56.033,Quarterly numbers,M60,Contribution
+Q4FY26,out_of_home,contribution,0.5961492,INR bn,59.614920000000005,Quarterly numbers,N60,Contribution
+Q1FY27,out_of_home,contribution,0.681851,INR bn,68.1851,Quarterly numbers,O60,Contribution
+Q2FY27,out_of_home,contribution,0.632069863,INR bn,63.206986300000004,Quarterly numbers,P60,Contribution
+Q1FY24,out_of_home,contribution_margin_pct_gov,0.027773,ratio,,Quarterly numbers,C61,Contribution Margin (as a % of GOV)
+Q2FY24,out_of_home,contribution_margin_pct_gov,0.021699,ratio,,Quarterly numbers,D61,Contribution Margin (as a % of GOV)
+Q3FY24,out_of_home,contribution_margin_pct_gov,0.007198,ratio,,Quarterly numbers,E61,Contribution Margin (as a % of GOV)
+Q4FY24,out_of_home,contribution_margin_pct_gov,0.037304,ratio,,Quarterly numbers,F61,Contribution Margin (as a % of GOV)
+Q1FY25,out_of_home,contribution_margin_pct_gov,0.034932,ratio,,Quarterly numbers,G61,Contribution Margin (as a % of GOV)
+Q2FY25,out_of_home,contribution_margin_pct_gov,0.037742,ratio,,Quarterly numbers,H61,Contribution Margin (as a % of GOV)
+Q3FY25,out_of_home,contribution_margin_pct_gov,0.039561,ratio,,Quarterly numbers,I61,Contribution Margin (as a % of GOV)
+Q4FY25,out_of_home,contribution_margin_pct_gov,0.043663124112510214,ratio,,Quarterly numbers,J61,Contribution Margin (as a % of GOV)
+Q1FY26,out_of_home,contribution_margin_pct_gov,0.04387142393030554,ratio,,Quarterly numbers,K61,Contribution Margin (as a % of GOV)
+Q2FY26,out_of_home,contribution_margin_pct_gov,0.043444367281733225,ratio,,Quarterly numbers,L61,Contribution Margin (as a % of GOV)
+Q3FY26,out_of_home,contribution_margin_pct_gov,0.04573933704205104,ratio,,Quarterly numbers,M61,Contribution Margin (as a % of GOV)
+Q4FY26,out_of_home,contribution_margin_pct_gov,0.047889514074710926,ratio,,Quarterly numbers,N61,Contribution Margin (as a % of GOV)
+Q1FY27,out_of_home,contribution_margin_pct_gov,0.04459202324984201,ratio,,Quarterly numbers,O61,Contribution Margin (as a % of GOV)
+Q2FY27,out_of_home,contribution_margin_pct_gov,0.04190895737804742,ratio,,Quarterly numbers,P61,Contribution Margin (as a % of GOV)
+Q1FY24,out_of_home,adjusted_ebitda,-0.49013,INR bn,-49.013,Quarterly numbers,C62,Adjusted EBITDA
+Q2FY24,out_of_home,adjusted_ebitda,-0.4435,INR bn,-44.35,Quarterly numbers,D62,Adjusted EBITDA
+Q3FY24,out_of_home,adjusted_ebitda,-0.46444,INR bn,-46.444,Quarterly numbers,E62,Adjusted EBITDA
+Q4FY24,out_of_home,adjusted_ebitda,-0.3379390941,INR bn,-33.79390941,Quarterly numbers,F62,Adjusted EBITDA
+Q1FY25,out_of_home,adjusted_ebitda,-0.13157,INR bn,-13.157,Quarterly numbers,G62,Adjusted EBITDA
+Q2FY25,out_of_home,adjusted_ebitda,-0.09262,INR bn,-9.261999999999999,Quarterly numbers,H62,Adjusted EBITDA
+Q3FY25,out_of_home,adjusted_ebitda,-0.081786,INR bn,-8.1786,Quarterly numbers,I62,Adjusted EBITDA
+Q4FY25,out_of_home,adjusted_ebitda,0.02344448232,INR bn,2.344448232,Quarterly numbers,J62,Adjusted EBITDA
+Q1FY26,out_of_home,adjusted_ebitda,0.049069162,INR bn,4.9069161999999995,Quarterly numbers,K62,Adjusted EBITDA
+Q2FY26,out_of_home,adjusted_ebitda,0.0552464,INR bn,5.52464,Quarterly numbers,L62,Adjusted EBITDA
+Q3FY26,out_of_home,adjusted_ebitda,0.0807284,INR bn,8.072840000000001,Quarterly numbers,M62,Adjusted EBITDA
+Q4FY26,out_of_home,adjusted_ebitda,0.102334,INR bn,10.2334,Quarterly numbers,N62,Adjusted EBITDA
+Q1FY27,out_of_home,adjusted_ebitda,0.139752,INR bn,13.9752,Quarterly numbers,O62,Adjusted EBITDA
+Q2FY27,out_of_home,adjusted_ebitda,0.078737968,INR bn,7.873796800000001,Quarterly numbers,P62,Adjusted EBITDA
+Q1FY24,out_of_home,adjusted_ebitda_pct_gov,-0.08495514171612402,ratio,,Quarterly numbers,C63,Adjusted EBITDA (as a % of GOV)
+Q2FY24,out_of_home,adjusted_ebitda_pct_gov,-0.08844615952217136,ratio,,Quarterly numbers,D63,Adjusted EBITDA (as a % of GOV)
+Q3FY24,out_of_home,adjusted_ebitda_pct_gov,-0.09497789357011685,ratio,,Quarterly numbers,E63,Adjusted EBITDA (as a % of GOV)
+Q4FY24,out_of_home,adjusted_ebitda_pct_gov,-0.054886527492874024,ratio,,Quarterly numbers,F63,Adjusted EBITDA (as a % of GOV)
+Q1FY25,out_of_home,adjusted_ebitda_pct_gov,-0.020019933200952533,ratio,,Quarterly numbers,G63,Adjusted EBITDA (as a % of GOV)
+Q2FY25,out_of_home,adjusted_ebitda_pct_gov,-0.012626441639174413,ratio,,Quarterly numbers,H63,Adjusted EBITDA (as a % of GOV)
+Q3FY25,out_of_home,adjusted_ebitda_pct_gov,-0.009955876232387528,ratio,,Quarterly numbers,I63,Adjusted EBITDA (as a % of GOV)
+Q4FY25,out_of_home,adjusted_ebitda_pct_gov,0.0026894904677913587,ratio,,Quarterly numbers,J63,Adjusted EBITDA (as a % of GOV)
+Q1FY26,out_of_home,adjusted_ebitda_pct_gov,0.0046455880558779845,ratio,,Quarterly numbers,K63,Adjusted EBITDA (as a % of GOV)
+Q2FY26,out_of_home,adjusted_ebitda_pct_gov,0.004939898407888125,ratio,,Quarterly numbers,L63,Adjusted EBITDA (as a % of GOV)
+Q3FY26,out_of_home,adjusted_ebitda_pct_gov,0.006589801539209955,ratio,,Quarterly numbers,M63,Adjusted EBITDA (as a % of GOV)
+Q4FY26,out_of_home,adjusted_ebitda_pct_gov,0.008220635930269582,ratio,,Quarterly numbers,N63,Adjusted EBITDA (as a % of GOV)
+Q1FY27,out_of_home,adjusted_ebitda_pct_gov,0.009139569250777545,ratio,,Quarterly numbers,O63,Adjusted EBITDA (as a % of GOV)
+Q2FY27,out_of_home,adjusted_ebitda_pct_gov,0.005220666793515612,ratio,,Quarterly numbers,P63,Adjusted EBITDA (as a % of GOV)
+Q1FY24,out_of_home,average_monthly_active_restaurants,22889,count,,Quarterly numbers,C64,Average Monthly Active Restaurants (#)
+Q2FY24,out_of_home,average_monthly_active_restaurants,25599,count,,Quarterly numbers,D64,Average Monthly Active Restaurants (#)
+Q3FY24,out_of_home,average_monthly_active_restaurants,27444,count,,Quarterly numbers,E64,Average Monthly Active Restaurants (#)
+Q4FY24,out_of_home,average_monthly_active_restaurants,30365,count,,Quarterly numbers,F64,Average Monthly Active Restaurants (#)
+Q1FY25,out_of_home,average_monthly_active_restaurants,33352,count,,Quarterly numbers,G64,Average Monthly Active Restaurants (#)
+Q2FY25,out_of_home,average_monthly_active_restaurants,34683,count,,Quarterly numbers,H64,Average Monthly Active Restaurants (#)
+Q3FY25,out_of_home,average_monthly_active_restaurants,36467,count,,Quarterly numbers,I64,Average Monthly Active Restaurants (#)
+Q4FY25,out_of_home,average_monthly_active_restaurants,38699,count,,Quarterly numbers,J64,Average Monthly Active Restaurants (#)
+Q1FY26,out_of_home,average_monthly_active_restaurants,41299,count,,Quarterly numbers,K64,Average Monthly Active Restaurants (#)
+Q2FY26,out_of_home,average_monthly_active_restaurants,44377,count,,Quarterly numbers,L64,Average Monthly Active Restaurants (#)
+Q3FY26,out_of_home,average_monthly_active_restaurants,48173,count,,Quarterly numbers,M64,Average Monthly Active Restaurants (#)
+Q4FY26,out_of_home,average_monthly_active_restaurants,52557,count,,Quarterly numbers,N64,Average Monthly Active Restaurants (#)
+Q1FY27,out_of_home,average_monthly_active_restaurants,59315,count,,Quarterly numbers,O64,Average Monthly Active Restaurants (#)
+Q2FY27,out_of_home,average_monthly_active_restaurants,65720,count,,Quarterly numbers,P64,Average Monthly Active Restaurants (#)
+Q1FY24,supply_chain,revenue,9.47581,INR bn,947.5809999999999,Quarterly numbers,C70,Revenue
+Q2FY24,supply_chain,revenue,11.902,INR bn,1190.1999999999998,Quarterly numbers,D70,Revenue
+Q3FY24,supply_chain,revenue,13.768,INR bn,1376.8000000000002,Quarterly numbers,E70,Revenue
+Q4FY24,supply_chain,revenue,12.65008,INR bn,1265.008,Quarterly numbers,F70,Revenue
+Q1FY25,supply_chain,revenue,12.68257,INR bn,1268.257,Quarterly numbers,G70,Revenue
+Q2FY25,supply_chain,revenue,14.52559,INR bn,1452.559,Quarterly numbers,H70,Revenue
+Q3FY25,supply_chain,revenue,16.9256813,INR bn,1692.56813,Quarterly numbers,I70,Revenue
+Q4FY25,supply_chain,revenue,20.041165,INR bn,2004.1164999999999,Quarterly numbers,J70,Revenue
+Q1FY26,supply_chain,revenue,22.59161402,INR bn,2259.161402,Quarterly numbers,K70,Revenue
+Q2FY26,supply_chain,revenue,25.601582,INR bn,2560.1582,Quarterly numbers,L70,Revenue
+Q3FY26,supply_chain,revenue,29.81048,INR bn,2981.048,Quarterly numbers,M70,Revenue
+Q4FY26,supply_chain,revenue,31.3471825,INR bn,3134.71825,Quarterly numbers,N70,Revenue
+Q1FY27,supply_chain,revenue,31.952443,INR bn,3195.2443,Quarterly numbers,O70,Revenue
+Q2FY27,supply_chain,revenue,36.9028637045,INR bn,3690.28637045,Quarterly numbers,P70,Revenue
+Q1FY24,supply_chain,adjusted_ebitda,-0.42662,INR bn,-42.662,Quarterly numbers,C71,Adjusted EBITDA
+Q2FY24,supply_chain,adjusted_ebitda,-0.129,INR bn,-12.9,Quarterly numbers,D71,Adjusted EBITDA
+Q3FY24,supply_chain,adjusted_ebitda,-0.953,INR bn,-95.3,Quarterly numbers,E71,Adjusted EBITDA
+Q4FY24,supply_chain,adjusted_ebitda,-0.358,INR bn,-35.8,Quarterly numbers,F71,Adjusted EBITDA
+Q1FY25,supply_chain,adjusted_ebitda,-0.5789099999999999,INR bn,-57.89099999999999,Quarterly numbers,G71,Adjusted EBITDA
+Q2FY25,supply_chain,adjusted_ebitda,-0.74104,INR bn,-74.104,Quarterly numbers,H71,Adjusted EBITDA
+Q3FY25,supply_chain,adjusted_ebitda,-0.7765547,INR bn,-77.65547000000001,Quarterly numbers,I71,Adjusted EBITDA
+Q4FY25,supply_chain,adjusted_ebitda,-0.706229,INR bn,-70.6229,Quarterly numbers,J71,Adjusted EBITDA
+Q1FY26,supply_chain,adjusted_ebitda,-0.61624194,INR bn,-61.624193999999996,Quarterly numbers,K71,Adjusted EBITDA
+Q2FY26,supply_chain,adjusted_ebitda,-0.4561,INR bn,-45.61,Quarterly numbers,L71,Adjusted EBITDA
+Q3FY26,supply_chain,adjusted_ebitda,-0.42493,INR bn,-42.492999999999995,Quarterly numbers,M71,Adjusted EBITDA
+Q4FY26,supply_chain,adjusted_ebitda,-0.42007,INR bn,-42.007,Quarterly numbers,N71,Adjusted EBITDA
+Q1FY27,supply_chain,adjusted_ebitda,-0.4751279,INR bn,-47.51279,Quarterly numbers,O71,Adjusted EBITDA
+Q2FY27,supply_chain,adjusted_ebitda,-0.5089256374,INR bn,-50.89256374,Quarterly numbers,P71,Adjusted EBITDA
+Q1FY24,platform_innovations,adjusted_revenue,0.483,INR bn,48.3,Quarterly numbers,C77,Adjusted Revenue
+Q2FY24,platform_innovations,adjusted_revenue,0.5977,INR bn,59.77,Quarterly numbers,D77,Adjusted Revenue
+Q3FY24,platform_innovations,adjusted_revenue,0.591,INR bn,59.099999999999994,Quarterly numbers,E77,Adjusted Revenue
+Q4FY24,platform_innovations,adjusted_revenue,0.471,INR bn,47.099999999999994,Quarterly numbers,F77,Adjusted Revenue
+Q1FY25,platform_innovations,adjusted_revenue,0.293,INR bn,29.299999999999997,Quarterly numbers,G77,Adjusted Revenue
+Q2FY25,platform_innovations,adjusted_revenue,0.3939,INR bn,39.39,Quarterly numbers,H77,Adjusted Revenue
+Q3FY25,platform_innovations,adjusted_revenue,0.40441042,INR bn,40.441041999999996,Quarterly numbers,I77,Adjusted Revenue
+Q4FY25,platform_innovations,adjusted_revenue,0.4261367,INR bn,42.61367,Quarterly numbers,J77,Adjusted Revenue
+Q1FY26,platform_innovations,adjusted_revenue,0.269291618,INR bn,26.929161800000003,Quarterly numbers,K77,Adjusted Revenue
+Q2FY26,platform_innovations,adjusted_revenue,0.120262,INR bn,12.0262,Quarterly numbers,L77,Adjusted Revenue
+Q3FY26,platform_innovations,adjusted_revenue,0.0947,INR bn,9.47,Quarterly numbers,M77,Adjusted Revenue
+Q4FY26,platform_innovations,adjusted_revenue,0.1261941,INR bn,12.61941,Quarterly numbers,N77,Adjusted Revenue
+Q1FY27,platform_innovations,adjusted_revenue,0.69001,INR bn,69.001,Quarterly numbers,O77,Adjusted Revenue
+Q2FY27,platform_innovations,adjusted_revenue,1.37866,INR bn,137.86599999999999,Quarterly numbers,P77,Adjusted Revenue
+Q1FY24,platform_innovations,adjusted_ebitda,-0.39917,INR bn,-39.917,Quarterly numbers,C78,Adjusted EBITDA
+Q2FY24,platform_innovations,adjusted_ebitda,-0.29655,INR bn,-29.654999999999998,Quarterly numbers,D78,Adjusted EBITDA
+Q3FY24,platform_innovations,adjusted_ebitda,-0.318,INR bn,-31.8,Quarterly numbers,E78,Adjusted EBITDA
+Q4FY24,platform_innovations,adjusted_ebitda,-0.176,INR bn,-17.599999999999998,Quarterly numbers,F78,Adjusted EBITDA
+Q1FY25,platform_innovations,adjusted_ebitda,-0.1668,INR bn,-16.68,Quarterly numbers,G78,Adjusted EBITDA
+Q2FY25,platform_innovations,adjusted_ebitda,-0.1133,INR bn,-11.33,Quarterly numbers,H78,Adjusted EBITDA
+Q3FY25,platform_innovations,adjusted_ebitda,-0.10717218,INR bn,-10.717218,Quarterly numbers,I78,Adjusted EBITDA
+Q4FY25,platform_innovations,adjusted_ebitda,-0.3628403,INR bn,-36.28403,Quarterly numbers,J78,Adjusted EBITDA
+Q1FY26,platform_innovations,adjusted_ebitda,-0.517526246,INR bn,-51.7526246,Quarterly numbers,K78,Adjusted EBITDA
+Q2FY26,platform_innovations,adjusted_ebitda,-0.462656,INR bn,-46.2656,Quarterly numbers,L78,Adjusted EBITDA
+Q3FY26,platform_innovations,adjusted_ebitda,-0.4046,INR bn,-40.46,Quarterly numbers,M78,Adjusted EBITDA
+Q4FY26,platform_innovations,adjusted_ebitda,-0.58404,INR bn,-58.404,Quarterly numbers,N78,Adjusted EBITDA
+Q1FY27,platform_innovations,adjusted_ebitda,-1.31218,INR bn,-131.218,Quarterly numbers,O78,Adjusted EBITDA
+Q2FY27,platform_innovations,adjusted_ebitda,-1.62414,INR bn,-162.414,Quarterly numbers,P78,Adjusted EBITDA
+FY22,platform,b2c_total_orders,495.81,million,,Annual Numbers,C7,B2C Total Orders (million)
+FY23,platform,b2c_total_orders,648.66,million,,Annual Numbers,D7,B2C Total Orders (million)
+FY24,platform,b2c_total_orders,760.18,million,,Annual Numbers,E7,B2C Total Orders (million)
+FY25,platform,b2c_total_orders,923.9100000000001,million,,Annual Numbers,F7,B2C Total Orders (million)
+FY26,platform,b2c_total_orders,1141.6134220000001,million,,Annual Numbers,G7,B2C Total Orders (million)
+FY22,platform,b2c_gov,201.22259,INR bn,20122.259,Annual Numbers,C8,B2C GOV
+FY23,platform,b2c_gov,277.40518,INR bn,27740.517999999996,Annual Numbers,D8,B2C GOV
+FY24,platform,b2c_gov,349.69074675134,INR bn,34969.074675134,Annual Numbers,E8,B2C GOV
+FY25,platform,b2c_gov,465.49001640000006,INR bn,46549.00164,Annual Numbers,F8,B2C GOV
+FY26,platform,b2c_gov,677.3388677987,INR bn,67733.88677987,Annual Numbers,G8,B2C GOV
+FY23,platform,b2c_gov_yoy,0.3785985957143281,ratio,,Annual Numbers,D9,YoY
+FY24,platform,b2c_gov_yoy,0.2605775665448642,ratio,,Annual Numbers,E9,YoY
+FY25,platform,b2c_gov_yoy,0.3311476518164871,ratio,,Annual Numbers,F9,YoY
+FY26,platform,b2c_gov_yoy,0.45510933411009225,ratio,,Annual Numbers,G9,YoY
+FY22,platform,b2c_adjusted_ebitda,-22.992949999999997,INR bn,-2299.2949999999996,Annual Numbers,C10,B2C Adjusted EBITDA
+FY23,platform,b2c_adjusted_ebitda,-31.98958,INR bn,-3198.958,Annual Numbers,D10,B2C Adjusted EBITDA
+FY24,platform,b2c_adjusted_ebitda,-15.298700196748,INR bn,-1529.8700196748,Annual Numbers,E10,B2C Adjusted EBITDA
+FY25,platform,b2c_adjusted_ebitda,-15.561688470680002,INR bn,-1556.168847068,Annual Numbers,F10,B2C Adjusted EBITDA
+FY26,platform,b2c_adjusted_ebitda,-24.825795737999997,INR bn,-2482.5795737999997,Annual Numbers,G10,B2C Adjusted EBITDA
+FY22,platform,b2c_adjusted_ebitda_pct_gov,-0.11426624615059372,ratio,,Annual Numbers,C11,B2C Adjusted EBITDA (as a % of GOV)
+FY23,platform,b2c_adjusted_ebitda_pct_gov,-0.1153171689151587,ratio,,Annual Numbers,D11,B2C Adjusted EBITDA (as a % of GOV)
+FY24,platform,b2c_adjusted_ebitda_pct_gov,-0.04374922796463552,ratio,,Annual Numbers,E11,B2C Adjusted EBITDA (as a % of GOV)
+FY25,platform,b2c_adjusted_ebitda_pct_gov,-0.03343076741157794,ratio,,Annual Numbers,F11,B2C Adjusted EBITDA (as a % of GOV)
+FY26,platform,b2c_adjusted_ebitda_pct_gov,-0.036651958005424895,ratio,,Annual Numbers,G11,B2C Adjusted EBITDA (as a % of GOV)
+FY22,platform,consolidated_adjusted_revenue,68.60444,INR bn,6860.4439999999995,Annual Numbers,C12,Consolidated Adjusted Revenue
+FY23,platform,consolidated_adjusted_revenue,94.79689,INR bn,9479.689,Annual Numbers,D12,Consolidated Adjusted Revenue
+FY24,platform,consolidated_adjusted_revenue,123.20314,INR bn,12320.314,Annual Numbers,E12,Consolidated Adjusted Revenue
+FY25,platform,consolidated_adjusted_revenue,163.32517828800002,INR bn,16332.517828800002,Annual Numbers,F12,Consolidated Adjusted Revenue
+FY26,platform,consolidated_adjusted_revenue,243.152483968,INR bn,24315.2483968,Annual Numbers,G12,Consolidated Adjusted Revenue
+FY22,platform,consolidated_adjusted_ebitda,-32.33762000000001,INR bn,-3233.7620000000006,Annual Numbers,C13,Consolidated Adjusted EBITDA
+FY23,platform,consolidated_adjusted_ebitda,-39.10337000000001,INR bn,-3910.3370000000014,Annual Numbers,D13,Consolidated Adjusted EBITDA
+FY24,platform,consolidated_adjusted_ebitda,-18.35567,INR bn,-1835.567,Annual Numbers,E13,Consolidated Adjusted EBITDA
+FY25,platform,consolidated_adjusted_ebitda,-19.114530000000002,INR bn,-1911.4530000000002,Annual Numbers,F13,Consolidated Adjusted EBITDA
+FY26,platform,consolidated_adjusted_ebitda,-28.712046014999995,INR bn,-2871.2046014999996,Annual Numbers,G13,Consolidated Adjusted EBITDA
+FY22,platform,average_monthly_transacting_users,10.26372508,million,,Annual Numbers,C14,Average Monthly Transacting Users (million)
+FY23,platform,average_monthly_transacting_users,12.66626033,million,,Annual Numbers,D14,Average Monthly Transacting Users (million)
+FY24,platform,average_monthly_transacting_users,14.2889449166667,million,,Annual Numbers,E14,Average Monthly Transacting Users (million)
+FY25,platform,average_monthly_transacting_users,17.67,million,,Annual Numbers,F14,Average Monthly Transacting Users (million)
+FY26,platform,average_monthly_transacting_users,23.515,million,,Annual Numbers,G14,Average Monthly Transacting Users (million)
+FY22,platform,average_monthly_transacting_delivery_partners,243496,count,,Annual Numbers,C15,Average Monthly Transacting Delivery Partners (#)
+FY23,platform,average_monthly_transacting_delivery_partners,322819,count,,Annual Numbers,D15,Average Monthly Transacting Delivery Partners (#)
+FY24,platform,average_monthly_transacting_delivery_partners,392589.1666666667,count,,Annual Numbers,E15,Average Monthly Transacting Delivery Partners (#)
+FY25,platform,average_monthly_transacting_delivery_partners,515320.4175,count,,Annual Numbers,F15,Average Monthly Transacting Delivery Partners (#)
+FY26,platform,average_monthly_transacting_delivery_partners,648897,count,,Annual Numbers,G15,Average Monthly Transacting Delivery Partners (#)
+FY22,platform,platform_frequency,4.14,orders per user per month,,Annual Numbers,C16,Platform Frequency (#)
+FY23,platform,platform_frequency,4.34,orders per user per month,,Annual Numbers,D16,Platform Frequency (#)
+FY24,platform,platform_frequency,4.479898878004398,orders per user per month,,Annual Numbers,E16,Platform Frequency (#)
+FY25,platform,platform_frequency,4.4275,orders per user per month,,Annual Numbers,F16,Platform Frequency (#)
+FY26,platform,platform_frequency,4.07,orders per user per month,,Annual Numbers,G16,Platform Frequency (#)
+FY22,food_delivery,total_orders,454.14,million,,Annual Numbers,C22,Total Orders (million)
+FY23,food_delivery,total_orders,516.87,million,,Annual Numbers,D22,Total Orders (million)
+FY24,food_delivery,total_orders,577.74,million,,Annual Numbers,E22,Total Orders (million)
+FY25,food_delivery,total_orders,628.88,million,,Annual Numbers,F22,Total Orders (million)
+FY26,food_delivery,total_orders,714.3254160000001,million,,Annual Numbers,G22,Total Orders (million)
+FY22,food_delivery,gov,184.78826,INR bn,18478.826,Annual Numbers,C23,GOV
+FY23,food_delivery,gov,215.17076,INR bn,21517.076,Annual Numbers,D23,GOV
+FY24,food_delivery,gov,247.1744084695,INR bn,24717.44084695,Annual Numbers,E23,GOV
+FY25,food_delivery,gov,287.825564,INR bn,28782.556399999998,Annual Numbers,F23,GOV
+FY26,food_delivery,gov,345.930521912,INR bn,34593.052191200004,Annual Numbers,G23,GOV
+FY23,food_delivery,gov_yoy,0.16441791269640182,ratio,,Annual Numbers,D24,YoY
+FY24,food_delivery,gov_yoy,0.14873604791608308,ratio,,Annual Numbers,E24,YoY
+FY25,food_delivery,gov_yoy,0.1644634482275542,ratio,,Annual Numbers,F24,YoY
+FY26,food_delivery,gov_yoy,0.2018755982078091,ratio,,Annual Numbers,G24,YoY
+FY22,food_delivery,aov,407,INR per order,,Annual Numbers,C25,AOV (INR per order)
+FY23,food_delivery,aov,416,INR per order,,Annual Numbers,D25,AOV (INR per order)
+FY24,food_delivery,aov,428,INR per order,,Annual Numbers,E25,AOV (INR per order)
+FY25,food_delivery,aov,458,INR per order,,Annual Numbers,F25,AOV (INR per order)
+FY26,food_delivery,aov,484,INR per order,,Annual Numbers,G25,AOV (INR per order)
+FY22,food_delivery,adjusted_revenue,44.29807,INR bn,4429.807000000001,Annual Numbers,C26,Adjusted Revenue
+FY23,food_delivery,adjusted_revenue,51.79205,INR bn,5179.205,Annual Numbers,D26,Adjusted Revenue
+FY24,food_delivery,adjusted_revenue,60.8155098798578,INR bn,6081.55098798578,Annual Numbers,E26,Adjusted Revenue
+FY25,food_delivery,adjusted_revenue,72.6475305,INR bn,7264.75305,Annual Numbers,F26,Adjusted Revenue
+FY26,food_delivery,adjusted_revenue,88.67437755,INR bn,8867.437755,Annual Numbers,G26,Adjusted Revenue
+FY22,food_delivery,contribution,2.94,INR bn,294.0,Annual Numbers,C27,Contribution
+FY23,food_delivery,contribution,6.33,INR bn,633.0,Annual Numbers,D27,Contribution
+FY24,food_delivery,contribution,14.13,INR bn,1413.0,Annual Numbers,E27,Contribution
+FY25,food_delivery,contribution,20.3437214,INR bn,2034.37214,Annual Numbers,F27,Contribution
+FY26,food_delivery,contribution,26.060686957999998,INR bn,2606.0686957999997,Annual Numbers,G27,Contribution
+FY22,food_delivery,contribution_margin_pct_gov,0.015897,ratio,,Annual Numbers,C28,Contribution Margin (as a % of GOV)
+FY23,food_delivery,contribution_margin_pct_gov,0.029396,ratio,,Annual Numbers,D28,Contribution Margin (as a % of GOV)
+FY24,food_delivery,contribution_margin_pct_gov,0.05716260599973584,ratio,,Annual Numbers,E28,Contribution Margin (as a % of GOV)
+FY25,food_delivery,contribution_margin_pct_gov,0.0706807314724831,ratio,,Annual Numbers,F28,Contribution Margin (as a % of GOV)
+FY26,food_delivery,contribution_margin_pct_gov,0.07533503205776529,ratio,,Annual Numbers,G28,Contribution Margin (as a % of GOV)
+FY22,food_delivery,adjusted_ebitda,-14.09517,INR bn,-1409.517,Annual Numbers,C29,Adjusted EBITDA
+FY23,food_delivery,adjusted_ebitda,-10.34993,INR bn,-1034.993,Annual Numbers,D29,Adjusted EBITDA
+FY24,food_delivery,adjusted_ebitda,-0.4718,INR bn,-47.18,Annual Numbers,E29,Adjusted EBITDA
+FY25,food_delivery,adjusted_ebitda,5.661540147,INR bn,566.1540147000001,Annual Numbers,F29,Adjusted EBITDA
+FY26,food_delivery,adjusted_ebitda,10.006278000000002,INR bn,1000.6278000000002,Annual Numbers,G29,Adjusted EBITDA
+FY22,food_delivery,adjusted_ebitda_pct_gov,-0.07627741069697826,ratio,,Annual Numbers,C30,Adj EBITDA (as a % of GOV)
+FY23,food_delivery,adjusted_ebitda_pct_gov,-0.04810100591734676,ratio,,Annual Numbers,D30,Adj EBITDA (as a % of GOV)
+FY24,food_delivery,adjusted_ebitda_pct_gov,-0.001908773658735053,ratio,,Annual Numbers,E30,Adj EBITDA (as a % of GOV)
+FY25,food_delivery,adjusted_ebitda_pct_gov,0.019670039270729963,ratio,,Annual Numbers,F30,Adj EBITDA (as a % of GOV)
+FY26,food_delivery,adjusted_ebitda_pct_gov,0.028925686998343157,ratio,,Annual Numbers,G30,Adj EBITDA (as a % of GOV)
+FY22,food_delivery,average_monthly_transacting_users,9.863451,million,,Annual Numbers,C31,Average Monthly Transacting Users (million)
+FY23,food_delivery,average_monthly_transacting_users,11.57466,million,,Annual Numbers,D31,Average Monthly Transacting Users (million)
+FY24,food_delivery,average_monthly_transacting_users,12.7336114166667,million,,Annual Numbers,E31,Average Monthly Transacting Users (million)
+FY25,food_delivery,average_monthly_transacting_users,14.66,million,,Annual Numbers,F31,Average Monthly Transacting Users (million)
+FY26,food_delivery,average_monthly_transacting_users,17.4775,million,,Annual Numbers,G31,Average Monthly Transacting Users (million)
+FY22,food_delivery,average_monthly_transacting_restaurant_partners,129036,count,,Annual Numbers,C32,Average Monthly Transacting Restaurant Partners (#)
+FY23,food_delivery,average_monthly_transacting_restaurant_partners,174598,count,,Annual Numbers,D32,Average Monthly Transacting Restaurant Partners (#)
+FY24,food_delivery,average_monthly_transacting_restaurant_partners,196499,count,,Annual Numbers,E32,Average Monthly Transacting Restaurant Partners (#)
+FY25,food_delivery,average_monthly_transacting_restaurant_partners,238083.25,count,,Annual Numbers,F32,Average Monthly Transacting Restaurant Partners (#)
+FY26,food_delivery,average_monthly_transacting_restaurant_partners,266136.5,count,,Annual Numbers,G32,Average Monthly Transacting Restaurant Partners (#)
+FY22,quick_commerce,total_orders,41.66,million,,Annual Numbers,C38,Total Orders (million)
+FY23,quick_commerce,total_orders,128.48,million,,Annual Numbers,D38,Total Orders (million)
+FY24,quick_commerce,total_orders,175.46,million,,Annual Numbers,E38,Total Orders (million)
+FY25,quick_commerce,total_orders,285.5,million,,Annual Numbers,F38,Total Orders (million)
+FY26,quick_commerce,total_orders,412.20800599999995,million,,Annual Numbers,G38,Total Orders (million)
+FY22,quick_commerce,gov,16.434330000000003,INR bn,1643.4330000000002,Annual Numbers,C39,GOV
+FY23,quick_commerce,gov,51.18367,INR bn,5118.367,Annual Numbers,D39,GOV
+FY24,quick_commerce,gov,80.68566675807,INR bn,8068.566675807,Annual Numbers,E39,GOV
+FY25,quick_commerce,gov,146.8251933,INR bn,14682.51933,Annual Numbers,F39,GOV
+FY26,quick_commerce,gov,284.9631702,INR bn,28496.31702,Annual Numbers,G39,GOV
+FY23,quick_commerce,gov_yoy,2.1144360615857165,ratio,,Annual Numbers,D40,YoY
+FY24,quick_commerce,gov_yoy,0.5763947125727795,ratio,,Annual Numbers,E40,YoY
+FY25,quick_commerce,gov_yoy,0.8197184109569853,ratio,,Annual Numbers,F40,YoY
+FY26,quick_commerce,gov_yoy,0.9408329306112344,ratio,,Annual Numbers,G40,YoY
+FY22,quick_commerce,nov,14.49366633,INR bn,1449.366633,Annual Numbers,C41,NOV
+FY23,quick_commerce,nov,46.00322551,INR bn,4600.322551,Annual Numbers,D41,NOV
+FY24,quick_commerce,nov,71.8539299,INR bn,7185.392989999999,Annual Numbers,E41,NOV
+FY25,quick_commerce,nov,118.9656171,INR bn,11896.56171,Annual Numbers,F41,NOV
+FY26,quick_commerce,nov,202.10237566,INR bn,20210.237566,Annual Numbers,G41,NOV
+FY22,quick_commerce,aov,394,INR per order,,Annual Numbers,C42,AOV (INR per order)
+FY23,quick_commerce,aov,398,INR per order,,Annual Numbers,D42,AOV (INR per order)
+FY24,quick_commerce,aov,460,INR per order,,Annual Numbers,E42,AOV (INR per order)
+FY25,quick_commerce,aov,514,INR per order,,Annual Numbers,F42,AOV (INR per order)
+FY26,quick_commerce,aov,691,INR per order,,Annual Numbers,G42,AOV (INR per order)
+FY22,quick_commerce,adjusted_revenue,1.24223,INR bn,124.223,Annual Numbers,C43,Adjusted Revenue
+FY23,quick_commerce,adjusted_revenue,5.47275,INR bn,547.275,Annual Numbers,D43,Adjusted Revenue
+FY24,quick_commerce,adjusted_revenue,10.87700263828082,INR bn,1087.700263828082,Annual Numbers,E43,Adjusted Revenue
+FY25,quick_commerce,adjusted_revenue,22.5219805,INR bn,2252.19805,Annual Numbers,F43,Adjusted Revenue
+FY26,quick_commerce,adjusted_revenue,40.3949388,INR bn,4039.49388,Annual Numbers,G43,Adjusted Revenue
+FY22,quick_commerce,contribution,-5.3,INR bn,-530.0,Annual Numbers,C44,Contribution
+FY23,quick_commerce,contribution,-12.05,INR bn,-1205.0,Annual Numbers,D44,Contribution
+FY24,quick_commerce,contribution,-4.85,INR bn,-484.99999999999994,Annual Numbers,E44,Contribution
+FY25,quick_commerce,contribution,-5.907247718,INR bn,-590.7247718,Annual Numbers,F44,Contribution
+FY26,quick_commerce,contribution,-7.840412600000001,INR bn,-784.0412600000002,Annual Numbers,G44,Contribution
+FY22,quick_commerce,contribution_margin_pct_gov,-0.3226,ratio,,Annual Numbers,C45,Contribution Margin (as a % of GOV)
+FY23,quick_commerce,contribution_margin_pct_gov,-0.2355,ratio,,Annual Numbers,D45,Contribution Margin (as a % of GOV)
+FY24,quick_commerce,contribution_margin_pct_gov,-0.0601,ratio,,Annual Numbers,E45,Contribution Margin (as a % of GOV)
+FY25,quick_commerce,contribution_margin_pct_gov,-0.04023320239006966,ratio,,Annual Numbers,F45,Contribution Margin (as a % of GOV)
+FY26,quick_commerce,contribution_margin_pct_gov,-0.027513775181884897,ratio,,Annual Numbers,G45,Contribution Margin (as a % of GOV)
+FY22,quick_commerce,adjusted_ebitda,-8.832559999999999,INR bn,-883.2559999999999,Annual Numbers,C46,Adjusted EBITDA
+FY23,quick_commerce,adjusted_ebitda,-20.26759,INR bn,-2026.7589999999998,Annual Numbers,D46,Adjusted EBITDA
+FY24,quick_commerce,adjusted_ebitda,-13.09094,INR bn,-1309.094,Annual Numbers,E46,Adjusted EBITDA
+FY25,quick_commerce,adjusted_ebitda,-20.9406971,INR bn,-2094.06971,Annual Numbers,F46,Adjusted EBITDA
+FY26,quick_commerce,adjusted_ebitda,-35.1194517,INR bn,-3511.94517,Annual Numbers,G46,Adjusted EBITDA
+FY22,quick_commerce,adjusted_ebitda_pct_gov,-0.537445700554875,ratio,,Annual Numbers,C47,Adj EBITDA (as a % of GOV)
+FY23,quick_commerce,adjusted_ebitda_pct_gov,-0.39597766240677934,ratio,,Annual Numbers,D47,Adj EBITDA (as a % of GOV)
+FY24,quick_commerce,adjusted_ebitda_pct_gov,-0.1622461649756482,ratio,,Annual Numbers,E47,Adj EBITDA (as a % of GOV)
+FY25,quick_commerce,adjusted_ebitda_pct_gov,-0.1426233238951915,ratio,,Annual Numbers,F47,Adj EBITDA (as a % of GOV)
+FY26,quick_commerce,adjusted_ebitda_pct_gov,-0.12324207256450574,ratio,,Annual Numbers,G47,Adj EBITDA (as a % of GOV)
+FY22,quick_commerce,average_monthly_transacting_users,1.095202,million,,Annual Numbers,C48,Average Monthly Transacting Users (million)
+FY23,quick_commerce,average_monthly_transacting_users,3.202001,million,,Annual Numbers,D48,Average Monthly Transacting Users (million)
+FY24,quick_commerce,average_monthly_transacting_users,4.236987,million,,Annual Numbers,E48,Average Monthly Transacting Users (million)
+FY25,quick_commerce,average_monthly_transacting_users,7.07,million,,Annual Numbers,F48,Average Monthly Transacting Users (million)
+FY26,quick_commerce,average_monthly_transacting_users,12.2775,million,,Annual Numbers,G48,Average Monthly Transacting Users (million)
+FY22,quick_commerce,active_dark_stores,301,count,,Annual Numbers,C49,Active Dark Stores (exit)
+FY23,quick_commerce,active_dark_stores,421,count,,Annual Numbers,D49,Active Dark Stores (exit)
+FY24,quick_commerce,active_dark_stores,523,count,,Annual Numbers,E49,Active Dark Stores (exit)
+FY25,quick_commerce,active_dark_stores,1021,count,,Annual Numbers,F49,Active Dark Stores (exit)
+FY26,quick_commerce,active_dark_stores,1143,count,,Annual Numbers,G49,Active Dark Stores (exit)
+FY23,out_of_home,total_transactions,3.3,million,,Annual Numbers,D54,Total Transactions (million)
+FY24,out_of_home,total_transactions,6.98,million,,Annual Numbers,E54,Total Transactions (million)
+FY25,out_of_home,total_transactions,9.52,million,,Annual Numbers,F54,Total Transactions (million)
+FY26,out_of_home,total_transactions,15.08,million,,Annual Numbers,G54,Total Transactions (million)
+FY23,out_of_home,gov,11.05075,INR bn,1105.075,Annual Numbers,D55,GOV
+FY24,out_of_home,gov,21.83067152377,INR bn,2183.067152377,Annual Numbers,E55,GOV
+FY25,out_of_home,gov,30.8392691,INR bn,3083.92691,Annual Numbers,F55,GOV
+FY26,out_of_home,gov,46.4451756867,INR bn,4644.5175686699995,Annual Numbers,G55,GOV
+FY24,out_of_home,gov_yoy,0.9754922990539103,ratio,,Annual Numbers,E56,YoY
+FY25,out_of_home,gov_yoy,0.4126578317309717,ratio,,Annual Numbers,F56,YoY
+FY26,out_of_home,gov_yoy,0.5060400924579629,ratio,,Annual Numbers,G56,YoY
+FY23,out_of_home,adjusted_revenue,0.77686,INR bn,77.68599999999999,Annual Numbers,D57,Adjusted Revenue
+FY24,out_of_home,adjusted_revenue,1.5718644294,INR bn,157.18644294,Annual Numbers,E57,Adjusted Revenue
+FY25,out_of_home,adjusted_revenue,2.463128448,INR bn,246.3128448,Annual Numbers,F57,Adjusted Revenue
+FY26,out_of_home,adjusted_revenue,4.1218613799999995,INR bn,412.18613799999997,Annual Numbers,G57,Adjusted Revenue
+FY23,out_of_home,contribution,0.13,INR bn,13.0,Annual Numbers,D58,Contribution
+FY24,out_of_home,contribution,0.53,INR bn,53.0,Annual Numbers,E58,Contribution
+FY25,out_of_home,contribution,1.212023601,INR bn,121.2023601,Annual Numbers,F58,Contribution
+FY26,out_of_home,contribution,2.105741702,INR bn,210.5741702,Annual Numbers,G58,Contribution
+FY23,out_of_home,contribution_margin_pct_gov,0.0119711,ratio,,Annual Numbers,D59,Contribution Margin (as a % of GOV)
+FY24,out_of_home,contribution_margin_pct_gov,0.024457530970068624,ratio,,Annual Numbers,E59,Contribution Margin (as a % of GOV)
+FY25,out_of_home,contribution_margin_pct_gov,0.03930130759811036,ratio,,Annual Numbers,F59,Contribution Margin (as a % of GOV)
+FY26,out_of_home,contribution_margin_pct_gov,0.04533822234206767,ratio,,Annual Numbers,G59,Contribution Margin (as a % of GOV)
+FY22,out_of_home,adjusted_ebitda,-0.06522,INR bn,-6.522,Annual Numbers,C60,Adjusted EBITDA
+FY23,out_of_home,adjusted_ebitda,-1.3720599999999998,INR bn,-137.206,Annual Numbers,D60,Adjusted EBITDA
+FY24,out_of_home,adjusted_ebitda,-1.735960196748,INR bn,-173.5960196748,Annual Numbers,E60,Adjusted EBITDA
+FY25,out_of_home,adjusted_ebitda,-0.28253151768,INR bn,-28.253151768000002,Annual Numbers,F60,Adjusted EBITDA
+FY26,out_of_home,adjusted_ebitda,0.287377962,INR bn,28.7377962,Annual Numbers,G60,Adjusted EBITDA
+FY23,out_of_home,adjusted_ebitda_pct_gov,-0.12415989864941292,ratio,,Annual Numbers,D61,Adj EBITDA (as a % of GOV)
+FY24,out_of_home,adjusted_ebitda_pct_gov,-0.07951932192547653,ratio,,Annual Numbers,E61,Adj EBITDA (as a % of GOV)
+FY25,out_of_home,adjusted_ebitda_pct_gov,-0.009161420679713839,ratio,,Annual Numbers,F61,Adj EBITDA (as a % of GOV)
+FY26,out_of_home,adjusted_ebitda_pct_gov,0.006187466356861975,ratio,,Annual Numbers,G61,Adj EBITDA (as a % of GOV)
+FY23,out_of_home,average_monthly_active_restaurants,10426,count,,Annual Numbers,D62,Average Monthly Active Restaurants (#)
+FY24,out_of_home,average_monthly_active_restaurants,26575,count,,Annual Numbers,E62,Average Monthly Active Restaurants (#)
+FY25,out_of_home,average_monthly_active_restaurants,35800.25,count,,Annual Numbers,F62,Average Monthly Active Restaurants (#)
+FY26,out_of_home,average_monthly_active_restaurants,46601.5,count,,Annual Numbers,G62,Average Monthly Active Restaurants (#)
+FY22,supply_chain,revenue,14.653,INR bn,1465.3,Annual Numbers,C68,Revenue
+FY23,supply_chain,revenue,32.86347,INR bn,3286.3469999999998,Annual Numbers,D68,Revenue
+FY24,supply_chain,revenue,47.79605,INR bn,4779.6050000000005,Annual Numbers,E68,Revenue
+FY25,supply_chain,revenue,64.1750063,INR bn,6417.5006300000005,Annual Numbers,F68,Revenue
+FY26,supply_chain,revenue,109.35085852,INR bn,10935.085852,Annual Numbers,G68,Revenue
+FY22,supply_chain,adjusted_ebitda,-3.01549,INR bn,-301.549,Annual Numbers,C69,Adjusted EBITDA
+FY23,supply_chain,adjusted_ebitda,-2.95498,INR bn,-295.498,Annual Numbers,D69,Adjusted EBITDA
+FY24,supply_chain,adjusted_ebitda,-1.867198800000002,INR bn,-186.7198800000002,Annual Numbers,E69,Adjusted EBITDA
+FY25,supply_chain,adjusted_ebitda,-2.8027337,INR bn,-280.27337,Annual Numbers,F69,Adjusted EBITDA
+FY26,supply_chain,adjusted_ebitda,-1.91734194,INR bn,-191.734194,Annual Numbers,G69,Adjusted EBITDA
+FY22,platform_innovations,adjusted_revenue,8.41114,INR bn,841.1139999999999,Annual Numbers,C75,Adjusted Revenue
+FY23,platform_innovations,adjusted_revenue,3.89176,INR bn,389.176,Annual Numbers,D75,Adjusted Revenue
+FY24,platform_innovations,adjusted_revenue,2.1427199999999997,INR bn,214.27199999999996,Annual Numbers,E75,Adjusted Revenue
+FY25,platform_innovations,adjusted_revenue,1.51744712,INR bn,151.744712,Annual Numbers,F75,Adjusted Revenue
+FY26,platform_innovations,adjusted_revenue,0.610447718,INR bn,61.0447718,Annual Numbers,G75,Adjusted Revenue
+FY22,platform_innovations,adjusted_ebitda,-6.32918,INR bn,-632.918,Annual Numbers,C76,Adjusted EBITDA
+FY23,platform_innovations,adjusted_ebitda,-4.158810000000001,INR bn,-415.8810000000001,Annual Numbers,D76,Adjusted EBITDA
+FY24,platform_innovations,adjusted_ebitda,-1.1897693436005077,INR bn,-118.97693436005076,Annual Numbers,E76,Adjusted EBITDA
+FY25,platform_innovations,adjusted_ebitda,-0.7501124800000001,INR bn,-75.01124800000001,Annual Numbers,F76,Adjusted EBITDA
+FY26,platform_innovations,adjusted_ebitda,-1.9688222460000002,INR bn,-196.88222460000003,Annual Numbers,G76,Adjusted EBITDA
+FY24,recon_revenue,revenue_from_operations,112.4739,INR bn,11247.39,Appendix,C8,Revenue from operations
+FY25,recon_revenue,revenue_from_operations,152.26755,INR bn,15226.755,Appendix,D8,Revenue from operations
+FY26,recon_revenue,revenue_from_operations,230.53481999999997,INR bn,23053.481999999996,Appendix,E8,Revenue from operations
+Q1FY25,recon_revenue,revenue_from_operations,32.22217,INR bn,3222.2169999999996,Appendix,F8,Revenue from operations
+Q2FY25,recon_revenue,revenue_from_operations,36.0145,INR bn,3601.45,Appendix,G8,Revenue from operations
+Q3FY25,recon_revenue,revenue_from_operations,39.930690000000006,INR bn,3993.0690000000004,Appendix,H8,Revenue from operations
+Q4FY25,recon_revenue,revenue_from_operations,44.100190000000005,INR bn,4410.019,Appendix,I8,Revenue from operations
+Q1FY26,recon_revenue,revenue_from_operations,49.614419999999996,INR bn,4961.441999999999,Appendix,J8,Revenue from operations
+Q2FY26,recon_revenue,revenue_from_operations,55.605,INR bn,5560.5,Appendix,K8,Revenue from operations
+Q3FY26,recon_revenue,revenue_from_operations,61.4854,INR bn,6148.54,Appendix,L8,Revenue from operations
+Q4FY26,recon_revenue,revenue_from_operations,63.83,INR bn,6383.0,Appendix,M8,Revenue from operations
+Q1FY27,recon_revenue,revenue_from_operations,68.12,INR bn,6812.0,Appendix,N8,Revenue from operations
+Q2FY27,recon_revenue,revenue_from_operations,75.71,INR bn,7570.999999999999,Appendix,O8,Revenue from operations
+FY24,recon_revenue,add_user_delivery_charges,10.24076,INR bn,1024.076,Appendix,C9,Add: user delivery charges
+FY25,recon_revenue,add_user_delivery_charges,8.84353,INR bn,884.353,Appendix,D9,Add: user delivery charges
+FY26,recon_revenue,add_user_delivery_charges,7.54702,INR bn,754.702,Appendix,E9,Add: user delivery charges
+Q1FY25,recon_revenue,add_user_delivery_charges,2.25387,INR bn,225.387,Appendix,F9,Add: user delivery charges
+Q2FY25,recon_revenue,add_user_delivery_charges,2.31249,INR bn,231.249,Appendix,G9,Add: user delivery charges
+Q3FY25,recon_revenue,add_user_delivery_charges,2.06461,INR bn,206.461,Appendix,H9,Add: user delivery charges
+Q4FY25,recon_revenue,add_user_delivery_charges,2.21256,INR bn,221.25599999999997,Appendix,I9,Add: user delivery charges
+Q1FY26,recon_revenue,add_user_delivery_charges,2.37882,INR bn,237.882,Appendix,J9,Add: user delivery charges
+Q2FY26,recon_revenue,add_user_delivery_charges,2.2001999999999997,INR bn,220.01999999999998,Appendix,K9,Add: user delivery charges
+Q3FY26,recon_revenue,add_user_delivery_charges,1.508,INR bn,150.8,Appendix,L9,Add: user delivery charges
+Q4FY26,recon_revenue,add_user_delivery_charges,1.46,INR bn,146.0,Appendix,M9,Add: user delivery charges
+Q1FY27,recon_revenue,add_user_delivery_charges,1.41,INR bn,141.0,Appendix,N9,Add: user delivery charges
+Q2FY27,recon_revenue,add_user_delivery_charges,1.57,INR bn,157.0,Appendix,O9,Add: user delivery charges
+FY24,recon_revenue,add_fee_from_user,0.48848,INR bn,48.848,Appendix,C10,Add: Fee from user (that is not already included in revenue from operations)
+FY25,recon_revenue,add_fee_from_user,2.2135,INR bn,221.34999999999997,Appendix,D10,Add: Fee from user (that is not already included in revenue from operations)
+FY26,recon_revenue,add_fee_from_user,5.06829,INR bn,506.829,Appendix,E10,Add: Fee from user (that is not already included in revenue from operations)
+Q1FY25,recon_revenue,add_fee_from_user,0.29683,INR bn,29.683,Appendix,F10,Add: Fee from user (that is not already included in revenue from operations)
+Q2FY25,recon_revenue,add_fee_from_user,0.40003,INR bn,40.003,Appendix,G10,Add: Fee from user (that is not already included in revenue from operations)
+Q3FY25,recon_revenue,add_fee_from_user,0.64964,INR bn,64.964,Appendix,H10,Add: Fee from user (that is not already included in revenue from operations)
+Q4FY25,recon_revenue,add_fee_from_user,0.867,INR bn,86.7,Appendix,I10,Add: Fee from user (that is not already included in revenue from operations)
+Q1FY26,recon_revenue,add_fee_from_user,1.08779,INR bn,108.779,Appendix,J10,Add: Fee from user (that is not already included in revenue from operations)
+Q2FY26,recon_revenue,add_fee_from_user,1.3008,INR bn,130.07999999999998,Appendix,K10,Add: Fee from user (that is not already included in revenue from operations)
+Q3FY26,recon_revenue,add_fee_from_user,1.3197,INR bn,131.97,Appendix,L10,Add: Fee from user (that is not already included in revenue from operations)
+Q4FY26,recon_revenue,add_fee_from_user,1.36,INR bn,136.0,Appendix,M10,Add: Fee from user (that is not already included in revenue from operations)
+Q1FY27,recon_revenue,add_fee_from_user,1.59,INR bn,159.0,Appendix,N10,Add: Fee from user (that is not already included in revenue from operations)
+Q2FY27,recon_revenue,add_fee_from_user,1.81,INR bn,181.0,Appendix,O10,Add: Fee from user (that is not already included in revenue from operations)
+FY24,recon_revenue,adjusted_revenue,123.20314,INR bn,12320.314,Appendix,C11,Adjusted Revenue
+FY25,recon_revenue,adjusted_revenue,163.32458,INR bn,16332.458,Appendix,D11,Adjusted Revenue
+FY26,recon_revenue,adjusted_revenue,243.15012999999996,INR bn,24315.012999999995,Appendix,E11,Adjusted Revenue
+Q1FY25,recon_revenue,adjusted_revenue,34.77287,INR bn,3477.287,Appendix,F11,Adjusted Revenue
+Q2FY25,recon_revenue,adjusted_revenue,38.71702,INR bn,3871.7019999999998,Appendix,G11,Adjusted Revenue
+Q3FY25,recon_revenue,adjusted_revenue,42.644940000000005,INR bn,4264.494000000001,Appendix,H11,Adjusted Revenue
+Q4FY25,recon_revenue,adjusted_revenue,47.179750000000006,INR bn,4717.975,Appendix,I11,Adjusted Revenue
+Q1FY26,recon_revenue,adjusted_revenue,53.08102999999999,INR bn,5308.102999999999,Appendix,J11,Adjusted Revenue
+Q2FY26,recon_revenue,adjusted_revenue,59.106,INR bn,5910.6,Appendix,K11,Adjusted Revenue
+Q3FY26,recon_revenue,adjusted_revenue,64.3131,INR bn,6431.31,Appendix,L11,Adjusted Revenue
+Q4FY26,recon_revenue,adjusted_revenue,66.64999999999999,INR bn,6664.999999999999,Appendix,M11,Adjusted Revenue
+Q1FY27,recon_revenue,adjusted_revenue,71.12,INR bn,7112.0,Appendix,N11,Adjusted Revenue
+Q2FY27,recon_revenue,adjusted_revenue,79.08999999999999,INR bn,7908.999999999999,Appendix,O11,Adjusted Revenue
+FY24,recon_ebitda,profit_for_the_period_year,-23.502,INR bn,-2350.2,Appendix,C15,Profit/(loss) for the period / year
+FY25,recon_ebitda,profit_for_the_period_year,-31.16762,INR bn,-3116.7619999999997,Appendix,D15,Profit/(loss) for the period / year
+FY26,recon_ebitda,profit_for_the_period_year,-41.544399999999996,INR bn,-4154.44,Appendix,E15,Profit/(loss) for the period / year
+Q1FY25,recon_ebitda,profit_for_the_period_year,-6.11,INR bn,-611.0,Appendix,F15,Profit/(loss) for the period / year
+Q2FY25,recon_ebitda,profit_for_the_period_year,-6.255,INR bn,-625.5,Appendix,G15,Profit/(loss) for the period / year
+Q3FY25,recon_ebitda,profit_for_the_period_year,-7.9908,INR bn,-799.08,Appendix,H15,Profit/(loss) for the period / year
+Q4FY25,recon_ebitda,profit_for_the_period_year,-10.81182,INR bn,-1081.182,Appendix,I15,Profit/(loss) for the period / year
+Q1FY26,recon_ebitda,profit_for_the_period_year,-11.9744,INR bn,-1197.4399999999998,Appendix,J15,Profit/(loss) for the period / year
+Q2FY26,recon_ebitda,profit_for_the_period_year,-10.92,INR bn,-1092.0,Appendix,K15,Profit/(loss) for the period / year
+Q3FY26,recon_ebitda,profit_for_the_period_year,-10.65,INR bn,-1065.0,Appendix,L15,Profit/(loss) for the period / year
+Q4FY26,recon_ebitda,profit_for_the_period_year,-8,INR bn,-800,Appendix,M15,Profit/(loss) for the period / year
+Q1FY27,recon_ebitda,profit_for_the_period_year,-7.91,INR bn,-791.0,Appendix,N15,Profit/(loss) for the period / year
+Q2FY27,recon_ebitda,profit_for_the_period_year,-9.22,INR bn,-922.0000000000001,Appendix,O15,Profit/(loss) for the period / year
+FY24,recon_ebitda,add_tax_expense,0,INR bn,0,Appendix,C16,Add: Tax expense
+FY25,recon_ebitda,add_tax_expense,0,INR bn,0,Appendix,D16,Add: Tax expense
+FY26,recon_ebitda,add_tax_expense,0,INR bn,0,Appendix,E16,Add: Tax expense
+Q1FY25,recon_ebitda,add_tax_expense,0,INR bn,0,Appendix,F16,Add: Tax expense
+Q2FY25,recon_ebitda,add_tax_expense,0,INR bn,0,Appendix,G16,Add: Tax expense
+Q3FY25,recon_ebitda,add_tax_expense,0,INR bn,0,Appendix,H16,Add: Tax expense
+Q4FY25,recon_ebitda,add_tax_expense,0,INR bn,0,Appendix,I16,Add: Tax expense
+Q1FY26,recon_ebitda,add_tax_expense,0,INR bn,0,Appendix,J16,Add: Tax expense
+Q2FY26,recon_ebitda,add_tax_expense,0,INR bn,0,Appendix,K16,Add: Tax expense
+Q3FY26,recon_ebitda,add_tax_expense,0,INR bn,0,Appendix,L16,Add: Tax expense
+Q4FY26,recon_ebitda,add_tax_expense,0,INR bn,0,Appendix,M16,Add: Tax expense
+Q1FY27,recon_ebitda,add_tax_expense,0,INR bn,0,Appendix,N16,Add: Tax expense
+Q2FY27,recon_ebitda,add_tax_expense,0,INR bn,0,Appendix,O16,Add: Tax expense
+FY24,recon_ebitda,add_finance_costs,0.714,INR bn,71.39999999999999,Appendix,C17,Add: Finance costs
+FY25,recon_ebitda,add_finance_costs,1.00608,INR bn,100.608,Appendix,D17,Add: Finance costs
+FY26,recon_ebitda,add_finance_costs,1.9952100000000002,INR bn,199.52100000000002,Appendix,E17,Add: Finance costs
+Q1FY25,recon_ebitda,add_finance_costs,0.198,INR bn,19.8,Appendix,F17,Add: Finance costs
+Q2FY25,recon_ebitda,add_finance_costs,0.231,INR bn,23.1,Appendix,G17,Add: Finance costs
+Q3FY25,recon_ebitda,add_finance_costs,0.25555,INR bn,25.555,Appendix,H17,Add: Finance costs
+Q4FY25,recon_ebitda,add_finance_costs,0.32153,INR bn,32.153,Appendix,I17,Add: Finance costs
+Q1FY26,recon_ebitda,add_finance_costs,0.40521,INR bn,40.521,Appendix,J17,Add: Finance costs
+Q2FY26,recon_ebitda,add_finance_costs,0.48,INR bn,48.0,Appendix,K17,Add: Finance costs
+Q3FY26,recon_ebitda,add_finance_costs,0.55,INR bn,55.00000000000001,Appendix,L17,Add: Finance costs
+Q4FY26,recon_ebitda,add_finance_costs,0.56,INR bn,56.00000000000001,Appendix,M17,Add: Finance costs
+Q1FY27,recon_ebitda,add_finance_costs,0.53,INR bn,53.0,Appendix,N17,Add: Finance costs
+Q2FY27,recon_ebitda,add_finance_costs,0.54,INR bn,54.0,Appendix,O17,Add: Finance costs
+FY24,recon_ebitda,add_depreciation_and_amortisation_expense,4.206,INR bn,420.6,Appendix,C18,Add: Depreciation and amortisation expense
+FY25,recon_ebitda,add_depreciation_and_amortisation_expense,6.12325,INR bn,612.3249999999999,Appendix,D18,Add: Depreciation and amortisation expense
+FY26,recon_ebitda,add_depreciation_and_amortisation_expense,12.174400000000002,INR bn,1217.4400000000003,Appendix,E18,Add: Depreciation and amortisation expense
+Q1FY25,recon_ebitda,add_depreciation_and_amortisation_expense,1.217,INR bn,121.7,Appendix,F18,Add: Depreciation and amortisation expense
+Q2FY25,recon_ebitda,add_depreciation_and_amortisation_expense,1.309,INR bn,130.9,Appendix,G18,Add: Depreciation and amortisation expense
+Q3FY25,recon_ebitda,add_depreciation_and_amortisation_expense,1.53995,INR bn,153.995,Appendix,H18,Add: Depreciation and amortisation expense
+Q4FY25,recon_ebitda,add_depreciation_and_amortisation_expense,2.0573,INR bn,205.73000000000002,Appendix,I18,Add: Depreciation and amortisation expense
+Q1FY26,recon_ebitda,add_depreciation_and_amortisation_expense,2.8844,INR bn,288.44,Appendix,J18,Add: Depreciation and amortisation expense
+Q2FY26,recon_ebitda,add_depreciation_and_amortisation_expense,3.04,INR bn,304.0,Appendix,K18,Add: Depreciation and amortisation expense
+Q3FY26,recon_ebitda,add_depreciation_and_amortisation_expense,3.13,INR bn,313.0,Appendix,L18,Add: Depreciation and amortisation expense
+Q4FY26,recon_ebitda,add_depreciation_and_amortisation_expense,3.12,INR bn,312.0,Appendix,M18,Add: Depreciation and amortisation expense
+Q1FY27,recon_ebitda,add_depreciation_and_amortisation_expense,2.98,INR bn,298.0,Appendix,N18,Add: Depreciation and amortisation expense
+Q2FY27,recon_ebitda,add_depreciation_and_amortisation_expense,3.08,INR bn,308.0,Appendix,O18,Add: Depreciation and amortisation expense
+FY24,recon_ebitda,ebitda,-18.582,INR bn,-1858.2,Appendix,C19,EBITDA
+FY25,recon_ebitda,ebitda,-24.03829,INR bn,-2403.829,Appendix,D19,EBITDA
+FY26,recon_ebitda,ebitda,-27.374789999999994,INR bn,-2737.4789999999994,Appendix,E19,EBITDA
+Q1FY25,recon_ebitda,ebitda,-4.695,INR bn,-469.5,Appendix,F19,EBITDA
+Q2FY25,recon_ebitda,ebitda,-4.715,INR bn,-471.5,Appendix,G19,EBITDA
+Q3FY25,recon_ebitda,ebitda,-6.1953,INR bn,-619.53,Appendix,H19,EBITDA
+Q4FY25,recon_ebitda,ebitda,-8.432990000000002,INR bn,-843.2990000000002,Appendix,I19,EBITDA
+Q1FY26,recon_ebitda,ebitda,-8.68479,INR bn,-868.4789999999999,Appendix,J19,EBITDA
+Q2FY26,recon_ebitda,ebitda,-7.3999999999999995,INR bn,-740.0,Appendix,K19,EBITDA
+Q3FY26,recon_ebitda,ebitda,-6.97,INR bn,-697.0,Appendix,L19,EBITDA
+Q4FY26,recon_ebitda,ebitda,-4.319999999999999,INR bn,-431.99999999999994,Appendix,M19,EBITDA
+Q1FY27,recon_ebitda,ebitda,-4.4,INR bn,-440.00000000000006,Appendix,N19,EBITDA
+Q2FY27,recon_ebitda,ebitda,-5.6,INR bn,-560.0,Appendix,O19,EBITDA
+FY24,recon_ebitda,less_other_income,-3.87,INR bn,-387.0,Appendix,C20,Less: Other income
+FY25,recon_ebitda,less_other_income,-3.96161,INR bn,-396.161,Appendix,D20,Less: Other income
+FY26,recon_ebitda,less_other_income,-5.0815,INR bn,-508.15000000000003,Appendix,E20,Less: Other income
+Q1FY25,recon_ebitda,less_other_income,-0.879,INR bn,-87.9,Appendix,F20,Less: Other income
+Q2FY25,recon_ebitda,less_other_income,-0.848,INR bn,-84.8,Appendix,G20,Less: Other income
+Q3FY25,recon_ebitda,less_other_income,-1.02767,INR bn,-102.76700000000001,Appendix,H20,Less: Other income
+Q4FY25,recon_ebitda,less_other_income,-1.20694,INR bn,-120.69399999999999,Appendix,I20,Less: Other income
+Q1FY26,recon_ebitda,less_other_income,-0.8715,INR bn,-87.15,Appendix,J20,Less: Other income
+Q2FY26,recon_ebitda,less_other_income,-0.59,INR bn,-59.0,Appendix,K20,Less: Other income
+Q3FY26,recon_ebitda,less_other_income,-0.96,INR bn,-96.0,Appendix,L20,Less: Other income
+Q4FY26,recon_ebitda,less_other_income,-2.66,INR bn,-266.0,Appendix,M20,Less: Other income
+Q1FY27,recon_ebitda,less_other_income,-2.11,INR bn,-211.0,Appendix,N20,Less: Other income
+Q2FY27,recon_ebitda,less_other_income,-2.12,INR bn,-212.0,Appendix,O20,Less: Other income
+FY24,recon_ebitda,add_share_based_payments,5.963,INR bn,596.3,Appendix,C21,Add: Share based payments
+FY25,recon_ebitda,add_share_based_payments,11.72809,INR bn,1172.809,Appendix,D21,Add: Share based payments
+FY26,recon_ebitda,add_share_based_payments,9.66417,INR bn,966.417,Appendix,E21,Add: Share based payments
+Q1FY25,recon_ebitda,add_share_based_payments,2.593,INR bn,259.3,Appendix,F21,Add: Share based payments
+Q2FY25,recon_ebitda,add_share_based_payments,2.778,INR bn,277.8,Appendix,G21,Add: Share based payments
+Q3FY25,recon_ebitda,add_share_based_payments,3.09316,INR bn,309.31600000000003,Appendix,H21,Add: Share based payments
+Q4FY25,recon_ebitda,add_share_based_payments,3.26393,INR bn,326.39300000000003,Appendix,I21,Add: Share based payments
+Q1FY26,recon_ebitda,add_share_based_payments,2.65417,INR bn,265.41700000000003,Appendix,J21,Add: Share based payments
+Q2FY26,recon_ebitda,add_share_based_payments,2.53,INR bn,252.99999999999997,Appendix,K21,Add: Share based payments
+Q3FY26,recon_ebitda,add_share_based_payments,2.33,INR bn,233.0,Appendix,L21,Add: Share based payments
+Q4FY26,recon_ebitda,add_share_based_payments,2.15,INR bn,215.0,Appendix,M21,Add: Share based payments
+Q1FY27,recon_ebitda,add_share_based_payments,1.73,INR bn,173.0,Appendix,N21,Add: Share based payments
+Q2FY27,recon_ebitda,add_share_based_payments,1.94,INR bn,194.0,Appendix,O21,Add: Share based payments
+FY24,recon_ebitda,add_exceptional_items,0.306,INR bn,30.599999999999998,Appendix,C22,Add: Exceptional items
+FY25,recon_ebitda,add_exceptional_items,0.11711,INR bn,11.711,Appendix,D22,Add: Exceptional items
+FY26,recon_ebitda,add_exceptional_items,0.1,INR bn,10.0,Appendix,E22,Add: Exceptional items
+Q1FY25,recon_ebitda,add_exceptional_items,0.131,INR bn,13.100000000000001,Appendix,F22,Add: Exceptional items
+Q2FY25,recon_ebitda,add_exceptional_items,0.021,INR bn,2.1,Appendix,G22,Add: Exceptional items
+Q3FY25,recon_ebitda,add_exceptional_items,-0.03489,INR bn,-3.489,Appendix,H22,Add: Exceptional items
+Q4FY25,recon_ebitda,add_exceptional_items,0,INR bn,0,Appendix,I22,Add: Exceptional items
+Q1FY26,recon_ebitda,add_exceptional_items,0,INR bn,0,Appendix,J22,Add: Exceptional items
+Q2FY26,recon_ebitda,add_exceptional_items,0,INR bn,0,Appendix,K22,Add: Exceptional items
+Q3FY26,recon_ebitda,add_exceptional_items,0.1,INR bn,10.0,Appendix,L22,Add: Exceptional items
+Q4FY26,recon_ebitda,add_exceptional_items,0,INR bn,0,Appendix,M22,Add: Exceptional items
+Q1FY27,recon_ebitda,add_exceptional_items,0,INR bn,0,Appendix,N22,Add: Exceptional items
+Q2FY27,recon_ebitda,add_exceptional_items,0,INR bn,0,Appendix,O22,Add: Exceptional items
+FY24,recon_ebitda,add_share_in_net_loss_of_an_associate,0.066,INR bn,6.6000000000000005,Appendix,C23,Add: Share in net loss of an associate
+FY25,recon_ebitda,add_share_in_net_loss_of_an_associate,0.02529,INR bn,2.529,Appendix,D23,Add: Share in net loss of an associate
+FY26,recon_ebitda,add_share_in_net_loss_of_an_associate,0.03713,INR bn,3.7130000000000005,Appendix,E23,Add: Share in net loss of an associate
+Q1FY25,recon_ebitda,add_share_in_net_loss_of_an_associate,0.001,INR bn,0.1,Appendix,F23,Add: Share in net loss of an associate
+Q2FY25,recon_ebitda,add_share_in_net_loss_of_an_associate,0.001,INR bn,0.1,Appendix,G23,Add: Share in net loss of an associate
+Q3FY25,recon_ebitda,add_share_in_net_loss_of_an_associate,0.00129,INR bn,0.129,Appendix,H23,Add: Share in net loss of an associate
+Q4FY25,recon_ebitda,add_share_in_net_loss_of_an_associate,0.022,INR bn,2.1999999999999997,Appendix,I23,Add: Share in net loss of an associate
+Q1FY26,recon_ebitda,add_share_in_net_loss_of_an_associate,0.00713,INR bn,0.713,Appendix,J23,Add: Share in net loss of an associate
+Q2FY26,recon_ebitda,add_share_in_net_loss_of_an_associate,0.01,INR bn,1.0,Appendix,K23,Add: Share in net loss of an associate
+Q3FY26,recon_ebitda,add_share_in_net_loss_of_an_associate,0.01,INR bn,1.0,Appendix,L23,Add: Share in net loss of an associate
+Q4FY26,recon_ebitda,add_share_in_net_loss_of_an_associate,0.01,INR bn,1.0,Appendix,M23,Add: Share in net loss of an associate
+Q1FY27,recon_ebitda,add_share_in_net_loss_of_an_associate,0.01,INR bn,1.0,Appendix,N23,Add: Share in net loss of an associate
+Q2FY27,recon_ebitda,add_share_in_net_loss_of_an_associate,0.02,INR bn,2.0,Appendix,O23,Add: Share in net loss of an associate
+FY24,recon_ebitda,swiggy_consolidated_segment_results,-16.117,INR bn,-1611.7,Appendix,C24,Swiggy consolidated segment results(1)
+FY25,recon_ebitda,swiggy_consolidated_segment_results,-16.129410000000004,INR bn,-1612.9410000000003,Appendix,D24,Swiggy consolidated segment results(1)
+FY26,recon_ebitda,swiggy_consolidated_segment_results,-22.654989999999994,INR bn,-2265.4989999999993,Appendix,E24,Swiggy consolidated segment results(1)
+Q1FY25,recon_ebitda,swiggy_consolidated_segment_results,-2.8489999999999998,INR bn,-284.9,Appendix,F24,Swiggy consolidated segment results(1)
+Q2FY25,recon_ebitda,swiggy_consolidated_segment_results,-2.763,INR bn,-276.3,Appendix,G24,Swiggy consolidated segment results(1)
+Q3FY25,recon_ebitda,swiggy_consolidated_segment_results,-4.16341,INR bn,-416.341,Appendix,H24,Swiggy consolidated segment results(1)
+Q4FY25,recon_ebitda,swiggy_consolidated_segment_results,-6.354000000000001,INR bn,-635.4000000000001,Appendix,I24,Swiggy consolidated segment results(1)
+Q1FY26,recon_ebitda,swiggy_consolidated_segment_results,-6.894989999999998,INR bn,-689.4989999999998,Appendix,J24,Swiggy consolidated segment results(1)
+Q2FY26,recon_ebitda,swiggy_consolidated_segment_results,-5.449999999999999,INR bn,-544.9999999999999,Appendix,K24,Swiggy consolidated segment results(1)
+Q3FY26,recon_ebitda,swiggy_consolidated_segment_results,-5.49,INR bn,-549.0,Appendix,L24,Swiggy consolidated segment results(1)
+Q4FY26,recon_ebitda,swiggy_consolidated_segment_results,-4.82,INR bn,-482.0,Appendix,M24,Swiggy consolidated segment results(1)
+Q1FY27,recon_ebitda,swiggy_consolidated_segment_results,-4.77,INR bn,-476.99999999999994,Appendix,N24,Swiggy consolidated segment results(1)
+Q2FY27,recon_ebitda,swiggy_consolidated_segment_results,-5.76,INR bn,-576.0,Appendix,O24,Swiggy consolidated segment results(1)
+FY24,recon_ebitda,less_rental_expenses_pertaining_to_ind_as_116_leases,-2.239,INR bn,-223.89999999999998,Appendix,C25,Less: Rental expenses pertaining to ‘Ind AS 116 leases’(1)
+FY25,recon_ebitda,less_rental_expenses_pertaining_to_ind_as_116_leases,-2.98516,INR bn,-298.516,Appendix,D25,Less: Rental expenses pertaining to ‘Ind AS 116 leases’(1)
+FY26,recon_ebitda,less_rental_expenses_pertaining_to_ind_as_116_leases,-6.0659,INR bn,-606.59,Appendix,E25,Less: Rental expenses pertaining to ‘Ind AS 116 leases’(1)
+Q1FY25,recon_ebitda,less_rental_expenses_pertaining_to_ind_as_116_leases,-0.629,INR bn,-62.9,Appendix,F25,Less: Rental expenses pertaining to ‘Ind AS 116 leases’(1)
+Q2FY25,recon_ebitda,less_rental_expenses_pertaining_to_ind_as_116_leases,-0.649,INR bn,-64.9,Appendix,G25,Less: Rental expenses pertaining to ‘Ind AS 116 leases’(1)
+Q3FY25,recon_ebitda,less_rental_expenses_pertaining_to_ind_as_116_leases,-0.74022,INR bn,-74.022,Appendix,H25,Less: Rental expenses pertaining to ‘Ind AS 116 leases’(1)
+Q4FY25,recon_ebitda,less_rental_expenses_pertaining_to_ind_as_116_leases,-0.96574,INR bn,-96.574,Appendix,I25,Less: Rental expenses pertaining to ‘Ind AS 116 leases’(1)
+Q1FY26,recon_ebitda,less_rental_expenses_pertaining_to_ind_as_116_leases,-1.2359,INR bn,-123.59,Appendix,J25,Less: Rental expenses pertaining to ‘Ind AS 116 leases’(1)
+Q2FY26,recon_ebitda,less_rental_expenses_pertaining_to_ind_as_116_leases,-1.5,INR bn,-150.0,Appendix,K25,Less: Rental expenses pertaining to ‘Ind AS 116 leases’(1)
+Q3FY26,recon_ebitda,less_rental_expenses_pertaining_to_ind_as_116_leases,-1.63,INR bn,-163.0,Appendix,L25,Less: Rental expenses pertaining to ‘Ind AS 116 leases’(1)
+Q4FY26,recon_ebitda,less_rental_expenses_pertaining_to_ind_as_116_leases,-1.7,INR bn,-170.0,Appendix,M25,Less: Rental expenses pertaining to ‘Ind AS 116 leases’(1)
+Q1FY27,recon_ebitda,less_rental_expenses_pertaining_to_ind_as_116_leases,-1.74,INR bn,-174.0,Appendix,N25,Less: Rental expenses pertaining to ‘Ind AS 116 leases’(1)
+Q2FY27,recon_ebitda,less_rental_expenses_pertaining_to_ind_as_116_leases,-1.84,INR bn,-184.0,Appendix,O25,Less: Rental expenses pertaining to ‘Ind AS 116 leases’(1)
+FY24,recon_ebitda,adjusted_ebitda,-18.356,INR bn,-1835.6000000000001,Appendix,C26,Adjusted EBITDA
+FY25,recon_ebitda,adjusted_ebitda,-19.114570000000004,INR bn,-1911.4570000000003,Appendix,D26,Adjusted EBITDA
+FY26,recon_ebitda,adjusted_ebitda,-28.710889999999992,INR bn,-2871.088999999999,Appendix,E26,Adjusted EBITDA
+Q1FY25,recon_ebitda,adjusted_ebitda,-3.4779999999999998,INR bn,-347.79999999999995,Appendix,F26,Adjusted EBITDA
+Q2FY25,recon_ebitda,adjusted_ebitda,-3.412,INR bn,-341.2,Appendix,G26,Adjusted EBITDA
+Q3FY25,recon_ebitda,adjusted_ebitda,-4.90363,INR bn,-490.36299999999994,Appendix,H26,Adjusted EBITDA
+Q4FY25,recon_ebitda,adjusted_ebitda,-7.319740000000001,INR bn,-731.9740000000002,Appendix,I26,Adjusted EBITDA
+Q1FY26,recon_ebitda,adjusted_ebitda,-8.130889999999997,INR bn,-813.0889999999997,Appendix,J26,Adjusted EBITDA
+Q2FY26,recon_ebitda,adjusted_ebitda,-6.949999999999999,INR bn,-694.9999999999999,Appendix,K26,Adjusted EBITDA
+Q3FY26,recon_ebitda,adjusted_ebitda,-7.12,INR bn,-712.0,Appendix,L26,Adjusted EBITDA
+Q4FY26,recon_ebitda,adjusted_ebitda,-6.5200000000000005,INR bn,-652.0,Appendix,M26,Adjusted EBITDA
+Q1FY27,recon_ebitda,adjusted_ebitda,-6.51,INR bn,-651.0,Appendix,N26,Adjusted EBITDA
+Q2FY27,recon_ebitda,adjusted_ebitda,-7.6,INR bn,-760.0,Appendix,O26,Adjusted EBITDA
+FY24,cash_walk,adjusted_ebitda,-1836,INR crore,-1836,Appendix,C34,Adjusted EBITDA
+FY25,cash_walk,adjusted_ebitda,-1911,INR crore,-1911,Appendix,D34,Adjusted EBITDA
+FY26,cash_walk,adjusted_ebitda,-2871,INR crore,-2871,Appendix,E34,Adjusted EBITDA
+Q1FY25,cash_walk,adjusted_ebitda,-348,INR crore,-348,Appendix,F34,Adjusted EBITDA
+Q2FY25,cash_walk,adjusted_ebitda,-341,INR crore,-341,Appendix,G34,Adjusted EBITDA
+Q3FY25,cash_walk,adjusted_ebitda,-490,INR crore,-490,Appendix,H34,Adjusted EBITDA
+Q4FY25,cash_walk,adjusted_ebitda,-732,INR crore,-732,Appendix,I34,Adjusted EBITDA
+Q1FY26,cash_walk,adjusted_ebitda,-813,INR crore,-813,Appendix,J34,Adjusted EBITDA
+Q2FY26,cash_walk,adjusted_ebitda,-695,INR crore,-695,Appendix,K34,Adjusted EBITDA
+Q3FY26,cash_walk,adjusted_ebitda,-712,INR crore,-712,Appendix,L34,Adjusted EBITDA
+Q4FY26,cash_walk,adjusted_ebitda,-652,INR crore,-652,Appendix,M34,Adjusted EBITDA
+Q1FY27,cash_walk,adjusted_ebitda,-651,INR crore,-651,Appendix,N34,Adjusted EBITDA
+Q2FY27,cash_walk,adjusted_ebitda,-760,INR crore,-760,Appendix,O34,Adjusted EBITDA
+FY24,cash_walk,add_treasury_income_realised,287,INR crore,287,Appendix,C35,Add: Treasury income realised
+FY25,cash_walk,add_treasury_income_realised,529,INR crore,529,Appendix,D35,Add: Treasury income realised
+FY26,cash_walk,add_treasury_income_realised,301,INR crore,301,Appendix,E35,Add: Treasury income realised
+Q1FY25,cash_walk,add_treasury_income_realised,112,INR crore,112,Appendix,F35,Add: Treasury income realised
+Q2FY25,cash_walk,add_treasury_income_realised,165,INR crore,165,Appendix,G35,Add: Treasury income realised
+Q3FY25,cash_walk,add_treasury_income_realised,96,INR crore,96,Appendix,H35,Add: Treasury income realised
+Q4FY25,cash_walk,add_treasury_income_realised,156,INR crore,156,Appendix,I35,Add: Treasury income realised
+Q1FY26,cash_walk,add_treasury_income_realised,69,INR crore,69,Appendix,J35,Add: Treasury income realised
+Q2FY26,cash_walk,add_treasury_income_realised,77,INR crore,77,Appendix,K35,Add: Treasury income realised
+Q3FY26,cash_walk,add_treasury_income_realised,76,INR crore,76,Appendix,L35,Add: Treasury income realised
+Q4FY26,cash_walk,add_treasury_income_realised,79,INR crore,79,Appendix,M35,Add: Treasury income realised
+Q1FY27,cash_walk,add_treasury_income_realised,132,INR crore,132,Appendix,N35,Add: Treasury income realised
+Q2FY27,cash_walk,add_treasury_income_realised,131,INR crore,131,Appendix,O35,Add: Treasury income realised
+FY24,cash_walk,less_capital_expenditure_incurred,-344,INR crore,-344,Appendix,C36,Less: Capital Expenditure incurred
+FY25,cash_walk,less_capital_expenditure_incurred,-743.081,INR crore,-743.081,Appendix,D36,Less: Capital Expenditure incurred
+FY26,cash_walk,less_capital_expenditure_incurred,-911,INR crore,-911,Appendix,E36,Less: Capital Expenditure incurred
+Q1FY25,cash_walk,less_capital_expenditure_incurred,-69,INR crore,-69,Appendix,F36,Less: Capital Expenditure incurred
+Q2FY25,cash_walk,less_capital_expenditure_incurred,-100,INR crore,-100,Appendix,G36,Less: Capital Expenditure incurred
+Q3FY25,cash_walk,less_capital_expenditure_incurred,-149,INR crore,-149,Appendix,H36,Less: Capital Expenditure incurred
+Q4FY25,cash_walk,less_capital_expenditure_incurred,-425.081,INR crore,-425.081,Appendix,I36,Less: Capital Expenditure incurred
+Q1FY26,cash_walk,less_capital_expenditure_incurred,-319,INR crore,-319,Appendix,J36,Less: Capital Expenditure incurred
+Q2FY26,cash_walk,less_capital_expenditure_incurred,-188,INR crore,-188,Appendix,K36,Less: Capital Expenditure incurred
+Q3FY26,cash_walk,less_capital_expenditure_incurred,-216,INR crore,-216,Appendix,L36,Less: Capital Expenditure incurred
+Q4FY26,cash_walk,less_capital_expenditure_incurred,-188,INR crore,-188,Appendix,M36,Less: Capital Expenditure incurred
+Q1FY27,cash_walk,less_capital_expenditure_incurred,-195,INR crore,-195,Appendix,N36,Less: Capital Expenditure incurred
+Q2FY27,cash_walk,less_capital_expenditure_incurred,-199,INR crore,-199,Appendix,O36,Less: Capital Expenditure incurred
+FY24,cash_walk,less_loan_movement,119,INR crore,119,Appendix,C37,Less: Loan movement (including interest)
+FY25,cash_walk,less_loan_movement,-200,INR crore,-200,Appendix,D37,Less: Loan movement (including interest)
+FY26,cash_walk,less_loan_movement,63,INR crore,63,Appendix,E37,Less: Loan movement (including interest)
+Q1FY25,cash_walk,less_loan_movement,41,INR crore,41,Appendix,F37,Less: Loan movement (including interest)
+Q2FY25,cash_walk,less_loan_movement,-37,INR crore,-37,Appendix,G37,Less: Loan movement (including interest)
+Q3FY25,cash_walk,less_loan_movement,-230,INR crore,-230,Appendix,H37,Less: Loan movement (including interest)
+Q4FY25,cash_walk,less_loan_movement,26,INR crore,26,Appendix,I37,Less: Loan movement (including interest)
+Q1FY26,cash_walk,less_loan_movement,-1,INR crore,-1,Appendix,J37,Less: Loan movement (including interest)
+Q2FY26,cash_walk,less_loan_movement,98,INR crore,98,Appendix,K37,Less: Loan movement (including interest)
+Q3FY26,cash_walk,less_loan_movement,-22,INR crore,-22,Appendix,L37,Less: Loan movement (including interest)
+Q4FY26,cash_walk,less_loan_movement,-12,INR crore,-12,Appendix,M37,Less: Loan movement (including interest)
+Q1FY27,cash_walk,less_loan_movement,-102,INR crore,-102,Appendix,N37,Less: Loan movement (including interest)
+Q2FY27,cash_walk,less_loan_movement,-3,INR crore,-3,Appendix,O37,Less: Loan movement (including interest)
+FY24,cash_walk,add_other_items,137,INR crore,137,Appendix,C38,Add: Other items
+FY25,cash_walk,add_other_items,-108,INR crore,-108,Appendix,D38,Add: Other items
+FY26,cash_walk,add_other_items,116,INR crore,116,Appendix,E38,Add: Other items
+Q1FY25,cash_walk,add_other_items,-48,INR crore,-48,Appendix,F38,Add: Other items
+Q2FY25,cash_walk,add_other_items,-16,INR crore,-16,Appendix,G38,Add: Other items
+Q3FY25,cash_walk,add_other_items,-13,INR crore,-13,Appendix,H38,Add: Other items
+Q4FY25,cash_walk,add_other_items,-31,INR crore,-31,Appendix,I38,Add: Other items
+Q1FY26,cash_walk,add_other_items,11,INR crore,11,Appendix,J38,Add: Other items
+Q2FY26,cash_walk,add_other_items,-32,INR crore,-32,Appendix,K38,Add: Other items
+Q3FY26,cash_walk,add_other_items,-29,INR crore,-29,Appendix,L38,Add: Other items
+Q4FY26,cash_walk,add_other_items,167,INR crore,167,Appendix,M38,Add: Other items
+Q1FY27,cash_walk,add_other_items,121,INR crore,121,Appendix,N38,Add: Other items
+Q2FY27,cash_walk,add_other_items,123,INR crore,123,Appendix,O38,Add: Other items
+FY24,cash_walk,cash_surplus,-1637,INR crore,-1637,Appendix,C39,Cash (burn) / surplus
+FY25,cash_walk,cash_surplus,-2433.081,INR crore,-2433.081,Appendix,D39,Cash (burn) / surplus
+FY26,cash_walk,cash_surplus,-3302,INR crore,-3302,Appendix,E39,Cash (burn) / surplus
+Q1FY25,cash_walk,cash_surplus,-312,INR crore,-312,Appendix,F39,Cash (burn) / surplus
+Q2FY25,cash_walk,cash_surplus,-329,INR crore,-329,Appendix,G39,Cash (burn) / surplus
+Q3FY25,cash_walk,cash_surplus,-786,INR crore,-786,Appendix,H39,Cash (burn) / surplus
+Q4FY25,cash_walk,cash_surplus,-1006.081,INR crore,-1006.081,Appendix,I39,Cash (burn) / surplus
+Q1FY26,cash_walk,cash_surplus,-1053,INR crore,-1053,Appendix,J39,Cash (burn) / surplus
+Q2FY26,cash_walk,cash_surplus,-740,INR crore,-740,Appendix,K39,Cash (burn) / surplus
+Q3FY26,cash_walk,cash_surplus,-903,INR crore,-903,Appendix,L39,Cash (burn) / surplus
+Q4FY26,cash_walk,cash_surplus,-606,INR crore,-606,Appendix,M39,Cash (burn) / surplus
+Q1FY27,cash_walk,cash_surplus,-695,INR crore,-695,Appendix,N39,Cash (burn) / surplus
+Q2FY27,cash_walk,cash_surplus,-708,INR crore,-708,Appendix,O39,Cash (burn) / surplus
+FY24,cash_walk,add_decrease_in_working_capital,199,INR crore,199,Appendix,C40,Add: (Increase) / Decrease in working capital
+FY25,cash_walk,add_decrease_in_working_capital,-622.216,INR crore,-622.216,Appendix,D40,Add: (Increase) / Decrease in working capital
+FY26,cash_walk,add_decrease_in_working_capital,-670,INR crore,-670,Appendix,E40,Add: (Increase) / Decrease in working capital
+Q1FY25,cash_walk,add_decrease_in_working_capital,-228,INR crore,-228,Appendix,F40,Add: (Increase) / Decrease in working capital
+Q2FY25,cash_walk,add_decrease_in_working_capital,30,INR crore,30,Appendix,G40,Add: (Increase) / Decrease in working capital
+Q3FY25,cash_walk,add_decrease_in_working_capital,58,INR crore,58,Appendix,H40,Add: (Increase) / Decrease in working capital
+Q4FY25,cash_walk,add_decrease_in_working_capital,-482.216,INR crore,-482.216,Appendix,I40,Add: (Increase) / Decrease in working capital
+Q1FY26,cash_walk,add_decrease_in_working_capital,-288,INR crore,-288,Appendix,J40,Add: (Increase) / Decrease in working capital
+Q2FY26,cash_walk,add_decrease_in_working_capital,-9,INR crore,-9,Appendix,K40,Add: (Increase) / Decrease in working capital
+Q3FY26,cash_walk,add_decrease_in_working_capital,-121,INR crore,-121,Appendix,L40,Add: (Increase) / Decrease in working capital
+Q4FY26,cash_walk,add_decrease_in_working_capital,-252,INR crore,-252,Appendix,M40,Add: (Increase) / Decrease in working capital
+Q1FY27,cash_walk,add_decrease_in_working_capital,9,INR crore,9,Appendix,N40,Add: (Increase) / Decrease in working capital
+Q2FY27,cash_walk,add_decrease_in_working_capital,3,INR crore,3,Appendix,O40,Add: (Increase) / Decrease in working capital
+FY24,cash_walk,add_net_proceeds_from_capital_raises,0,INR crore,0,Appendix,C41,Add: Net proceeds from capital raises
+FY25,cash_walk,add_net_proceeds_from_capital_raises,4380,INR crore,4380,Appendix,D41,Add: Net proceeds from capital raises
+FY26,cash_walk,add_net_proceeds_from_capital_raises,9931,INR crore,9931,Appendix,E41,Add: Net proceeds from capital raises
+Q1FY25,cash_walk,add_net_proceeds_from_capital_raises,0,INR crore,0,Appendix,F41,Add: Net proceeds from capital raises
+Q2FY25,cash_walk,add_net_proceeds_from_capital_raises,0,INR crore,0,Appendix,G41,Add: Net proceeds from capital raises
+Q3FY25,cash_walk,add_net_proceeds_from_capital_raises,4380,INR crore,4380,Appendix,H41,Add: Net proceeds from capital raises
+Q4FY25,cash_walk,add_net_proceeds_from_capital_raises,0,INR crore,0,Appendix,I41,Add: Net proceeds from capital raises
+Q1FY26,cash_walk,add_net_proceeds_from_capital_raises,0,INR crore,0,Appendix,J41,Add: Net proceeds from capital raises
+Q2FY26,cash_walk,add_net_proceeds_from_capital_raises,0,INR crore,0,Appendix,K41,Add: Net proceeds from capital raises
+Q3FY26,cash_walk,add_net_proceeds_from_capital_raises,9931,INR crore,9931,Appendix,L41,Add: Net proceeds from capital raises
+Q4FY26,cash_walk,add_net_proceeds_from_capital_raises,0,INR crore,0,Appendix,M41,Add: Net proceeds from capital raises
+Q1FY27,cash_walk,add_net_proceeds_from_capital_raises,0,INR crore,0,Appendix,N41,Add: Net proceeds from capital raises
+Q2FY27,cash_walk,add_net_proceeds_from_capital_raises,0,INR crore,0,Appendix,O41,Add: Net proceeds from capital raises
+FY26,cash_walk,add_divestment,2399,INR crore,2399,Appendix,E42,Add: (Investments) / Divestment
+Q3FY26,cash_walk,add_divestment,0,INR crore,0,Appendix,L42,Add: (Investments) / Divestment
+Q4FY26,cash_walk,add_divestment,2399,INR crore,2399,Appendix,M42,Add: (Investments) / Divestment
+Q1FY27,cash_walk,add_divestment,0,INR crore,0,Appendix,N42,Add: (Investments) / Divestment
+Q2FY27,cash_walk,add_divestment,0,INR crore,0,Appendix,O42,Add: (Investments) / Divestment
+FY24,cash_walk,change_in_cash,-1438,INR crore,-1438,Appendix,C43,Change in cash
+FY25,cash_walk,change_in_cash,1324.703,INR crore,1324.703,Appendix,D43,Change in cash
+FY26,cash_walk,change_in_cash,8358,INR crore,8358,Appendix,E43,Change in cash
+Q1FY25,cash_walk,change_in_cash,-540,INR crore,-540,Appendix,F43,Change in cash
+Q2FY25,cash_walk,change_in_cash,-299,INR crore,-299,Appendix,G43,Change in cash
+Q3FY25,cash_walk,change_in_cash,3652,INR crore,3652,Appendix,H43,Change in cash
+Q4FY25,cash_walk,change_in_cash,-1488.297,INR crore,-1488.297,Appendix,I43,Change in cash
+Q1FY26,cash_walk,change_in_cash,-1341,INR crore,-1341,Appendix,J43,Change in cash
+Q2FY26,cash_walk,change_in_cash,-749,INR crore,-749,Appendix,K43,Change in cash
+Q3FY26,cash_walk,change_in_cash,8907,INR crore,8907,Appendix,L43,Change in cash
+Q4FY26,cash_walk,change_in_cash,1541,INR crore,1541,Appendix,M43,Change in cash
+Q1FY27,cash_walk,change_in_cash,-686,INR crore,-686,Appendix,N43,Change in cash
+Q2FY27,cash_walk,change_in_cash,-705,INR crore,-705,Appendix,O43,Change in cash
+FY24,cash_walk,add_opening_cash_balance,6808,INR crore,6808,Appendix,C44,Add: Opening cash balance
+FY25,cash_walk,add_opening_cash_balance,5370,INR crore,5370,Appendix,D44,Add: Opening cash balance
+FY26,cash_walk,add_opening_cash_balance,6694.7029999999995,INR crore,6694.7029999999995,Appendix,E44,Add: Opening cash balance
+Q1FY25,cash_walk,add_opening_cash_balance,5370,INR crore,5370,Appendix,F44,Add: Opening cash balance
+Q2FY25,cash_walk,add_opening_cash_balance,4830,INR crore,4830,Appendix,G44,Add: Opening cash balance
+Q3FY25,cash_walk,add_opening_cash_balance,4531,INR crore,4531,Appendix,H44,Add: Opening cash balance
+Q4FY25,cash_walk,add_opening_cash_balance,8183,INR crore,8183,Appendix,I44,Add: Opening cash balance
+Q1FY26,cash_walk,add_opening_cash_balance,6694.7029999999995,INR crore,6694.7029999999995,Appendix,J44,Add: Opening cash balance
+Q2FY26,cash_walk,add_opening_cash_balance,5354,INR crore,5354,Appendix,K44,Add: Opening cash balance
+Q3FY26,cash_walk,add_opening_cash_balance,4605,INR crore,4605,Appendix,L44,Add: Opening cash balance
+Q4FY26,cash_walk,add_opening_cash_balance,13512,INR crore,13512,Appendix,M44,Add: Opening cash balance
+Q1FY27,cash_walk,add_opening_cash_balance,15052.703,INR crore,15052.703,Appendix,N44,Add: Opening cash balance
+Q2FY27,cash_walk,add_opening_cash_balance,14366.703,INR crore,14366.703,Appendix,O44,Add: Opening cash balance
+FY24,cash_walk,consolidated_closing_cash_balance,5370,INR crore,5370,Appendix,C45,Consolidated closing cash balance
+FY25,cash_walk,consolidated_closing_cash_balance,6694.7029999999995,INR crore,6694.7029999999995,Appendix,D45,Consolidated closing cash balance
+FY26,cash_walk,consolidated_closing_cash_balance,15052.703,INR crore,15052.703,Appendix,E45,Consolidated closing cash balance
+Q1FY25,cash_walk,consolidated_closing_cash_balance,4830,INR crore,4830,Appendix,F45,Consolidated closing cash balance
+Q2FY25,cash_walk,consolidated_closing_cash_balance,4531,INR crore,4531,Appendix,G45,Consolidated closing cash balance
+Q3FY25,cash_walk,consolidated_closing_cash_balance,8183,INR crore,8183,Appendix,H45,Consolidated closing cash balance
+Q4FY25,cash_walk,consolidated_closing_cash_balance,6694.7029999999995,INR crore,6694.7029999999995,Appendix,I45,Consolidated closing cash balance
+Q1FY26,cash_walk,consolidated_closing_cash_balance,5354,INR crore,5354,Appendix,J45,Consolidated closing cash balance
+Q2FY26,cash_walk,consolidated_closing_cash_balance,4605,INR crore,4605,Appendix,K45,Consolidated closing cash balance
+Q3FY26,cash_walk,consolidated_closing_cash_balance,13512,INR crore,13512,Appendix,L45,Consolidated closing cash balance
+Q4FY26,cash_walk,consolidated_closing_cash_balance,15053,INR crore,15053,Appendix,M45,Consolidated closing cash balance
+Q1FY27,cash_walk,consolidated_closing_cash_balance,14366.703,INR crore,14366.703,Appendix,N45,Consolidated closing cash balance
+Q2FY27,cash_walk,consolidated_closing_cash_balance,13661.703,INR crore,13661.703,Appendix,O45,Consolidated closing cash balance

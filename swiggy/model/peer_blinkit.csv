@@ -1,0 +1,10 @@
+period,nov,contribution,adj_ebitda,contribution_per_order,orders_per_store_day,source
+Q2FY25,4928,234,-8,25.2,1486,02-fact-base.md section 4.3
+Q3FY25,6020,232,-103,21.0,1372,02-fact-base.md section 4.3
+Q4FY25,7362,289,-178,20.4,1415,02-fact-base.md section 4.3
+Q1FY26,9203,360,-162,20.4,1409,02-fact-base.md section 4.3
+Q2FY26,11679,542,-156,24.3,1471,02-fact-base.md section 4.3
+Q3FY26,13300,736,4,30.3,1371,02-fact-base.md section 4.3
+Q4FY26,14386,782,37,28.6,1463,02-fact-base.md section 4.3
+Q1FY27,17132,907,102,27.4,1597,02-fact-base.md section 4.3
+Q2FY27,20940,1118,184,28.0,1718,02-fact-base.md section 4.3

@@ -1,0 +1,11 @@
+initiative,drivers,low_Q4FY28,base_Q4FY28,high_Q4FY28,share_in_bridge_Q4FY28,base_run_rate_year,pat_FY29_effect,cash_to_Q4FY28_effect
+Instamart overhead ceiling,im_oh_e + im_oh_cut,53.9436,104.9714,157.7714,124.7286,419.8854,655.2288,382.5634
+"Ads, take rate and price discipline",im_ads + im_rev,31.2971,62.5942,152.0144,65.5331,250.3767,275.148,207.7619
+"Own brands, mix and owned inventory",im_mix + im_inv,29.0616,58.1232,129.6594,60.8521,232.4926,266.6972,192.9218
+Store density and network,im_adds + im_ospd_g + im_naov_g,1.3999,3.0939,28.4718,28.519,12.3757,62.4239,579.1843
+Food delivery growth and margin,food_g + food_cm + food_oh_g,11.0845,22.1243,112.0767,22.1243,88.4971,135.7103,78.0342
+Gates on new bets,bets,41.2,82.4,116.4,82.4,329.6,426.5202,216.6807
+Dineout,ooh_g + ooh_cm + ooh_oh_g,7.1455,14.0886,38.4955,14.0886,56.3543,88.246,46.7906
+Supply chain (beyond the Lynks sale),scd,3.0,6.0,16.0,6.0,24.0,38.3612,18.3641
+Sum,,178.1321,353.3955,750.8891,404.2456,1413.5818,,
+Overlap removed,,,50.8502,,0.0,,,

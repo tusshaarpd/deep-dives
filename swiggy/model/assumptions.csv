@@ -1,0 +1,93 @@
+id,applies,label,unit,base,upside,downside,current,focus,basis,evidence
+food_g,FY27H2,Food GOV growth year on year,ratio,0.18,0.20,0.155,0.177,0.18,Company guidance / derived,Guidance 18-20% ex Toing [S1]; Q2 FY27 actual 17.7%; H1 17.5%
+food_g,FY28,,ratio,0.18,0.20,0.15,0.177,0.18,Judgement,Low end of guidance; Zomato +21.5% NOV; Ownly is a risk
+food_g,FY29,,ratio,0.17,0.19,0.14,0.165,0.17,Judgement,Growth fades with size; Redseer market view 17-23% a year
+food_g,FY30,,ratio,0.16,0.18,0.13,0.155,0.16,Judgement,Same
+food_g,FY31,,ratio,0.15,0.17,0.12,0.145,0.15,Judgement,Same
+food_cm,Q4FY28,Food contribution margin,% of GOV,8.18,8.5,7.7,8.18,8.18,Derived,+34 bps in the last year x 1.5 years; downside = no further gain
+food_cm,Q4FY29,,% of GOV,8.5,8.9,7.8,8.5,8.5,Judgement,Pace held; Zomato 10.3% of NOV is about 8.4% of GOV at the fact base's 1.22 ratio
+food_cm,Q4FY31,,% of GOV,8.8,9.2,7.9,8.8,8.8,Judgement,Slows once above Zomato's present level
+food_oh_g,FY27H2,Food costs below contribution growth a year,ratio,0.09,0.07,0.11,0.115,0.09,Derived,+11.5% in the last year; about 5% a year FY24 to FY26
+food_oh_g,FY28,,ratio,0.09,0.07,0.11,0.115,0.09,Derived,Same
+food_oh_g,FY29,,ratio,0.09,0.07,0.11,0.105,0.09,Judgement,About half of GOV growth
+food_oh_g,FY30,,ratio,0.08,0.07,0.10,0.10,0.08,Judgement,Same
+food_oh_g,FY31,,ratio,0.08,0.07,0.10,0.10,0.08,Judgement,Same
+ooh_g,FY27H2,Out-of-home GOV growth year on year,ratio,0.32,0.35,0.28,0.34,0.32,Derived,Q2 FY27 actual 34.9%
+ooh_g,FY28,,ratio,0.26,0.32,0.20,0.28,0.26,Judgement,Fades; Eternal going-out NOV growing over 50%
+ooh_g,FY29,,ratio,0.22,0.28,0.16,0.24,0.22,Judgement,Same
+ooh_g,FY30,,ratio,0.20,0.25,0.14,0.20,0.20,Judgement,Same
+ooh_g,FY31,,ratio,0.18,0.23,0.12,0.18,0.18,Judgement,Same
+ooh_cm,Q4FY28,Out-of-home contribution margin,% of GOV,4.8,5.5,4.2,4.4,4.8,Derived,Best ever is 4.8% (Q4 FY26); now 4.2%
+ooh_cm,Q4FY29,,% of GOV,5.2,6.2,4.3,4.6,5.2,Judgement,Company aims for 5% adjusted EBITDA which needs far more than this
+ooh_cm,Q4FY31,,% of GOV,5.8,7.2,4.5,5.0,5.8,Judgement,Same
+ooh_oh_g,FY27H2,Out-of-home costs below contribution growth a year,ratio,0.18,0.16,0.20,0.285,0.18,Derived,+28.5% in the last year on 35% GOV growth
+ooh_oh_g,FY28,,ratio,0.15,0.13,0.17,0.24,0.15,Judgement,Growth held to about 60% of GOV growth
+ooh_oh_g,FY29,,ratio,0.13,0.12,0.14,0.20,0.13,Judgement,Same
+ooh_oh_g,FY30,,ratio,0.12,0.11,0.12,0.16,0.12,Judgement,Same
+ooh_oh_g,FY31,,ratio,0.10,0.10,0.10,0.14,0.10,Judgement,Same
+im_adds,Q3FY27,Instamart net new stores a quarter,stores,20,50,30,40,-20,Judgement,+69 in Q2; about 20 stores in the December city exits (press)
+im_adds,Q4FY27,,stores,10,30,20,37,-100,Judgement,Focus case closes about 260 stores by Q4 FY28; base adds only where stores are near full
+im_adds,FY28,,stores,15,30,20,37,-35,Derived / judgement,+138 in the last year is about 35 a quarter
+im_adds,FY29,,stores,25,40,20,37,10,Judgement,Swiggy plans a new store near 2000 orders a day
+im_adds,FY30,,stores,30,50,20,37,15,Judgement,Same
+im_adds,FY31,,stores,30,50,20,37,15,Judgement,Same
+im_ospd_g,Q3FY27,Instamart orders per store per day growth a quarter,ratio,0.06,0.08,0.03,0.06,0.06,Company guidance,Double-digit NOV growth guided for Q3 [S1]
+im_ospd_g,Q4FY27,,ratio,0.02,0.03,0.0,0.03,0.05,Derived,Q4 FY26 orders per store +5.6%; store base is larger now; focus case drops weak stores
+im_ospd_g,FY28,,ratio,0.04,0.05,0.02,0.0375,0.05,Derived,+16.4% in the last year is 3.9% a quarter
+im_ospd_g,FY29,,ratio,0.03,0.035,0.015,0.03,0.03,Judgement,Fades toward the 2000 a day planning level; Blinkit is at 1718
+im_ospd_g,FY30,,ratio,0.02,0.02,0.01,0.02,0.02,Judgement,Same
+im_ospd_g,FY31,,ratio,0.015,0.01,0.01,0.015,0.015,Judgement,Same
+im_naov_g,FY27H2,Instamart net basket growth a quarter,ratio,0.007,0.0105,0.0,0.0105,0.007,Derived,+4.3% in the last year; flat over the last four quarters (504 to 513)
+im_naov_g,FY28,,ratio,0.007,0.0105,0.0,0.0105,0.007,Derived,Same
+im_naov_g,FY29,,ratio,0.007,0.0105,0.003,0.0075,0.007,Judgement,Below food inflation
+im_naov_g,FY30,,ratio,0.007,0.0105,0.003,0.0075,0.007,Judgement,Same
+im_naov_g,FY31,,ratio,0.007,0.0105,0.003,0.0075,0.007,Judgement,Same
+im_rev,Q4FY28,Reversal of the Q2 FY27 price investment,Rs per order,4.5,6.5,2.0,3.0,6.0,Company claim cut by us,100 bps of GOV in Q2 is Rs 7.1; company calls it transient [S1]
+im_rev,Q4FY29,,Rs per order,5.0,7.0,2.0,4.0,7.0,Judgement,Same
+im_rev,Q4FY31,,Rs per order,5.0,7.0,2.0,5.0,7.0,Judgement,Same; focus case includes about Rs 2 from dropping weak stores
+im_ads,Q4FY28,More ads and take rate,Rs per order,5.0,8.0,2.0,3.0,4.0,Company claim cut by us,Company plans Rs 10 by break-even [S4]; Zepto earns about Rs 26 in total
+im_ads,Q4FY29,,Rs per order,7.0,10.0,3.0,5.0,5.5,Judgement,Take rate has not risen in six quarters so half is credited by Q4 FY28
+im_ads,Q4FY31,,Rs per order,8.5,13.0,4.0,7.0,7.0,Judgement,Same
+im_mix,Q4FY28,Own brands and product mix,Rs per order,5.0,8.0,2.0,3.0,5.0,Company claim cut by us,Company plans Rs 10 by break-even [S4]; own brands about 8-9% of GOV (unverified press)
+im_mix,Q4FY29,,Rs per order,7.0,10.0,3.0,5.0,7.0,Judgement,Same
+im_mix,Q4FY31,,Rs per order,8.5,13.0,4.0,7.0,8.5,Judgement,Same
+im_inv,Q4FY28,Owning inventory,Rs per order,3.5,4.5,2.0,2.25,3.5,Company claim cut by us,Company says Rs 4-5; Blinkit banked over half of its gain within three quarters
+im_inv,Q4FY29,,Rs per order,4.0,4.5,2.5,3.0,4.0,Judgement,Same
+im_inv,Q4FY31,,Rs per order,4.0,5.0,2.5,4.0,4.0,Judgement,Same
+im_store_s,all,Store cost per order that falls as stores get busier,Rs per order at Q2 FY27,25,25,25,25,25,Judgement,Set so that 2.3x scale gives about the Rs 10 the company plans; last year's data would allow up to 65 but other things moved too
+im_oh_e,all,Growth in costs below contribution for 1% NOV growth (logs),elasticity,0.30,0.13,0.61,0.61,0.30,Derived / peer,0.61 Instamart last year; 0.28 food FY24-FY26; about 0.50 Blinkit last year; 0.13 is what the company plan needs
+im_oh_cut,Q4FY28,Step cut in costs below contribution,% of cost,0,0,0,0,20,Judgement,Focus case only: company says a large part of this cost is marketing (Q4 FY26 call)
+im_oh_cut,Q4FY29,,% of cost,0,0,0,0,20,Judgement,Same
+im_oh_cut,Q4FY31,,% of cost,0,0,0,0,20,Judgement,Same
+bets,Q4FY27,Platform innovations adjusted EBITDA a quarter,INR crore,-160,-140,-165,-162.4,-160,Company claim,"Toing spend ""range bound"" for the next quarter or two [S1]"
+bets,Q4FY28,,INR crore,-80,-46,-162.4,-162.4,-80,Judgement,Base = gate passed on half the spend; 46 was the Q2 FY26 level
+bets,Q4FY29,,INR crore,-50,-20,-150,-162.4,-50,Judgement,Same
+bets,Q4FY31,,INR crore,-30,0,-120,-162.4,-30,Judgement,Some option spend always remains
+scd,Q3FY27,Supply chain adjusted EBITDA a quarter,INR crore,-31,-31,-36,-31,-31,Company claim,About 20 better after the Lynks sale [S1]
+scd,Q4FY28,,INR crore,-25,-15,-36,-31,-25,Judgement,Lease rent was 44 of the 51 loss so cuts are slow
+scd,Q4FY29,,INR crore,-20,-10,-36,-31,-20,Judgement,Same
+scd,Q4FY31,,INR crore,-15,0,-36,-31,-15,Judgement,Same
+gig,FY27H2,Gig-worker social security cost not passed on,INR crore a quarter,0,0,0,0,0,Assumption,Rate and start date not notified
+gig,FY28,,INR crore a quarter,0,0,48,0,0,Derived,Cap is 5% of payouts; 5% of 1895 delivery cost is 95 a quarter; downside takes half
+gig,FY29,,INR crore a quarter,0,0,55,0,0,Judgement,Same
+gig,FY30,,INR crore a quarter,0,0,62,0,0,Judgement,Same
+gig,FY31,,INR crore a quarter,0,0,70,0,0,Judgement,Same
+oneoff,Q3FY27,One-off restructuring cash cost a quarter,INR crore,50,30,50,30,50,Judgement,About 340 jobs and 10 cities (press); company says not material
+oneoff,Q4FY27,,INR crore,0,0,0,0,150,Judgement,Focus: about 1.5 a store closed for leases and staff
+oneoff,FY28,,INR crore,0,0,0,0,55,Judgement,Same
+oneoff,FY29,,INR crore,0,0,0,0,0,Judgement,None planned
+oneoff,FY30,,INR crore,0,0,0,0,0,Judgement,None planned
+oneoff,FY31,,INR crore,0,0,0,0,0,Judgement,None planned
+sbp,Q4FY28,Share-based pay a quarter,INR crore,185,175,200,194,185,Derived / judgement,194 in Q2 FY27; 253 a year earlier; no guidance found
+sbp,Q4FY29,,INR crore,185,175,205,194,185,Judgement,Held flat
+sbp,Q4FY31,,INR crore,200,190,215,205,200,Judgement,Small growth
+yield,all,Return on cash and investments,% a year,6.0,6.5,5.5,6.0,6.0,Derived,Q2 FY27 other income 212 x 4 / 14367 opening cash = 5.9%
+capex_store,all,Capex for each net new store,INR crore,2.5,2.3,2.7,2.5,2.5,Company and peer,Swiggy capital markets day 2.2-2.5; Blinkit 2.5
+capex_base,all,Other capex a quarter,INR crore,115,110,130,115,100,Derived,Last four quarters: 798 less 138 stores x 2.5 = 453 or 113 a quarter
+wc_pct,all,Working capital used per rupee of added annualised NOV,%,4.1,2.0,5.3,4.1,4.1,Company and derived,15 days of NOV [S1] = 4.1%; last four quarters 361 / 6809 = 5.3%; the company expects no significant extra need
+rent_infl,all,Rent growth a year on the same store base,%,4,4,5,4,4,Judgement,Lease rent rose 23% in the last year on 12.5% more stores
+dep_life,all,Quarters over which owned assets wear out,quarters,20,20,20,20,20,Judgement,Owned-asset depreciation (about 663 in FY26) runs below capex (911) so it catches up
+tax_rate,all,Cash and book tax on profit,%,0,0,0,0,0,Derived,Unused tax losses of 21141 at March 2026 (FY26 annual report); minimum tax tested separately
+rou_share,all,Leased-asset share of depreciation at the start,ratio,0.4552,0.4552,0.4552,0.4552,0.4552,Reported,FY26 annual report: 554 of 1217
+nonlease_int,all,Finance cost not on leases a quarter,INR crore,5,5,5,5,5,Reported,Q2 FY27 finance cost 54 less lease interest 49
+im_capex_share,all,Instamart share of other capex and owned-asset depreciation (used for option cash flows only),ratio,0.6,0.6,0.6,0.6,0.6,Judgement,Company says most capex goes to warehouses and stores

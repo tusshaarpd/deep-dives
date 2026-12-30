@@ -1,0 +1,13 @@
+assumption,unit,base,worse,better,ebitda_Q4FY28_worse,ebitda_Q4FY28_better,swing_Q4FY28,break_point_Q4FY28,pat_FY29_worse,pat_FY29_better,swing_pat_FY29,break_point_pat_FY29
+"Instamart contribution per order, all periods",Rs change,0,-5,5,-233.1265,-54.286,178.8405,8.0354,-783.7675,77.0538,860.8213,4.1049
+Instamart overhead growth per 1% NOV growth,elasticity,0.3,0.61,0.13,-248.6776,-90.9062,157.7714,-0.1894,-1008.5857,-34.3604,974.2252,0.1108
+"New bets from Q4 FY28, INR crore a quarter",level,-80,-162.4,-46,-226.1063,-109.7063,116.4,63.7063,-703.2792,-208.9714,494.3078,3.2088
+Food GOV growth a year,points change,0,-3,3,-195.1959,-90.8907,104.3052,7.9956,-668.5499,-25.2418,643.3081,3.2259
+Gig-worker cost not passed on from FY28,INR crore a quarter,0,95,0,-238.7063,-143.7063,95.0,-143.7063,-765.8407,-353.3568,412.4839,-81.3823
+Food contribution margin,points of GOV change,0,-0.3,0.3,-181.3225,-106.0901,75.2324,1.1461,-533.6855,-173.0282,360.6573,0.5879
+Store cost that falls with throughput,Rs per order,25,15,35,-181.1542,-106.2583,74.8959,63.3749,-580.7649,-125.9488,454.8161,40.5385
+Instamart orders per store growth a quarter,points change,0,-1,1,-164.401,-121.3527,43.0483,5.4469,-512.3544,-176.2626,336.0918,1.9015
+Food overhead growth a year,points change,0,3,-3,-164.028,-123.6623,40.3657,none in range tested,-483.1847,-227.4968,255.6879,none in range tested
+Net new stores a quarter,stores change,0,-20,20,-144.6355,-141.4763,3.1592,none in range tested,-329.5738,-383.1874,53.6135,none in range tested
+Share-based pay a quarter,INR crore change,0,40,-40,-143.7063,-143.7063,0.0,no effect,-513.3568,-193.3568,320.0,-88.3392
+Return on cash,points change,0,-1,1,-143.7063,-143.7063,0.0,no effect,-471.4089,-230.3747,241.0342,2.7716

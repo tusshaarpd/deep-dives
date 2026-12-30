@@ -1,0 +1,10 @@
+driver,outcome,r_levels,r_quarterly_changes,n
+orders per store per day,contribution % NOV,0.29505,0.16405,14
+orders per store per day,variable cost per order,-0.27478,-0.5478,14
+orders per store per day,variable cost % NOV,-0.14079,-0.2051,14
+net basket,contribution % NOV,0.74812,0.30934,14
+net basket,variable cost per order,0.63835,0.09912,14
+net basket,variable cost % NOV,-0.12704,-0.46641,14
+orders per sq ft per day,contribution % NOV,-0.33912,0.47871,14
+orders per sq ft per day,variable cost per order,-0.90935,-0.72539,14
+orders per sq ft per day,variable cost % NOV,-0.40471,-0.53538,14

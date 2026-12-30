@@ -1,0 +1,8 @@
+case,instamart_overhead,contribution_per_order,bets,food_margin_pct,group_ebitda_Q4FY28,group_breakeven,pat_FY29
+Base case,893.0031,16.0624,-80.0,4.281,-143.7063,Q2FY29,-353.3568
+Overhead held flat at today,801.943,16.0624,-80.0,4.281,-52.6462,Q1FY29,192.1956
+Bets cut to 46,893.0031,16.0624,-46.0,4.281,-109.7063,Q2FY29,-215.2528
+Food margin 4.5%,893.0031,16.0624,-80.0,4.511,-114.8672,Q2FY29,-215.1049
+Overhead flat + bets 46,801.943,16.0624,-46.0,4.281,-18.6462,Q1FY29,330.2997
+Overhead flat + bets 46 + food 4.5%,801.943,16.0624,-46.0,4.511,10.1929,Q4FY28,468.5517
+Overhead flat + bets 46 + food 4.5% + Rs 3 an order,801.943,19.0624,-46.0,4.511,63.8451,Q4FY28,726.7981
